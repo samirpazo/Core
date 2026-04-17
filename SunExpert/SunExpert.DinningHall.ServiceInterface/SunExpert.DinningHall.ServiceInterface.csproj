@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8B728CF5-FAC2-495C-A808-3A90CBD0C548}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.DinningHall.ServiceInterface</RootNamespace>
+    <AssemblyName>SunExpert.DinningHall.ServiceInterface</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="IDinningHallService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.DinningHall.Domain\SunExpert.DinningHall.Domain.csproj">
+      <Project>{FB41AEE0-1EEB-479D-8BAD-753444B868BD}</Project>
+      <Name>SunExpert.DinningHall.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232C9-7FA8-4452-BEB2-306563EA046D}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9DB54817-0CE7-4799-AA7F-1C6A321A6DE5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Repository\SunExpert.Helper.Repository.csproj">
+      <Project>{33db9283-b8f2-4c82-8b9d-0a6a2613edb5}</Project>
+      <Name>SunExpert.Helper.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.ServiceInterface\SunExpert.Helper.ServiceInterface.csproj">
+      <Project>{bc4db7d2-9b2d-44b8-b9c8-4be4a8ae3eb5}</Project>
+      <Name>SunExpert.Helper.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Service\SunExpert.Helper.Service.csproj">
+      <Project>{ed257832-e512-4152-903e-846e64920636}</Project>
+      <Name>SunExpert.Helper.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.UOW\SunExpert.Helper.UoW.csproj">
+      <Project>{9b37f629-78ea-4743-8dba-ddfefb343cd7}</Project>
+      <Name>SunExpert.Helper.UoW</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HumanResource.Domain\SunExpert.HumanResource.Domain.csproj">
+      <Project>{397AB920-59F7-4F45-A295-C319C8547B1E}</Project>
+      <Name>SunExpert.HumanResource.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Logger\SunExpert.Logger.csproj">
+      <Project>{dd5eac4f-dbf5-425d-a2f5-842e951c64a3}</Project>
+      <Name>SunExpert.Logger</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83AE44F1-9ECF-4D75-93FD-A6563CA82E36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

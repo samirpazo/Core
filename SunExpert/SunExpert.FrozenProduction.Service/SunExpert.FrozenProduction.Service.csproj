@@ -1,0 +1,285 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{44916E88-1294-4F2C-97B6-03304CF1BA36}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.FrozenProduction.Service</RootNamespace>
+    <AssemblyName>SunExpert.FrozenProduction.Service</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Interop.SAPbobsCOM">
+      <HintPath>..\References\Interop.SAPbobsCOM.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.Build.Utilities.v4.0" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net.Http.WebRequest" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FrozenProductionService.cs" />
+    <Compile Include="FrzAcidityFrozenService.cs" />
+    <Compile Include="FrzAssemblyBigBoxService.cs" />
+    <Compile Include="FrzAssemblyStaticService.cs" />
+    <Compile Include="FrzAssingBingToLineService.cs" />
+    <Compile Include="FrzBoardingChamberService.cs" />
+    <Compile Include="FrzBrixFrozenService.cs" />
+    <Compile Include="FrzCalifornianService.cs" />
+    <Compile Include="FrzChamberCustomerBrandDetailService.cs" />
+    <Compile Include="FrzChamberCustomerBrandService.cs" />
+    <Compile Include="FrzChamberDispatchPickingService.cs" />
+    <Compile Include="FrzChamberDispatchTunnelsChamberService.cs" />
+    <Compile Include="FrzchamberdispatchtunnelsLevelService.cs" />
+    <Compile Include="FrzChamberIncomePalletService.cs" />
+    <Compile Include="FrzCategoryStateFruitService.cs" />
+    <Compile Include="FrzChamberPalletDispatchService.cs" />
+    <Compile Include="FrzChamberPalletLossesDtlService.cs" />
+    <Compile Include="FrzChamberPalletLossesService.cs" />
+    <Compile Include="FrzChamberPickingService.cs" />
+    <Compile Include="FrzChamberPrePackingDispatchService.cs" />
+    <Compile Include="FrzChamberPrePackingService.cs" />
+    <Compile Include="FrzChamberReEntryService.cs" />
+    <Compile Include="FrzChangeMadurationService.cs" />
+    <Compile Include="FrzColorByCultiveService.cs" />
+    <Compile Include="FrzColorFrozenService.cs" />
+    <Compile Include="FrzConditioningRoleService.cs" />
+    <Compile Include="FrzConfigTunnelStatusService.cs" />
+    <Compile Include="FrzConfigurationFrozenService.cs" />
+    <Compile Include="FrzCoolingChamberService.cs" />
+    <Compile Include="FrzCreateTableService.cs" />
+    <Compile Include="FrzCtnAddDefectsProcessService.cs" />
+    <Compile Include="FrzCtnDetailLinesProcessService.cs" />
+    <Compile Include="FrzCtnLinesProcessCutService.cs" />
+    <Compile Include="FrzCtnLinesProcessResponsibleService.cs" />
+    <Compile Include="FrzCtnLinesProcessService.cs" />
+    <Compile Include="FrzCtnLinesProcessStopService.cs" />
+    <Compile Include="FrzCtnMangosHoursService.cs" />
+    <Compile Include="FrzCtnMeasurementMinuteService.cs" />
+    <Compile Include="FrzCtnPalletsDiscartLotService.cs" />
+    <Compile Include="FrzCtnPermissionsPersonByGroupService.cs" />
+    <Compile Include="FrzCtnProcessContainersService.cs" />
+    <Compile Include="FrzCtnResponsibleStopDetailService.cs" />
+    <Compile Include="FrzCtnResponsibleStopService.cs" />
+    <Compile Include="FrzCtnSendKgLinesProcessService.cs" />
+    <Compile Include="FrzCustomersMaturationService.cs" />
+    <Compile Include="FrzDamageFlawCultiveService.cs" />
+    <Compile Include="FrzDamageFrozenService.cs" />
+    <Compile Include="FrzDamageJabaService.cs" />
+    <Compile Include="FrzDashboardMaturationService.cs" />
+    <Compile Include="FrzDefectsProcessService.cs" />
+    <Compile Include="FrzDiscardDefectCultiveService.cs" />
+    <Compile Include="FrzDiscardReceptionProcessService.cs" />
+    <Compile Include="FrzDisinfectedPalletService.cs" />
+    <Compile Include="FrzDisinfectedSelectionService.cs" />
+    <Compile Include="FrzDistributionBoxesPalletsService.cs" />
+    <Compile Include="FrzDollProccessService.cs" />
+    <Compile Include="FrzDollTableService.cs" />
+    <Compile Include="FrzExportPalletCustomerService.cs" />
+    <Compile Include="FrzExportPalletDetailService.cs" />
+    <Compile Include="FrzExportPalletService.cs" />
+    <Compile Include="FrzfrozenSamplingService.cs" />
+    <Compile Include="FrzFruitStateService.cs" />
+    <Compile Include="FrzIncomePalletChamberAreaService.cs" />
+    <Compile Include="FrzIncomePalletObservedChamberService.cs" />
+    <Compile Include="FrzIncomePalletRepackingService.cs" />
+    <Compile Include="FrzLinesPackingOutService.cs" />
+    <Compile Include="FrzLinesPackingViewsService.cs" />
+    <Compile Include="FrzLotProductionSelectionPalletDefectService.cs" />
+    <Compile Include="FrzLotProductionSelectionPalletListService.cs" />
+    <Compile Include="FrzLotProductionSelectionPalletSendService.cs" />
+    <Compile Include="FrzLotProductionSelectionPalletService.cs" />
+    <Compile Include="FrzLotUnderObservationService.cs" />
+    <Compile Include="FrzMaturationAmbientService.cs" />
+    <Compile Include="FrzMaturationFloorPalletService.cs" />
+    <Compile Include="FrzMaturationStateService.cs" />
+    <Compile Include="FrzMaturationTunnelPalletReEntryService.cs" />
+    <Compile Include="FrzMaturationTunnelPalletService.cs" />
+    <Compile Include="FrzMatureBalancePalletService.cs" />
+    <Compile Include="FrzObservationsPackingService.cs" />
+    <Compile Include="FrzPackingArmedBoxService.cs" />
+    <Compile Include="FrzPackingArmedPalletService.cs" />
+    <Compile Include="FrzPackingAssingBingToTableService.cs" />
+    <Compile Include="FrzPackingAssistanceLineInProcessService.cs" />
+    <Compile Include="FrzPackingAssistanceLineOutProcessService.cs" />
+    <Compile Include="FrzPackingAssistanceWorkStationService.cs" />
+    <Compile Include="FrzPackingCreateBinsService.cs" />
+    <Compile Include="FrzPackingGroupService.cs" />
+    <Compile Include="FrzPackingImportPalletService.cs" />
+    <Compile Include="FrzPackingLineInPeriodsService.cs" />
+    <Compile Include="FrzPackingLinesGroupService.cs" />
+    <Compile Include="FrzPackingLinesInProcessService.cs" />
+    <Compile Include="FrzPackingLinesOutProcessService.cs" />
+    <Compile Include="FrzPackingLinesProcessPauseService.cs" />
+    <Compile Include="FrzPackingLinesProcessResponsibleService.cs" />
+    <Compile Include="FrzPackingLinesService.cs" />
+    <Compile Include="FrzChamberDispatchTunnelsService.cs" />
+    <Compile Include="FrzPackingLossService.cs" />
+    <Compile Include="FrzPackingResponsibleLinesService.cs" />
+    <Compile Include="FrzPackingSealedBagsService.cs" />
+    <Compile Include="FrzPackingSealersBagService.cs" />
+    <Compile Include="FrzPackingWorkStationProcessService.cs" />
+    <Compile Include="FrzPackingWorkStationRolesService.cs" />
+    <Compile Include="FrzPackingWorkStationService.cs" />
+    <Compile Include="FrzPalletProcessService.cs" />
+    <Compile Include="FrzPrePackingService.cs" />
+    <Compile Include="FrzProcessRegistrationDetailService.cs" />
+    <Compile Include="FrzProcessRegistrationService.cs" />
+    <Compile Include="FrzProcessSamplingService.cs" />
+    <Compile Include="FrzProductionCategoryService.cs" />
+    <Compile Include="FrzProductionLineService.cs" />
+    <Compile Include="FrzProductionGroupDetailService.cs" />
+    <Compile Include="FrzProductionGroupService.cs" />
+    <Compile Include="FrzReceptionFrozenService.cs" />
+    <Compile Include="FrzSamplingLocationSelectionService.cs" />
+    <Compile Include="FrzSamplingLocationService.cs" />
+    <Compile Include="FrzSelectionGreenPalletService.cs" />
+    <Compile Include="FrzSelectionGreenService.cs" />
+    <Compile Include="FrzSelectionLotService.cs" />
+    <Compile Include="FrzSubGroupService.cs" />
+    <Compile Include="FrzTechnicalspecificationsByCultiveService.cs" />
+    <Compile Include="FrzTechnicalSpecificationService.cs" />
+    <Compile Include="FrzTemperatureHoursEthyleneService.cs" />
+    <Compile Include="FrzTreatmentService.cs" />
+    <Compile Include="FrzTunnelMadurationService.cs" />
+    <Compile Include="FrzTypeCutPackingService.cs" />
+    <Compile Include="FrzTypeExitCategoryService.cs" />
+    <Compile Include="FrzTypeStateFinalService.cs" />
+    <Compile Include="FrzWashSelectionService.cs" />
+    <Compile Include="FrzZoomSelectionService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReportMaduration\FrzReportKardexMadurationService.cs" />
+    <Compile Include="StockMaduration\FrzFrzStockMadurationService.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoW\SunExpert.Framework.DataUoW.csproj">
+      <Project>{367E16CD-85BB-49FF-91AD-42AAB57A1916}</Project>
+      <Name>SunExpert.Framework.DataUoW</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Encrypt\SunExpert.Framework.Encrypt.csproj">
+      <Project>{EAE4DCD3-965D-4EF8-B2CB-645CA1DD359B}</Project>
+      <Name>SunExpert.Framework.Encrypt</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Enum\SunExpert.Framework.Enum.csproj">
+      <Project>{9BF82477-556B-4704-B6E8-A6FA57D9C788}</Project>
+      <Name>SunExpert.Framework.Enum</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Sunexpert.FreshProduction.Domain\SunExpert.FreshProduction.Domain.csproj">
+      <Project>{DD1C8FEB-3671-4AA2-8217-B364C5691B5D}</Project>
+      <Name>SunExpert.FreshProduction.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FreshProduction.ServiceInterface\SunExpert.FreshProduction.ServiceInterface.csproj">
+      <Project>{8140c953-6c77-4461-ab92-f85a6e80540b}</Project>
+      <Name>SunExpert.FreshProduction.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FrozenProduction.Domain\SunExpert.FrozenProduction.Domain.csproj">
+      <Project>{17589D86-A0C6-4C26-B224-DEEBD2C43523}</Project>
+      <Name>SunExpert.FrozenProduction.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FrozenProduction.RepositoryInterface\SunExpert.FrozenProduction.RepositoryInterface.csproj">
+      <Project>{4605C126-9BA1-44B2-A4AC-627FBC699821}</Project>
+      <Name>SunExpert.FrozenProduction.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FrozenProduction.Repository\SunExpert.FrozenProduction.Repository.csproj">
+      <Project>{671ed904-6a52-4af9-b2b5-69eccaaee928}</Project>
+      <Name>SunExpert.FrozenProduction.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FrozenProduction.ServiceInterface\SunExpert.FrozenProduction.ServiceInterface.csproj">
+      <Project>{ca4b3bd8-f844-49b7-a82e-05eef7cae301}</Project>
+      <Name>SunExpert.FrozenProduction.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232C9-7FA8-4452-BEB2-306563EA046D}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.ServiceInterface\SunExpert.General.ServiceInterface.csproj">
+      <Project>{21E675F5-37F8-4D4C-B2EB-ADF86AB14292}</Project>
+      <Name>SunExpert.General.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9db54817-0ce7-4799-aa7f-1c6a321a6de5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.SAP\SunExpert.Helper.SAP.csproj">
+      <Project>{9E502DD7-DFDF-44C4-8F31-DEB7F4D959B9}</Project>
+      <Name>SunExpert.Helper.SAP</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Logger\SunExpert.Logger.csproj">
+      <Project>{dd5eac4f-dbf5-425d-a2f5-842e951c64a3}</Project>
+      <Name>SunExpert.Logger</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83AE44F1-9ECF-4D75-93FD-A6563CA82E36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Google.Apis.Sheets.v4">
+      <Version>1.73.0.4061</Version>
+    </PackageReference>
+    <PackageReference Include="Microsoft.AspNet.SignalR.Client">
+      <Version>2.4.1</Version>
+    </PackageReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

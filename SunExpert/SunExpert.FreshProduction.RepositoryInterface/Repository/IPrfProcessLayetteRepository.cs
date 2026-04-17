@@ -1,0 +1,9 @@
+﻿using SunExpert.Helper.Plugin;
+
+namespace Sunexpert.FreshProduction.RepositoryInterface.Repository
+{
+    public partial interface IFreshProductionRepository
+    {
+        DataTableAdapter ProcessLayette_P(DataTableRequest dtr);
+    }
+}

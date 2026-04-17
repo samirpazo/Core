@@ -1,0 +1,39 @@
+﻿using System;
+
+namespace SunExpert.FrozenProduction.Domain.Entity
+{
+    public class FrzChamberIncomePalletDetail
+    {
+        public int CidID { get; set; }
+        public int CipID { get; set; }
+        public int PapID { get; set; }
+        public int PaxID { get; set; }
+        public int SecStatus { get; set; }
+        public DateTime SecCreate { get; set; }
+        public string TraceabilityID { get; set; }
+        public int TypePacking { get; set; }
+        public int TotalBox { get; set; }
+        public decimal TotalBagWeight { get; set; }
+        public int TypeCultive { get; set; }
+        public int TypeCrop { get; set; }
+        public int isRepacking { get; set; }
+        public int typeArmed { get; set; }
+        public int VrtID { get; set; }
+        public int PklByp { get; set; }
+        public DateTime DueDate { get; set; }
+        public int TypeCut { get; set; }
+        public int CecID { get; set; }
+        public string RcfIDs { get; set; }
+        public virtual FrzChamberIncomePallet IncomePallet { get; set; }
+        public string Observation { get; set; }
+        public int IsObserved { get; set; }
+        public int TypeVariant { get; set; }
+        public int TypeProduction { get; set; }
+        public int StateFinal { get; set; }
+        public int PipID { get; set; }
+        public int Lote { get; set; }
+        public int TypeObservation { get; set; }
+        public int TypeGroup { get; set; }
+        public int TypeSubGroup { get; set; }
+    }
+}

@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{46E0E449-DF91-48BA-BFDF-8F4B6AB39EA8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.Management.Domain</RootNamespace>
+    <AssemblyName>SunExpert.Management.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customize\GenGenericTypeCE.cs" />
+    <Compile Include="Customize\MngAccessHistoryCE.cs" />
+    <Compile Include="Customize\MngArchivistDetailCE.cs" />
+    <Compile Include="Customize\MngAuthorizedExitEquipmentCE.cs" />
+    <Compile Include="Customize\MngBusDriverCE.cs" />
+    <Compile Include="Customize\MngBusRouteStopCE.cs" />
+    <Compile Include="Customize\MngDriverVehicleCarrierCE.cs" />
+    <Compile Include="Customize\MngEmailCE.cs" />
+    <Compile Include="Customize\MngInstructionAttendanceInductionCE.cs" />
+    <Compile Include="Customize\MngInstructionCenterCostCE.cs" />
+    <Compile Include="Customize\MngVehicleSoatResponseCE.cs" />
+    <Compile Include="Entity\MngBusDriver.cs" />
+    <Compile Include="Entity\MngBusRouteStop.cs" />
+    <Compile Include="Entity\MngBusRoute.cs" />
+    <Compile Include="Entity\MngMonitoringBusStops.cs" />
+    <Compile Include="Entity\MngRoomReservationCE.cs" />
+    <Compile Include="Entity\MngRoomReservation.cs" />
+    <Compile Include="Entity\MngArchivist.cs" />
+    <Compile Include="Customize\MngArchivistCE.cs" />
+    <Compile Include="Customize\MngAttendanceDeviceCE.cs" />
+    <Compile Include="Customize\MngMonitoringBusCE.cs" />
+    <Compile Include="Customize\MngOperationCE.cs" />
+    <Compile Include="Customize\MngFuelVoucherCE.cs" />
+    <Compile Include="Customize\MngInstructionAttendanceCE.cs" />
+    <Compile Include="Customize\MngInstructionInstructorCE.cs" />
+    <Compile Include="Customize\MngInstructionCE.cs" />
+    <Compile Include="Customize\MngInstructionSubjectCE.cs" />
+    <Compile Include="Customize\MngParkingPermitCE.cs" />
+    <Compile Include="Customize\MngParkingPermitRegisterCE.cs" />
+    <Compile Include="Customize\MngParkingPermitVehiclesCE.cs" />
+    <Compile Include="Customize\MngPaymentsCE.cs" />
+    <Compile Include="Customize\MngProgrammingVehicleCE.cs" />
+    <Compile Include="Customize\MngVehicleCE.cs" />
+    <Compile Include="Entity\MngAccessHistory.cs" />
+    <Compile Include="Entity\MngAccessScheduling.cs" />
+    <Compile Include="Entity\MngAccessTemperature.cs" />
+    <Compile Include="Entity\MngAttendance.cs" />
+    <Compile Include="Entity\MngAttendanceDevice.cs" />
+    <Compile Include="Entity\MngAuthorizedExitEquipment.cs" />
+    <Compile Include="Entity\MngCard.cs" />
+    <Compile Include="Entity\MngMonitoringBus.cs" />
+    <Compile Include="Entity\MngOperation.cs" />
+    <Compile Include="Entity\MngInstruction.cs" />
+    <Compile Include="Entity\MngInstructionAttendance.cs" />
+    <Compile Include="Entity\MngInstructionInstructor.cs" />
+    <Compile Include="Entity\MngInstructionSubject.cs" />
+    <Compile Include="Entity\MngMail.cs" />
+    <Compile Include="Entity\MngMealConsumption.cs" />
+    <Compile Include="Entity\MngMealRate.cs" />
+    <Compile Include="Entity\MngMealType.cs" />
+    <Compile Include="Entity\MngMealTypeDetail.cs" />
+    <Compile Include="Entity\MngMenuDaily.cs" />
+    <Compile Include="Entity\MngMenuDailyDetail.cs" />
+    <Compile Include="Entity\MngMenuType.cs" />
+    <Compile Include="Entity\MngMenuTypeWorker.cs" />
+    <Compile Include="Entity\MngParkingPermit.cs" />
+    <Compile Include="Entity\MngParkingPermitRegister.cs" />
+    <Compile Include="Entity\MngParkingPermitVehicles.cs" />
+    <Compile Include="Entity\MngPayment.cs" />
+    <Compile Include="Entity\MngPhone.cs" />
+    <Compile Include="Entity\MngProgrammingVehicle.cs" />
+    <Compile Include="Entity\MngFuelVoucher.cs" />
+    <Compile Include="Entity\MngVehicle.cs" />
+    <Compile Include="Entity\MngVisit.cs" />
+    <Compile Include="Entity\MngWorkerMenuType.cs" />
+    <Compile Include="Filter\MngBusStopsFilter.cs" />
+    <Compile Include="Filter\MngArchivistDetailFilter.cs" />
+    <Compile Include="Filter\MngRoomReservationFilter.cs" />
+    <Compile Include="Filter\MngArchivistFilter.cs" />
+    <Compile Include="Filter\MngOpdnFilter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232C9-7FA8-4452-BEB2-306563EA046D}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

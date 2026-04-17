@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1" msprop:Generator_UserDSName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="FrzReportKardexMaduration" msprop:Generator_TableClassName="FrzReportKardexMadurationDataTable" msprop:Generator_TableVarName="tableFrzReportKardexMaduration" msprop:Generator_RowChangedName="FrzReportKardexMadurationRowChanged" msprop:Generator_TablePropName="FrzReportKardexMaduration" msprop:Generator_RowDeletingName="FrzReportKardexMadurationRowDeleting" msprop:Generator_RowChangingName="FrzReportKardexMadurationRowChanging" msprop:Generator_RowEvHandlerName="FrzReportKardexMadurationRowChangeEventHandler" msprop:Generator_RowDeletedName="FrzReportKardexMadurationRowDeleted" msprop:Generator_RowClassName="FrzReportKardexMadurationRow" msprop:Generator_UserTableName="FrzReportKardexMaduration" msprop:Generator_RowEvArgName="FrzReportKardexMadurationRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="NumPallet" msprop:Generator_ColumnVarNameInTable="columnNumPallet" msprop:Generator_ColumnPropNameInRow="NumPallet" msprop:Generator_ColumnPropNameInTable="NumPalletColumn" msprop:Generator_UserColumnName="NumPallet" type="xs:string" minOccurs="0" />
+              <xs:element name="NumLote" msprop:Generator_ColumnVarNameInTable="columnNumLote" msprop:Generator_ColumnPropNameInRow="NumLote" msprop:Generator_ColumnPropNameInTable="NumLoteColumn" msprop:Generator_UserColumnName="NumLote" type="xs:string" minOccurs="0" />
+              <xs:element name="JAB" msprop:Generator_ColumnVarNameInTable="columnJAB" msprop:Generator_ColumnPropNameInRow="JAB" msprop:Generator_ColumnPropNameInTable="JABColumn" msprop:Generator_UserColumnName="JAB" type="xs:string" minOccurs="0" />
+              <xs:element name="SIZE" msprop:Generator_ColumnVarNameInTable="columnSIZE" msprop:Generator_ColumnPropNameInRow="SIZE" msprop:Generator_ColumnPropNameInTable="SIZEColumn" msprop:Generator_UserColumnName="SIZE" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeSelectionFrozenName" msprop:Generator_ColumnVarNameInTable="columnTypeSelectionFrozenName" msprop:Generator_ColumnPropNameInRow="TypeSelectionFrozenName" msprop:Generator_ColumnPropNameInTable="TypeSelectionFrozenNameColumn" msprop:Generator_UserColumnName="TypeSelectionFrozenName" type="xs:string" minOccurs="0" />
+              <xs:element name="WashedWeight" msprop:Generator_ColumnVarNameInTable="columnWashedWeight" msprop:Generator_ColumnPropNameInRow="WashedWeight" msprop:Generator_ColumnPropNameInTable="WashedWeightColumn" msprop:Generator_UserColumnName="WashedWeight" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,10 @@
+﻿using System.Collections.Generic;
+using SunExpert.FrozenProduction.Domain.Customize;
+
+namespace SunExpert.FrozenProduction.ServiceInterface
+{
+    public partial interface IFrozenProductionService
+    {
+        List<FrzColorFrozenCE> FrzColorFrozen_L(FrzColorFrozenCE obj);
+    }
+}

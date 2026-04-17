@@ -1,0 +1,18 @@
+<Project>
+  <PropertyGroup Label="SDK Versions">
+    <NetStandardTargetVersion>net471</NetStandardTargetVersion>
+  </PropertyGroup>
+
+  <PropertyGroup Label="Package Versions">
+
+    <EntityFramework>6.4.4</EntityFramework>
+    <NewtonsoftJson>12.0.0</NewtonsoftJson>
+    <MicrosoftAspNetSignalRClient>2.4.1</MicrosoftAspNetSignalRClient>
+    <CodeFirstStoreFunctions>1.2.0</CodeFirstStoreFunctions>
+    <HtmlAgilityPack>1.11.29.0</HtmlAgilityPack>
+    <Itextsharp>5.5.13.2</Itextsharp>
+
+
+
+  </PropertyGroup>
+</Project>

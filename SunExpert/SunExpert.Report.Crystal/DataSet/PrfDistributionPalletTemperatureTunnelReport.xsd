@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1" msprop:Generator_UserDSName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ReportPalletTemperatureChamber" msprop:Generator_TableClassName="ReportPalletTemperatureChamberDataTable" msprop:Generator_TableVarName="tableReportPalletTemperatureChamber" msprop:Generator_TablePropName="ReportPalletTemperatureChamber" msprop:Generator_RowDeletingName="ReportPalletTemperatureChamberRowDeleting" msprop:Generator_RowChangingName="ReportPalletTemperatureChamberRowChanging" msprop:Generator_RowEvHandlerName="ReportPalletTemperatureChamberRowChangeEventHandler" msprop:Generator_RowDeletedName="ReportPalletTemperatureChamberRowDeleted" msprop:Generator_UserTableName="ReportPalletTemperatureChamber" msprop:Generator_RowChangedName="ReportPalletTemperatureChamberRowChanged" msprop:Generator_RowEvArgName="ReportPalletTemperatureChamberRowChangeEvent" msprop:Generator_RowClassName="ReportPalletTemperatureChamberRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PltID" msprop:Generator_ColumnVarNameInTable="columnPltID" msprop:Generator_ColumnPropNameInRow="PltID" msprop:Generator_ColumnPropNameInTable="PltIDColumn" msprop:Generator_UserColumnName="PltID" type="xs:string" minOccurs="0" />
+              <xs:element name="TAmb" msprop:Generator_ColumnVarNameInTable="columnTAmb" msprop:Generator_ColumnPropNameInRow="TAmb" msprop:Generator_ColumnPropNameInTable="TAmbColumn" msprop:Generator_UserColumnName="TAmb" type="xs:string" minOccurs="0" />
+              <xs:element name="CodTempPulpe01" msprop:Generator_ColumnVarNameInTable="columnCodTempPulpe01" msprop:Generator_ColumnPropNameInRow="CodTempPulpe01" msprop:Generator_ColumnPropNameInTable="CodTempPulpe01Column" msprop:Generator_UserColumnName="CodTempPulpe01" type="xs:string" minOccurs="0" />
+              <xs:element name="CodTempPulpe02" msprop:Generator_ColumnVarNameInTable="columnCodTempPulpe02" msprop:Generator_ColumnPropNameInRow="CodTempPulpe02" msprop:Generator_ColumnPropNameInTable="CodTempPulpe02Column" msprop:Generator_UserColumnName="CodTempPulpe02" type="xs:string" minOccurs="0" />
+              <xs:element name="CodTempPulpe03" msprop:Generator_ColumnVarNameInTable="columnCodTempPulpe03" msprop:Generator_ColumnPropNameInRow="CodTempPulpe03" msprop:Generator_ColumnPropNameInTable="CodTempPulpe03Column" msprop:Generator_UserColumnName="CodTempPulpe03" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="CodTempPulpe04" msprop:Generator_ColumnVarNameInTable="columnCodTempPulpe04" msprop:Generator_ColumnPropNameInRow="CodTempPulpe04" msprop:Generator_ColumnPropNameInTable="CodTempPulpe04Column" msprop:Generator_UserColumnName="CodTempPulpe04" type="xs:string" minOccurs="0" />
+              <xs:element name="CoeHour" msprop:Generator_ColumnVarNameInTable="columnCoeHour" msprop:Generator_ColumnPropNameInRow="CoeHour" msprop:Generator_ColumnPropNameInTable="CoeHourColumn" msprop:Generator_UserColumnName="CoeHour" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

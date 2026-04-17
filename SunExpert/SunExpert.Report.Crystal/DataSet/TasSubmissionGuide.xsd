@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="OrderPurchase" targetNamespace="http://tempuri.org/OrderPurchase.xsd" xmlns:mstns="http://tempuri.org/OrderPurchase.xsd" xmlns="http://tempuri.org/OrderPurchase.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="OrderPurchase" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="OrderPurchase" msprop:Generator_UserDSName="OrderPurchase">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="TasSubmissionGuide" msprop:Generator_TableClassName="TasSubmissionGuideDataTable" msprop:Generator_TableVarName="tableTasSubmissionGuide" msprop:Generator_RowChangedName="TasSubmissionGuideRowChanged" msprop:Generator_TablePropName="TasSubmissionGuide" msprop:Generator_RowDeletingName="TasSubmissionGuideRowDeleting" msprop:Generator_RowChangingName="TasSubmissionGuideRowChanging" msprop:Generator_RowEvHandlerName="TasSubmissionGuideRowChangeEventHandler" msprop:Generator_RowDeletedName="TasSubmissionGuideRowDeleted" msprop:Generator_RowClassName="TasSubmissionGuideRow" msprop:Generator_UserTableName="TasSubmissionGuide" msprop:Generator_RowEvArgName="TasSubmissionGuideRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="RAZONSOCIAL" msprop:Generator_ColumnVarNameInTable="columnRAZONSOCIAL" msprop:Generator_ColumnPropNameInRow="RAZONSOCIAL" msprop:Generator_ColumnPropNameInTable="RAZONSOCIALColumn" msprop:Generator_UserColumnName="RAZONSOCIAL" type="xs:string" minOccurs="0" />
+              <xs:element name="PUNTOLLEGADA" msprop:Generator_ColumnVarNameInTable="columnPUNTOLLEGADA" msprop:Generator_ColumnPropNameInRow="PUNTOLLEGADA" msprop:Generator_ColumnPropNameInTable="PUNTOLLEGADAColumn" msprop:Generator_UserColumnName="PUNTOLLEGADA" type="xs:string" minOccurs="0" />
+              <xs:element name="RUC" msprop:Generator_ColumnVarNameInTable="columnRUC" msprop:Generator_ColumnPropNameInRow="RUC" msprop:Generator_ColumnPropNameInTable="RUCColumn" msprop:Generator_UserColumnName="RUC" type="xs:string" minOccurs="0" />
+              <xs:element name="DIAFECHAEMISION" msprop:Generator_ColumnVarNameInTable="columnDIAFECHAEMISION" msprop:Generator_ColumnPropNameInRow="DIAFECHAEMISION" msprop:Generator_ColumnPropNameInTable="DIAFECHAEMISIONColumn" msprop:Generator_UserColumnName="DIAFECHAEMISION" type="xs:string" minOccurs="0" />
+              <xs:element name="MESFECHAEMISION" msprop:Generator_ColumnVarNameInTable="columnMESFECHAEMISION" msprop:Generator_ColumnPropNameInRow="MESFECHAEMISION" msprop:Generator_ColumnPropNameInTable="MESFECHAEMISIONColumn" msprop:Generator_UserColumnName="MESFECHAEMISION" type="xs:string" minOccurs="0" />
+              <xs:element name="ANIOFECHAEMISION" msprop:Generator_ColumnVarNameInTable="columnANIOFECHAEMISION" msprop:Generator_ColumnPropNameInRow="ANIOFECHAEMISION" msprop:Generator_ColumnPropNameInTable="ANIOFECHAEMISIONColumn" msprop:Generator_UserColumnName="ANIOFECHAEMISION" type="xs:string" minOccurs="0" />
+              <xs:element name="FECHATRASLADO" msprop:Generator_ColumnVarNameInTable="columnFECHATRASLADO" msprop:Generator_ColumnPropNameInRow="FECHATRASLADO" msprop:Generator_ColumnPropNameInTable="FECHATRASLADOColumn" msprop:Generator_UserColumnName="FECHATRASLADO" type="xs:string" minOccurs="0" />
+              <xs:element name="DIRECCIONFUNDO" msprop:Generator_ColumnVarNameInTable="columnDIRECCIONFUNDO" msprop:Generator_ColumnPropNameInRow="DIRECCIONFUNDO" msprop:Generator_ColumnPropNameInTable="DIRECCIONFUNDOColumn" msprop:Generator_UserColumnName="DIRECCIONFUNDO" type="xs:unsignedByte" minOccurs="0" />
+              <xs:element name="PLACA" msprop:Generator_ColumnVarNameInTable="columnPLACA" msprop:Generator_ColumnPropNameInRow="PLACA" msprop:Generator_ColumnPropNameInTable="PLACAColumn" msprop:Generator_UserColumnName="PLACA" type="xs:string" minOccurs="0" />
+              <xs:element name="CONSTANCIA_INSCRIPCION" msprop:Generator_ColumnVarNameInTable="columnCONSTANCIA_INSCRIPCION" msprop:Generator_ColumnPropNameInRow="CONSTANCIA_INSCRIPCION" msprop:Generator_ColumnPropNameInTable="CONSTANCIA_INSCRIPCIONColumn" msprop:Generator_UserColumnName="CONSTANCIA_INSCRIPCION" type="xs:string" minOccurs="0" />
+              <xs:element name="CHOFER" msprop:Generator_ColumnVarNameInTable="columnCHOFER" msprop:Generator_ColumnPropNameInRow="CHOFER" msprop:Generator_ColumnPropNameInTable="CHOFERColumn" msprop:Generator_UserColumnName="CHOFER" type="xs:string" minOccurs="0" />
+              <xs:element name="LICENCIACONDUCIR" msprop:Generator_ColumnVarNameInTable="columnLICENCIACONDUCIR" msprop:Generator_ColumnPropNameInRow="LICENCIACONDUCIR" msprop:Generator_ColumnPropNameInTable="LICENCIACONDUCIRColumn" msprop:Generator_UserColumnName="LICENCIACONDUCIR" type="xs:string" minOccurs="0" />
+              <xs:element name="RAZONSOCIALTRANSPORTE" msprop:Generator_ColumnVarNameInTable="columnRAZONSOCIALTRANSPORTE" msprop:Generator_ColumnPropNameInRow="RAZONSOCIALTRANSPORTE" msprop:Generator_ColumnPropNameInTable="RAZONSOCIALTRANSPORTEColumn" msprop:Generator_UserColumnName="RAZONSOCIALTRANSPORTE" type="xs:string" minOccurs="0" />
+              <xs:element name="RUCTRANSPORTE" msprop:Generator_ColumnVarNameInTable="columnRUCTRANSPORTE" msprop:Generator_ColumnPropNameInRow="RUCTRANSPORTE" msprop:Generator_ColumnPropNameInTable="RUCTRANSPORTEColumn" msprop:Generator_UserColumnName="RUCTRANSPORTE" type="xs:string" minOccurs="0" />
+              <xs:element name="SERIE" msprop:Generator_ColumnVarNameInTable="columnSERIE" msprop:Generator_ColumnPropNameInRow="SERIE" msprop:Generator_ColumnPropNameInTable="SERIEColumn" msprop:Generator_UserColumnName="SERIE" type="xs:string" minOccurs="0" />
+              <xs:element name="NUMERO" msprop:Generator_ColumnVarNameInTable="columnNUMERO" msprop:Generator_ColumnPropNameInRow="NUMERO" msprop:Generator_ColumnPropNameInTable="NUMEROColumn" msprop:Generator_UserColumnName="NUMERO" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="RPT_LgsReferralGuideDetailByRegID_S" msprop:Generator_TableClassName="RPT_LgsReferralGuideDetailByRegID_SDataTable" msprop:Generator_TableVarName="tableRPT_LgsReferralGuideDetailByRegID_S" msprop:Generator_RowChangedName="RPT_LgsReferralGuideDetailByRegID_SRowChanged" msprop:Generator_TablePropName="RPT_LgsReferralGuideDetailByRegID_S" msprop:Generator_RowDeletingName="RPT_LgsReferralGuideDetailByRegID_SRowDeleting" msprop:Generator_RowChangingName="RPT_LgsReferralGuideDetailByRegID_SRowChanging" msprop:Generator_RowEvHandlerName="RPT_LgsReferralGuideDetailByRegID_SRowChangeEventHandler" msprop:Generator_RowDeletedName="RPT_LgsReferralGuideDetailByRegID_SRowDeleted" msprop:Generator_RowClassName="RPT_LgsReferralGuideDetailByRegID_SRow" msprop:Generator_UserTableName="RPT_LgsReferralGuideDetailByRegID_S" msprop:Generator_RowEvArgName="RPT_LgsReferralGuideDetailByRegID_SRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="RgdDescription" msprop:Generator_ColumnVarNameInTable="columnRgdDescription" msprop:Generator_ColumnPropNameInRow="RgdDescription" msprop:Generator_ColumnPropNameInTable="RgdDescriptionColumn" msprop:Generator_UserColumnName="RgdDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="RgdUnitMeasurement" msprop:Generator_ColumnVarNameInTable="columnRgdUnitMeasurement" msprop:Generator_ColumnPropNameInRow="RgdUnitMeasurement" msprop:Generator_ColumnPropNameInTable="RgdUnitMeasurementColumn" msprop:Generator_UserColumnName="RgdUnitMeasurement" type="xs:string" minOccurs="0" />
+              <xs:element name="RgdQuantity" msprop:Generator_ColumnVarNameInTable="columnRgdQuantity" msprop:Generator_ColumnPropNameInRow="RgdQuantity" msprop:Generator_ColumnPropNameInTable="RgdQuantityColumn" msprop:Generator_UserColumnName="RgdQuantity" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="GenReasonTransferGuide" msprop:Generator_TableClassName="GenReasonTransferGuideDataTable" msprop:Generator_TableVarName="tableGenReasonTransferGuide" msprop:Generator_TablePropName="GenReasonTransferGuide" msprop:Generator_RowDeletingName="GenReasonTransferGuideRowDeleting" msprop:Generator_RowChangingName="GenReasonTransferGuideRowChanging" msprop:Generator_RowEvHandlerName="GenReasonTransferGuideRowChangeEventHandler" msprop:Generator_RowDeletedName="GenReasonTransferGuideRowDeleted" msprop:Generator_UserTableName="GenReasonTransferGuide" msprop:Generator_RowChangedName="GenReasonTransferGuideRowChanged" msprop:Generator_RowEvArgName="GenReasonTransferGuideRowChangeEvent" msprop:Generator_RowClassName="GenReasonTransferGuideRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DedID" msdata:Caption="RgdDescription" msprop:Generator_ColumnVarNameInTable="columnDedID" msprop:Generator_ColumnPropNameInRow="DedID" msprop:Generator_ColumnPropNameInTable="DedIDColumn" msprop:Generator_UserColumnName="DedID" type="xs:string" minOccurs="0" />
+              <xs:element name="DefID" msdata:Caption="RgdUnitMeasurement" msprop:Generator_ColumnVarNameInTable="columnDefID" msprop:Generator_ColumnPropNameInRow="DefID" msprop:Generator_ColumnPropNameInTable="DefIDColumn" msprop:Generator_UserColumnName="DefID" type="xs:string" minOccurs="0" />
+              <xs:element name="DedValue" msdata:Caption="RgdQuantity" msprop:Generator_ColumnVarNameInTable="columnDedValue" msprop:Generator_ColumnPropNameInRow="DedValue" msprop:Generator_ColumnPropNameInTable="DedValueColumn" msprop:Generator_UserColumnName="DedValue" type="xs:string" minOccurs="0" />
+              <xs:element name="DedDescription" msprop:Generator_ColumnVarNameInTable="columnDedDescription" msprop:Generator_ColumnPropNameInRow="DedDescription" msprop:Generator_ColumnPropNameInTable="DedDescriptionColumn" msprop:Generator_UserColumnName="DedDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="CChoose" msprop:Generator_ColumnVarNameInTable="columnCChoose" msprop:Generator_ColumnPropNameInRow="CChoose" msprop:Generator_ColumnPropNameInTable="CChooseColumn" msprop:Generator_UserColumnName="CChoose" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

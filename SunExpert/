@@ -1,0 +1,269 @@
+[33mcommit e5600beb7d116217fda0ecb54554489f2c372463[m[33m ([m[1;36mHEAD -> [m[1;32mdev[m[33m, [m[1;31morigin/dev[m[33m)[m
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Fri Sep 15 08:51:27 2023 -0500
+
+    Permiso de trabajadores
+
+[33mcommit 7bfecb693f7b97d656af79f0470fc249b6018434[m
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Thu Sep 14 22:08:10 2023 -0500
+
+    icono de stop por linea
+
+[33mcommit 6bf30f1961a26d59e2ff4a5bb978bbfaf7e04398[m
+Merge: e25a69e92 2623c7096
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Thu Sep 14 18:07:52 2023 -0500
+
+    Merge branch 'dev' of https://gitlab.com/csilva7/SUNEXPERT into dev
+
+[33mcommit 2623c7096cef066d348bb88e3f995ed16134ba36[m
+Author: jmendozar <jharolromelm@gmail.com>
+Date:   Thu Sep 14 18:03:18 2023 -0500
+
+    Stop Lines Process
+
+[33mcommit e25a69e923ed12f3be3ca3857c712b8faaaaa9d2[m
+Merge: 44b75e25b a30cd10a1
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Thu Sep 14 18:04:13 2023 -0500
+
+    Merge branch 'dev' of https://gitlab.com/csilva7/SUNEXPERT into dev
+
+[33mcommit 44b75e25b4c0a758c65d1d8276451b5c1a9d9be5[m
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Thu Sep 14 18:04:03 2023 -0500
+
+    validacion de edicion de mesa en proceso
+
+[33mcommit a30cd10a1b3e4d99e454c6d00dcd0cebe1d45cac[m
+Merge: dd4b99cb7 e501b3474
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Thu Sep 14 18:03:20 2023 -0500
+
+    Merge branch 'dev' of https://gitlab.com/csilva7/SUNEXPERT into dev
+
+[33mcommit dd4b99cb7a3c5a44feab091506642175cd63c0e0[m
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Thu Sep 14 18:03:05 2023 -0500
+
+    envio de muneco
+
+[33mcommit e501b34749bf8f9bc2c74e177b0601c7f85f0c0b[m[33m ([m[1;32mdeploy[m[33m)[m
+Merge: 65790bf5b fad159209
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Thu Sep 14 14:07:49 2023 -0500
+
+    cambios merge
+
+[33mcommit fad159209a71352f8a507963aab776cfa6149808[m
+Merge: 65be860bc 4c79756af
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Thu Sep 14 14:01:56 2023 -0500
+
+    Merge branch 'dev' of https://gitlab.com/csilva7/SUNEXPERT into dev
+
+[33mcommit 65790bf5b8ed0d207a778d60daebef8f362dfa85[m
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Thu Sep 14 14:01:50 2023 -0500
+
+    ROLES
+
+[33mcommit 65be860bc53d12f77d2bd1502e48cc898bfd8809[m
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Thu Sep 14 14:01:46 2023 -0500
+
+    permisos de personal
+
+[33mcommit 4c79756afcef7d8f2041187cd37ec9f194088ae2[m
+Author: jmendozar <jharolromelm@gmail.com>
+Date:   Thu Sep 14 13:56:12 2023 -0500
+
+    btn cut - show
+
+[33mcommit 70e48ce13864b36c98dd647323617fb67fad0654[m
+Author: jmendozar <jharolromelm@gmail.com>
+Date:   Thu Sep 14 11:42:47 2023 -0500
+
+    lines packing
+
+[33mcommit 14f2c487df1b2c057de82b5b7ffbc9ae0c088bcd[m
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Tue Sep 12 11:19:55 2023 -0500
+
+    mer
+
+[33mcommit 064ef3941cb0e945090eab76af94e2a6b3750a48[m
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Tue Sep 12 10:46:07 2023 -0500
+
+    mer
+
+[33mcommit b4c7477148770f59d964f0f9f8487caf20e56a5e[m
+Merge: efb873fa6 285b3fab2
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Tue Sep 12 10:11:16 2023 -0500
+
+    merge
+
+[33mcommit 414f099ba3f6d6185fcb0202cebdfaf2d11cb7fa[m
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Tue Sep 12 10:08:15 2023 -0500
+
+    cambios carlos
+
+[33mcommit efb873fa68638106eaeb71dc267f9afd7ce17f31[m
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Tue Sep 12 10:07:53 2023 -0500
+
+    pesos de bings
+
+[33mcommit 285b3fab2e63e1760752c245ce86d012ae5a00f0[m
+Author: jmendozar <jharolromelm@gmail.com>
+Date:   Tue Sep 12 10:07:24 2023 -0500
+
+    PACKING LINES
+
+[33mcommit 7f84223d2a405d8d73dca9fdbf945c534378442d[m
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Mon Sep 11 10:48:35 2023 -0500
+
+    asignar bings a linea
+
+[33mcommit f7ea0c9f49d88590ca7c16ebd94b30137b994571[m
+Author: jmendozar <jharolromelm@gmail.com>
+Date:   Fri Sep 8 16:09:40 2023 -0500
+
+    lines process packing graf
+
+[33mcommit 0aec5494e2b1a8962eed4a76c3d2d4164be99ab0[m
+Merge: 406c63fd8 d2d63164b
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Fri Sep 8 16:08:47 2023 -0500
+
+    Merge branch 'dev' of https://gitlab.com/csilva7/SUNEXPERT into dev
+
+[33mcommit 406c63fd82f8b315b36c8cac1b5d40439e0e07ce[m
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Fri Sep 8 16:08:32 2023 -0500
+
+    sssss
+
+[33mcommit d2d63164b67e67a5c3d7ebc5df21de8943d842c8[m
+Author: jmendozar <jharolromelm@gmail.com>
+Date:   Thu Sep 7 15:51:55 2023 -0500
+
+    show and hide button assitance
+
+[33mcommit 6107a0b3ce6166f07fadfeabae4c530ad1889a73[m
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Thu Sep 7 15:08:17 2023 -0500
+
+    filtro de linea en transferencia de gruos
+
+[33mcommit 3873fff60ac7f1552c6a9b4a3981d5ca435beb09[m
+Author: jmendozar <jharolromelm@gmail.com>
+Date:   Thu Sep 7 15:01:18 2023 -0500
+
+    lines packing and inactive person
+
+[33mcommit c11e45112f5611a0e160443d7f1e1a7b0690067b[m
+Merge: 1cf556fcf a0a9c6f90
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Thu Sep 7 14:19:28 2023 -0500
+
+    mergre
+
+[33mcommit 1cf556fcf9b27f8dd544dce59b20fd7339f24eef[m
+Merge: e0aec66f1 3f5a48a8c
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Thu Sep 7 14:17:29 2023 -0500
+
+    carlos
+
+[33mcommit a0a9c6f90dbc262720de4ed6fb54d30c78a3ce82[m
+Merge: b827ec041 128b8bed0
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Wed Sep 6 11:54:37 2023 -0500
+
+    Merge branch 'dev' of https://gitlab.com/csilva7/SUNEXPERT into dev
+
+[33mcommit b827ec0419242248898bbe0058363b376e85e3de[m
+Merge: bdb23ba0a 1eb22a227
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Wed Sep 6 11:50:49 2023 -0500
+
+    Merge branch 'dev' of https://gitlab.com/csilva7/SUNEXPERT into dev
+
+[33mcommit bdb23ba0a08b19e8960aa0bb022ca962cec820a6[m
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Wed Sep 6 11:50:31 2023 -0500
+
+    cambio
+
+[33mcommit 128b8bed0e781b4c2a44b3eae77feebca4c4c9ad[m
+Author: Samir Pazo <samirpazo.to@gmail.com>
+Date:   Wed Sep 6 11:07:03 2023 -0500
+
+    fixed bug foreman harvest
+
+[33mcommit 2de9a8c7dfb1b6839419bf90e4ef383924ddf511[m
+Merge: 4e8e905f0 1eb22a227
+Author: Samir Pazo <samirpazo.to@gmail.com>
+Date:   Wed Sep 6 09:09:07 2023 -0500
+
+    Merge branch 'dev' of https://gitlab.com/csilva7/SUNEXPERT into dev
+
+[33mcommit 1eb22a2270848b1c4b6f7a5adfdda8743b52554f[m
+Author: jmendozar <jharolromelm@gmail.com>
+Date:   Wed Sep 6 09:06:34 2023 -0500
+
+    btn-assistance
+
+[33mcommit 4e8e905f03884fbace969bc7adba4649de3376f9[m
+Merge: 591a46e3e 3f5a48a8c
+Author: Samir Pazo <samirpazo.to@gmail.com>
+Date:   Wed Sep 6 09:06:09 2023 -0500
+
+    Merge branch 'dev' of https://gitlab.com/csilva7/SUNEXPERT into dev
+
+[33mcommit 50770113fc8ce0f9ba0f3dc16a5ae04a37e957c2[m
+Author: jmendozar <jharolromelm@gmail.com>
+Date:   Tue Sep 5 18:18:27 2023 -0500
+
+    merge
+
+[33mcommit e0aec66f17313e1f1e1838622b5df021f64477fb[m
+Author: Carlos Ato <carlosatofrias@gmail.com>
+Date:   Tue Sep 5 18:17:58 2023 -0500
+
+    armado de bings
+
+[33mcommit 3f5a48a8c67d86031619b62469cb64819d3e6bc8[m
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Tue Sep 5 18:16:51 2023 -0500
+
+    cambios para solucionde de bug de samir
+
+[33mcommit 591a46e3e936b9f4a7c52c1101f59a2d8104841f[m
+Merge: f4b570f95 928bc287d
+Author: Samir Pazo <samirpazo.to@gmail.com>
+Date:   Tue Sep 5 17:55:58 2023 -0500
+
+    merge
+
+[33mcommit f4b570f9549810cc95cd252fe9db686a97cfa19d[m
+Author: Samir Pazo <samirpazo.to@gmail.com>
+Date:   Tue Sep 5 17:52:19 2023 -0500
+
+    sampling process
+
+[33mcommit 9901630e246e2d6c40da74d75bddb797693f74b1[m
+Merge: d88384a9a 928bc287d
+Author: Carlos Eduardo Culupú Aquino <eduardoculupu@gmail.com>
+Date:   Tue Sep 5 15:29:51 2023 -0500
+
+    Merge branch 'dev' of https://gitlab.com/csilva7/SUNEXPERT into dev
+
+[33mcommit d88384a9af2a17ccbc74d9020376dd6e75a2e240[m
+Author:

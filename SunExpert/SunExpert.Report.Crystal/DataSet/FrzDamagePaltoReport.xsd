@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="CardWorker" targetNamespace="http://tempuri.org/CardWorker.xsd" xmlns:mstns="http://tempuri.org/CardWorker.xsd" xmlns="http://tempuri.org/CardWorker.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="CardWorker" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="CardWorker" msprop:Generator_UserDSName="CardWorker">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="FrzSamplingReceptionPalta_Report" msprop:Generator_TableClassName="FrzSamplingReceptionPalta_ReportDataTable" msprop:Generator_TableVarName="tableFrzSamplingReceptionPalta_Report" msprop:Generator_TablePropName="FrzSamplingReceptionPalta_Report" msprop:Generator_RowDeletingName="FrzSamplingReceptionPalta_ReportRowDeleting" msprop:Generator_RowChangingName="FrzSamplingReceptionPalta_ReportRowChanging" msprop:Generator_RowEvHandlerName="FrzSamplingReceptionPalta_ReportRowChangeEventHandler" msprop:Generator_RowDeletedName="FrzSamplingReceptionPalta_ReportRowDeleted" msprop:Generator_UserTableName="FrzSamplingReceptionPalta_Report" msprop:Generator_RowChangedName="FrzSamplingReceptionPalta_ReportRowChanged" msprop:Generator_RowEvArgName="FrzSamplingReceptionPalta_ReportRowChangeEvent" msprop:Generator_RowClassName="FrzSamplingReceptionPalta_ReportRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="LOTE" msprop:Generator_ColumnVarNameInTable="columnLOTE" msprop:Generator_ColumnPropNameInRow="LOTE" msprop:Generator_ColumnPropNameInTable="LOTEColumn" msprop:Generator_UserColumnName="LOTE" type="xs:string" minOccurs="0" />
+              <xs:element name="PROVEEDOR" msprop:Generator_ColumnVarNameInTable="columnPROVEEDOR" msprop:Generator_ColumnPropNameInRow="PROVEEDOR" msprop:Generator_ColumnPropNameInTable="PROVEEDORColumn" msprop:Generator_UserColumnName="PROVEEDOR" type="xs:string" minOccurs="0" />
+              <xs:element name="JABAS_x0020_INGRESO" msprop:Generator_ColumnVarNameInTable="columnJABAS_INGRESO" msprop:Generator_ColumnPropNameInRow="JABAS_INGRESO" msprop:Generator_ColumnPropNameInTable="JABAS_INGRESOColumn" msprop:Generator_UserColumnName="JABAS INGRESO" type="xs:string" minOccurs="0" />
+              <xs:element name="PESO_x0020_NETO" msprop:Generator_ColumnVarNameInTable="columnPESO_NETO" msprop:Generator_ColumnPropNameInRow="PESO_NETO" msprop:Generator_ColumnPropNameInTable="PESO_NETOColumn" msprop:Generator_UserColumnName="PESO NETO" type="xs:string" minOccurs="0" />
+              <xs:element name="JABAS_x0020_M" msprop:Generator_ColumnVarNameInTable="columnJABAS_M" msprop:Generator_ColumnPropNameInRow="JABAS_M" msprop:Generator_ColumnPropNameInTable="JABAS_MColumn" msprop:Generator_UserColumnName="JABAS M" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

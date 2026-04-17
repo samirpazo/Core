@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A98B4179-A7C6-49F8-AE8F-3BCC1F582B49}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.HumanResource.ServiceInterface</RootNamespace>
+    <AssemblyName>SunExpert.HumanResource.ServiceInterface</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="IHmnAttendanceRemoteService.cs" />
+    <Compile Include="IHmnCandidateInterviewResponseService.cs" />
+    <Compile Include="IHmnMassiveRecruitmentService.cs" />
+    <Compile Include="IHmnPreviousContractService.cs" />
+    <Compile Include="IHmnPublicRecruitmentContactEventService.cs" />
+    <Compile Include="IHmnPublicRecruitmentService.cs" />
+    <Compile Include="IHmnQRGeneratorServicio.cs" />
+    <Compile Include="IHmnDigitalConsentAriService.cs" />
+    <Compile Include="IHmnRecruitmentProcessService.cs" />
+    <Compile Include="IHmnReportAriStartService.cs" />
+    <Compile Include="IHmnCreationPeriodsService.cs" />
+    <Compile Include="IHmnAgreementMovemt.cs" />
+    <Compile Include="IHmnContractReportService.cs" />
+    <Compile Include="IHmnDangerSSTService.cs" />
+    <Compile Include="IHmnDistributionControlService.cs" />
+    <Compile Include="IHmnDistributionControlWorkerService.cs" />
+    <Compile Include="IHmnOccupationalGroupService.cs" />
+    <Compile Include="IHmnPaymentSlipConfirmedService.cs" />
+    <Compile Include="IHmnRequirementApprovalService.cs" />
+    <Compile Include="IHmnStaffingRequirementService.cs" />
+    <Compile Include="IHmnUtilitiesService.cs" />
+    <Compile Include="IHmnVacationsReportManagementService.cs" />
+    <Compile Include="IHmnHoursReportService.cs" />
+    <Compile Include="IHmnHoursWorkedService.cs" />
+    <Compile Include="IHmnMassiveAssistanceGangService.cs" />
+    <Compile Include="IHmnPersonnelNotSubjectsService.cs" />
+    <Compile Include="IHmnCasualtyListService.cs" />
+    <Compile Include="IHmnAccessProfitPaymentService.cs" />
+    <Compile Include="IHmnAccessRestrictionService.cs" />
+    <Compile Include="IHmnAccessSchedulingService.cs" />
+    <Compile Include="IHmnAssignBusPersonService.cs" />
+    <Compile Include="IHmnRecruitmentCallService.cs" />
+    <Compile Include="IHmnRemoteTasksService.cs" />
+    <Compile Include="IHmnScheduleWorkerDetailService.cs" />
+    <Compile Include="IHmnRemoteWorkService.cs" />
+    <Compile Include="IHmnScheduleWorkerService.cs" />
+    <Compile Include="IHmnSchedulesService.cs" />
+    <Compile Include="IHmnContractListService.cs" />
+    <Compile Include="IHmnBiometricWorkerService.cs" />
+    <Compile Include="IHmnBiometricEquipmentService.cs" />
+    <Compile Include="IHmnBusTurnService.cs" />
+    <Compile Include="IHmnCardService.cs" />
+    <Compile Include="IHmnChangeShiftMassService.cs" />
+    <Compile Include="IHmnConfigSegurityEquipmentService.cs" />
+    <Compile Include="IHmnGenerateTxtService.cs" />
+    <Compile Include="IHmnHolidayService.cs" />
+    <Compile Include="IHmnAgreementService.cs" />
+    <Compile Include="IHmnEducationalLevelService.cs" />
+    <Compile Include="IHmnGangService.cs" />
+    <Compile Include="IHmnHouseholdAllowanceService.cs" />
+    <Compile Include="IHmnAdmonitionService.cs" />
+    <Compile Include="IHmnMarkingService.cs" />
+    <Compile Include="IHmnPreRegisterPersonService.cs" />
+    <Compile Include="IHmnReasonForLivelihoodService.cs" />
+    <Compile Include="IHmnVacationsControlService.cs" />
+    <Compile Include="IHmnVacationsProgramingService.cs" />
+    <Compile Include="IHmnVacationsDetailService.cs" />
+    <Compile Include="IHmnHistoryWorkerService.cs" />
+    <Compile Include="IHmnVacationsService.cs" />
+    <Compile Include="IHmnHierarchicalLevel.cs" />
+    <Compile Include="IHmnVaccineService.cs" />
+    <Compile Include="IHmnWeeklyProjectionService.cs" />
+    <Compile Include="IHmnWokerTabService.cs" />
+    <Compile Include="IHmnWorkerAllowanceService.cs" />
+    <Compile Include="IHmnJournalEntryService.cs" />
+    <Compile Include="IHmnWorkerService.cs" />
+    <Compile Include="IHumanResourceService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232c9-7fa8-4452-beb2-306563ea046d}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9db54817-0ce7-4799-aa7f-1c6a321a6de5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HumanResource.Domain\SunExpert.HumanResource.Domain.csproj">
+      <Project>{397AB920-59F7-4F45-A295-C319C8547B1E}</Project>
+      <Name>SunExpert.HumanResource.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83AE44F1-9ECF-4D75-93FD-A6563CA82E36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

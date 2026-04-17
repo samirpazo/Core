@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BB6C1E10-E26A-4EDB-9C56-E16F84BB8878}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.Management.Service</RootNamespace>
+    <AssemblyName>SunExpert.Management.Service</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ManagementService.cs" />
+    <Compile Include="MngAccessHistoryService.cs" />
+    <Compile Include="MngArchivistService.cs" />
+    <Compile Include="MngAttendanceDeviceService.cs" />
+    <Compile Include="MngEmailService.cs" />
+    <Compile Include="MngRoomReservationService.cs" />
+    <Compile Include="MngAttendanceService.cs" />
+    <Compile Include="MngAuthExitEquipService.cs" />
+    <Compile Include="MngDetractionService.cs" />
+    <Compile Include="MngMonitoringBusService.cs" />
+    <Compile Include="MngParkingPermitRegisterService.cs" />
+    <Compile Include="MngParkingPermitService.cs" />
+    <Compile Include="MngProgrammingVehicleService.cs" />
+    <Compile Include="MngFuelVoucherService.cs" />
+    <Compile Include="MngVehicleService.cs" />
+    <Compile Include="MngInstructionService.cs" />
+    <Compile Include="MngInstructionSubjectService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoW\SunExpert.Framework.DataUoW.csproj">
+      <Project>{367E16CD-85BB-49FF-91AD-42AAB57A1916}</Project>
+      <Name>SunExpert.Framework.DataUoW</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.RepositoryInterface\SunExpert.General.RepositoryInterface.csproj">
+      <Project>{22712FD4-92F5-4342-9B90-62886FD7DB35}</Project>
+      <Name>SunExpert.General.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Mail\SunExpert.Helper.Mail.csproj">
+      <Project>{ef5f2729-e0a2-477d-a3b3-779f8e0ea016}</Project>
+      <Name>SunExpert.Helper.Mail</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9DB54817-0CE7-4799-AA7F-1C6A321A6DE5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Logger\SunExpert.Logger.csproj">
+      <Project>{DD5EAC4F-DBF5-425D-A2F5-842E951C64A3}</Project>
+      <Name>SunExpert.Logger</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Management.Domain\SunExpert.Management.Domain.csproj">
+      <Project>{46E0E449-DF91-48BA-BFDF-8F4B6AB39EA8}</Project>
+      <Name>SunExpert.Management.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Management.RepositoryInterface\SunExpert.Management.RepositoryInterface.csproj">
+      <Project>{C4EA145C-4C8A-4CF0-B3AB-9A6A5D11150A}</Project>
+      <Name>SunExpert.Management.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Management.Repository\SunExpert.Management.Repository.csproj">
+      <Project>{F1B18896-4F85-4500-9FFF-65BDCD349AEF}</Project>
+      <Name>SunExpert.Management.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Management.ServiceInterface\SunExpert.Management.ServiceInterface.csproj">
+      <Project>{BE33E8AC-324D-459E-A45A-8B5F8F30082D}</Project>
+      <Name>SunExpert.Management.ServiceInterface</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

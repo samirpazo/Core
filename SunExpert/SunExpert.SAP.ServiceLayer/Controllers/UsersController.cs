@@ -1,0 +1,92 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Options;
+using Newtonsoft.Json;
+using SunExpert.SAP.ServiceLayer.Helpers;
+using SunExpert.SAP.ServiceLayer.Models;
+using System;
+using System.Net.Http;
+using System.Text;
+using System.Threading.Tasks;
+
+[ApiController]
+[Route("[controller]")]
+public class UsersController : ControllerBase
+{
+    private readonly HttpClient _httpClient;
+    private readonly string _baseUrl;
+
+    public UsersController(IHttpClientFactory httpClientFactory, IOptions<SapServiceLayerSettings> sapOptions)
+    {
+        _httpClient = httpClientFactory.CreateClient("SapClient");
+        _baseUrl = sapOptions.Value.BaseUrl;
+    }
+
+    [HttpPatch("Users")]
+    public async Task<IActionResult> Users_Pach(Users usersData, int UssUserID, string sessionID)
+    {
+        try
+        {
+            if (string.IsNullOrEmpty(sessionID))
+            {
+                return Unauthorized("No hay sesión activa en SAP. Realiza login primero.");
+            }
+
+            if (usersData == null)
+            {
+                return BadRequest(new
+                {
+                    error = "El objeto orders es nulo.",
+                    receivedPayload = usersData
+                });
+            }
+
+            var jsonContent = new StringContent(JsonConvert.SerializeObject(usersData), Encoding.UTF8, "application/json");
+
+            using var request = new HttpRequestMessage(HttpMethod.Patch, $"{_baseUrl}/Users({UssUserID})");
+
+
+            request.Headers.TryAddWithoutValidation("Cookie", $"B1SESSION={sessionID}");
+            request.Content = jsonContent;
+
+            var response = await _httpClient.SendAsync(request);
+
+            if (response.IsSuccessStatusCode)
+            {
+                var responseData = await response.Content.ReadAsStringAsync();
+                return Ok(responseData);
+            }
+            else
+            {
+                var errorResponse = await response.Content.ReadAsStringAsync();
+
+                var helper = new ErrorHelper("Resources/errors.json");
+                var userFriendlyMessage = helper.GetMessageFromException(errorResponse);
+
+                if (userFriendlyMessage == helper.GetDefaultMessage())
+                {
+                    return StatusCode((int)response.StatusCode, new { userFriendlyMessage, error = errorResponse });
+                }
+                else
+                {
+                    return StatusCode((int)response.StatusCode, userFriendlyMessage);
+                }
+            }
+        }
+        catch (Exception e)
+        {
+            var baseMessage = e.GetBaseException().Message;
+
+            var helper = new ErrorHelper("Resources/errors.json");
+            var userFriendlyMessage = helper.GetMessageFromException(baseMessage);
+
+            if (userFriendlyMessage == helper.GetDefaultMessage())
+            {
+                return BadRequest(new { userFriendlyMessage, error = baseMessage });
+            }
+            else
+            {
+                return BadRequest(userFriendlyMessage);
+            }
+        }
+    }
+}

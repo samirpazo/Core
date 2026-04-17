@@ -1,0 +1,131 @@
+.grafLine{
+    width: 70px;
+    height:auto ;
+    background-color:#778899;
+    border-radius: 5px;
+    margin:0px 0px 0px 0px;
+    position: relative;
+    float: none;
+}
+.grafLineEndProcess{
+    width: 70px;
+    height: auto;
+    background-color: #778899;
+    margin: 0px 0px 0px 0px;
+    position: relative;
+    float: none;
+    text-align: center;
+    padding: 9px 0px 14px 25px;
+}
+.containerLine{
+    width:auto; 
+    height: auto;
+    border-style: solid;
+    border-color: white;
+    margin:0px 0px 0px 0px;
+    position: relative;
+    float: none;
+    text-align: center;
+    display: flex;
+    align-items: stretch;
+}
+.lineSide{
+    width: 85px;
+    /* height: auto;
+    border-style: dotted;
+    border-color: white;
+    position: relative;
+    float: none;
+    text-align: center; */
+    margin: 0px 5px;
+}
+.grafLineMain{  /* CONTENEDOR PRINCIPAL DE LA LINEA */
+    display: flex;
+    align-items: stretch;
+    position: relative;
+    float: none;
+    text-align: center;
+    border-style: dotted;
+    border-color: white;                              
+}
+.containerLineLocked{
+    width:auto; 
+    height: auto;
+    border-style: dotted;
+    border-color:orange;
+    border-radius: 10px;
+    border-width: 2px;
+    margin:0px 0px 0px 0px;
+    position: relative;
+    float: none;
+    text-align: center;
+    display: flex;
+    align-items: stretch;
+    pointer-events: none;
+    opacity: 0.5;
+}
+.relojito {
+	width:auto;
+	height: auto;
+	border-width: 1px;
+	border-style: solid;
+	border-color: rgb(160, 159, 159);
+	border-radius: 4px;
+	padding: 3px;
+}
+.textLineVertical{
+    writing-mode: vertical-lr; 
+    text-orientation: upright;
+    color: white;
+    font-size: 9pt;
+    text-align: center;
+}
+.stationWork{
+    width:80px; 
+    height:auto ;
+    border-style: solid;
+    border-color: blue;
+    border-width: 1px;
+    border-radius: 10px;
+    margin:5px 0px 0px 0px;
+}
+
+.stationStock{
+    width:80px; 
+    height:auto ;
+    border-style: solid;
+    border-color: red;
+    border-width: 1px;
+    border-radius: 10px;
+    margin:5px 0px 0px 0px;
+}
+.stationWorkCpntFree{
+    width:80px; 
+    height:auto ;
+    cursor: pointer;
+    background-color: #4eca8a;
+    color: #ffffff;
+    border-radius: 5px; 
+    margin:0px 0px 12px 0px;
+    padding: 7px 0px;
+}
+.stationWorkCpntBusy{
+    width:80px; 
+    height:auto ;
+    cursor: pointer;
+    background-color: #dc3545;
+    color: #ffffff;
+    border-radius: 5px; 
+    margin:0px 0px 12px 0px;
+    padding: 7px 0px;
+}
+.dollInTable{
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: salmon;
+    position: relative;
+    display: block;
+    float: none;
+    margin: -4px 0px -16px -7px;
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "SUNSHINE Team",
+  "classifications": ["SUNSHINE", "CRUD"],
+  "name": "SUNSHINE Clean CRUD Generator",
+  "identity": "SUNSHINE.CleanCrud",
+  "shortName": "sunexpert-crud",
+  "tags": {
+    "language": "C#",
+    "type": "item"
+  },
+  "sourceName": "__Entity__",
+  "preferNameDirectory": false,
+  "symbols": {
+    "Entity": {
+      "type": "parameter",
+      "datatype": "string",
+      "description": "Nombre de la entidad (ej: BusTurn)",
+      "replaces": "__Entity__",
+      "fileRename": "__Entity__",
+      "isRequired": true,
+      "shortName": "E" 
+    },
+    "Prefix": {
+      "type": "parameter",
+      "datatype": "string",
+      "description": "Prefijo de la tabla/clase (ej: Hmn)",
+      "replaces": "__Prefix__",
+      "fileRename": "__Prefix__",
+      "isRequired": true,
+      "shortName": "p"
+    },
+    "Module": {
+      "type": "parameter",
+      "datatype": "string",
+      "description": "Nombre del Modulo/Proyecto (ej: HumanResource)",
+      "replaces": "__Module__",
+      "fileRename": "__Module__",
+      "isRequired": true,
+      "shortName": "M"
+    },
+    "IdParam": {
+      "type": "parameter",
+      "datatype": "string",
+      "description": "Nombre de la Primary Key (Opcional).",
+      "shortName": "ID"
+    },
+    "Id": {
+      "type": "generated",
+      "generator": "coalesce",
+      "parameters": {
+        "sourceVariableName": "IdParam",
+        "fallbackVariableName": "IdDefaultCalc"
+      },
+      "replaces": "__Id__"
+    },
+    "IdDefaultCalc": {
+      "type": "generated",
+      "generator": "join",
+      "parameters": {
+        "symbols": [
+          { "type": "ref", "value": "Prefix" },
+          { "type": "const", "value": "ID" }
+        ]
+      }
+    }
+  }
+}

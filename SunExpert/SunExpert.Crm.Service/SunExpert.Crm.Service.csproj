@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B9988BE7-6B45-4F0B-80D4-D6B857D6D437}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.Crm.Service</RootNamespace>
+    <AssemblyName>SunExpert.Crm.Service</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CrmHomeService.cs" />
+    <Compile Include="CrmSalesOrderService.cs" />
+    <Compile Include="CrmService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Crm.Domain\SunExpert.Crm.Domain.csproj">
+      <Project>{307f471e-ea07-474b-8bf5-2acc0604b9a4}</Project>
+      <Name>SunExpert.Crm.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Crm.RepositoryInterface\SunExpert.Crm.RepositoryInterface.csproj">
+      <Project>{6A4D249F-3996-4FC9-9412-9ED2048696AE}</Project>
+      <Name>SunExpert.Crm.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Crm.Repository\SunExpert.Crm.Repository.csproj">
+      <Project>{0d7bf04c-f3bc-4524-9fde-319cb0ac0d74}</Project>
+      <Name>SunExpert.Crm.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Crm.ServiceInterface\SunExpert.Crm.ServiceInterface.csproj">
+      <Project>{5ccb776c-fbd3-45d4-9933-1985d629273e}</Project>
+      <Name>SunExpert.Crm.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataContextInterface\SunExpert.Framework.DataContextInterface.csproj">
+      <Project>{eb47dfef-f3d2-45f4-aa67-81e02a8e6371}</Project>
+      <Name>SunExpert.Framework.DataContextInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataContext\SunExpert.Framework.DataContext.csproj">
+      <Project>{d6dc85d8-8863-4669-8bf9-2861c00cb5e3}</Project>
+      <Name>SunExpert.Framework.DataContext</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{e9f95ca0-c0e2-4471-a0e5-f96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepository\SunExpert.Framework.DataRepository.csproj">
+      <Project>{33f6c536-00b1-4e71-8275-060c22b54b47}</Project>
+      <Name>SunExpert.Framework.DataRepository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6bdf7c41-4cca-43f0-802a-e16caffe56b5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoW\SunExpert.Framework.DataUoW.csproj">
+      <Project>{367e16cd-85bb-49ff-91ad-42aab57a1916}</Project>
+      <Name>SunExpert.Framework.DataUoW</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9db54817-0ce7-4799-aa7f-1c6a321a6de5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

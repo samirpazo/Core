@@ -1,0 +1,232 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2A26E593-0AA1-43E0-B0F9-D56A6043043A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.HumanResource.Service</RootNamespace>
+    <AssemblyName>SunExpert.HumanResource.Service</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Interop.SAPbobsCOM">
+      <HintPath>..\References\Interop.SAPbobsCOM.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.SignalR.Client, Version=2.4.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.SignalR.Client.2.4.1\lib\net45\Microsoft.AspNet.SignalR.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Build.Utilities.v4.0" />
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.6.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net.Http.WebRequest" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="HmnAttendanceRemoteService.cs" />
+    <Compile Include="HmnCalculateStatusPermissionService.cs" />
+    <Compile Include="HmnCalculateStatusService.cs" />
+    <Compile Include="HmnCalculateStatusSheduleService.cs" />
+    <Compile Include="HmnCandidateInterviewResponseService.cs" />
+    <Compile Include="HmnMassiveRecruitmentService.cs" />
+    <Compile Include="HmnPreviousContractService.cs" />
+    <Compile Include="HmnPublicRecruitmentContactEventService.cs" />
+    <Compile Include="HmnPublicRecruitmentService.cs" />
+    <Compile Include="HmnQRGeneratorService.cs" />
+    <Compile Include="HmnDigitalConsentAriService.cs" />
+    <Compile Include="HmnRecruitmentProcessService.cs" />
+    <Compile Include="HmnReportAriStartService.cs" />
+    <Compile Include="HmnHierarchicalLevelService.cs" />
+    <Compile Include="HmnOccupationalGroupService.cs" />
+    <Compile Include="HmnCreationPeriodsService.cs" />
+    <Compile Include="HmnAgreementMovemt.cs" />
+    <Compile Include="HmnContractReportService.cs" />
+    <Compile Include="HmnDangerSSTService.cs" />
+    <Compile Include="HmnDistributionControlService.cs" />
+    <Compile Include="HmnDistributionControlWorkerService.cs" />
+    <Compile Include="HmnPaymentSlipConfirmedService.cs" />
+    <Compile Include="HmnRequirementApprovalService.cs" />
+    <Compile Include="HmnStaffingRequirementService.cs" />
+    <Compile Include="HmnUtilitiesService.cs" />
+    <Compile Include="HmnVacationsReportManagementService.cs" />
+    <Compile Include="HmnHoursReportService.cs" />
+    <Compile Include="HmnHoursWorkedService.cs" />
+    <Compile Include="HmnMassiveAssistanceGangService.cs" />
+    <Compile Include="HmnPersonnelNotSubjectsService.cs" />
+    <Compile Include="HmnCasualtyListService.cs" />
+    <Compile Include="HmnAccessProfitPaymentService.cs" />
+    <Compile Include="HmnAccessRestrictionService.cs" />
+    <Compile Include="HmnAccessShedulingService.cs" />
+    <Compile Include="HmnAssignBusPersonService.cs" />
+    <Compile Include="HmnRecruitmentCallService.cs" />
+    <Compile Include="HmnRemoteTasksService.cs" />
+    <Compile Include="HmnRemoteWorkService.cs" />
+    <Compile Include="HmnScheduleWorkerDetailService.cs" />
+    <Compile Include="HmnScheduleWorkerService.cs" />
+    <Compile Include="HmnSchedulesService.cs" />
+    <Compile Include="HmnBiometricWorkerService.cs" />
+    <Compile Include="HmnBiometricEquipmentService.cs" />
+    <Compile Include="HmnBusTurnService.cs" />
+    <Compile Include="HmnCardService.cs" />
+    <Compile Include="HmnChangeShiftMassService.cs" />
+    <Compile Include="HmnConfigSegurityEquipmentService.cs" />
+    <Compile Include="HmnGenerateTxtService.cs" />
+    <Compile Include="HmnHolidayService.cs" />
+    <Compile Include="HmnAgreementService.cs" />
+    <Compile Include="HmnEducationalLevelService.cs" />
+    <Compile Include="HmnGangService.cs" />
+    <Compile Include="HmnJournalEntryService.cs" />
+    <Compile Include="HmnAdmonitionService.cs" />
+    <Compile Include="HmnHouseholdAllowanceService.cs" />
+    <Compile Include="HmnMarkingService.cs" />
+    <Compile Include="HmnPreRegisterPersonService.cs" />
+    <Compile Include="HmnReasonForLivelihoodService.cs" />
+    <Compile Include="HmnCalculateStatusUtilsService.cs" />
+    <Compile Include="HmnVacationsControlService.cs" />
+    <Compile Include="HmnVacationsProgramingService.cs" />
+    <Compile Include="HmnVacationsDetailService.cs" />
+    <Compile Include="HmnHistoryWorkerService.cs" />
+    <Compile Include="HmnVacationsService.cs" />
+    <Compile Include="HmnVaccineService.cs" />
+    <Compile Include="HmnWeeklyProjectionService.cs" />
+    <Compile Include="HmnWorkerAllowanceService.cs" />
+    <Compile Include="HmnContractListService.cs" />
+    <Compile Include="HmnWorkerService.cs" />
+    <Compile Include="HmnWorkerTabService.cs" />
+    <Compile Include="HumanResourceService.cs" />
+    <Compile Include="OrganizationLevelService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Accounting.RepositoryInterface\SunExpert.Accounting.RepositoryInterface.csproj">
+      <Project>{4a7969bd-6749-461a-8ebf-0eb4648b88ba}</Project>
+      <Name>SunExpert.Accounting.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Accounting.Repository\SunExpert.Accounting.Repository.csproj">
+      <Project>{5256d47c-51f7-4585-930b-33e86ff2ca9d}</Project>
+      <Name>SunExpert.Accounting.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoW\SunExpert.Framework.DataUoW.csproj">
+      <Project>{367E16CD-85BB-49FF-91AD-42AAB57A1916}</Project>
+      <Name>SunExpert.Framework.DataUoW</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Encrypt\SunExpert.Framework.Encrypt.csproj">
+      <Project>{eae4dcd3-965d-4ef8-b2cb-645ca1dd359b}</Project>
+      <Name>SunExpert.Framework.Encrypt</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Enum\SunExpert.Framework.Enum.csproj">
+      <Project>{9BF82477-556B-4704-B6E8-A6FA57D9C788}</Project>
+      <Name>SunExpert.Framework.Enum</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232C9-7FA8-4452-BEB2-306563EA046D}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9db54817-0ce7-4799-aa7f-1c6a321a6de5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.SAP\SunExpert.Helper.SAP.csproj">
+      <Project>{9E502DD7-DFDF-44C4-8F31-DEB7F4D959B9}</Project>
+      <Name>SunExpert.Helper.SAP</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Service\SunExpert.Helper.Service.csproj">
+      <Project>{ed257832-e512-4152-903e-846e64920636}</Project>
+      <Name>SunExpert.Helper.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HumanResource.Domain\SunExpert.HumanResource.Domain.csproj">
+      <Project>{397AB920-59F7-4F45-A295-C319C8547B1E}</Project>
+      <Name>SunExpert.HumanResource.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HumanResource.RepositoryInterface\SunExpert.HumanResource.RepositoryInterface.csproj">
+      <Project>{DC3C513A-68CE-43CD-9427-591D3A491EE5}</Project>
+      <Name>SunExpert.HumanResource.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HumanResource.Repository\SunExpert.HumanResource.Repository.csproj">
+      <Project>{BF7FF3AB-7172-4B59-88FA-C140558852F9}</Project>
+      <Name>SunExpert.HumanResource.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HumanResource.ServiceInterface\SunExpert.HumanResource.ServiceInterface.csproj">
+      <Project>{a98b4179-a7c6-49f8-ae8f-3bcc1f582b49}</Project>
+      <Name>SunExpert.HumanResource.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Logger\SunExpert.Logger.csproj">
+      <Project>{DD5EAC4F-DBF5-425D-A2F5-842E951C64A3}</Project>
+      <Name>SunExpert.Logger</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83AE44F1-9ECF-4D75-93FD-A6563CA82E36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

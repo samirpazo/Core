@@ -1,0 +1,428 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{DD1C8FEB-3671-4AA2-8217-B364C5691B5D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Sunexpert.FreshProduction.Domain</RootNamespace>
+    <AssemblyName>Sunexpert.FreshProduction.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customize\Albaran\PrfAlbaranLotCE.cs" />
+    <Compile Include="Customize\CaliberReportMachine\PrfMachineCalibrationReportCE.cs" />
+    <Compile Include="Customize\CaliberReportMachine\PrfReportCalibratePDF.cs" />
+    <Compile Include="Customize\GenParameterQRCE.cs" />
+    <Compile Include="Customize\HydrothermalReport\HydrothermalReportCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\PrfLotProdCalibratedCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\PrfLotProdCalibratedKGCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\PrfLotProdCalibratedSupplyCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\PrfLotProdCalibratedSupplyPalletCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\PrfLotProdPackingKGCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\PrfLotProdSupplyPalletArmedCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\PrfLotProdSupplyPalletCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\PrfLotProdSupplyPalletSendCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\PrfLotProdSupplyPrintDetailQRCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\PrfLotProdSupplyPrintQRCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedDaysCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedDiscardDamageDayCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedDiscardDamageWeeklyCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedDiscartDamageCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedDiscartDamagePtjeCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedEventSelectionCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibrateDiscardDamageLotCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedReportCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedReportProducerCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedReportProducerOriginCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedReportProducerTypeCropCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedReportProducerVarietyCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfLotProdCalibratedWeeklyCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfPercentCalibratedLotProducerCE.cs" />
+    <Compile Include="Customize\LotProductionCalibrated\Report\PrfPercentCalibratedProducerCE.cs" />
+    <Compile Include="Customize\LotProductionPacking\Report\PrfShippingProductionReportCE.cs" />
+    <Compile Include="Customize\Maintenance\MaintenanceZonLocationCE.cs" />
+    <Compile Include="Customize\Maintenance\PrfMaintenanceGeneralCE.cs" />
+    <Compile Include="Customize\PrfActivityAreaCE.cs" />
+    <Compile Include="Customize\PrfAlbaranCaliberSapCE.cs" />
+    <Compile Include="Customize\PrfAlbaranSapCE.cs" />
+    <Compile Include="Customize\PrfAlbaranSapLotCE.cs" />
+    <Compile Include="Customize\PrfAssignCaliberPersonPermissionsCE.cs" />
+    <Compile Include="Customize\PrfAssignTurnWorKerDetailCE.cs" />
+    <Compile Include="Customize\PrfBrixColorCultiveCE.cs" />
+    <Compile Include="Customize\PrfChamberWarehouseCE.cs" />
+    <Compile Include="Customize\PrfCoolingChamberBatchExcelCE.cs" />
+    <Compile Include="Customize\PrfChamberPositionCE.cs" />
+    <Compile Include="Customize\PrfChamber\PrfZitrapChamberCE.cs" />
+    <Compile Include="Customize\PrfChamber\PrfZitrapTemperatureCE.cs" />
+    <Compile Include="Customize\PrfCoolingChamberCE.cs" />
+    <Compile Include="Customize\PrfCreatePalletTempCE.cs" />
+    <Compile Include="Customize\PrfCreatePalletTempMirrorAllCE.cs" />
+    <Compile Include="Customize\PrfCreatePalletTempMirrorListCE.cs" />
+    <Compile Include="Customize\PrfDistributionPalletTemperatureTunnelCE.cs" />
+    <Compile Include="Customize\PrfEntryMaterialRawCE.cs" />
+    <Compile Include="Customize\PrfHydrothermalTreatmentReportCE.cs" />
+    <Compile Include="Customize\PrfIncidenceContainerCE.cs" />
+    <Compile Include="Customize\PrfIncidenceLayette\PrfIncidenceCE.cs" />
+    <Compile Include="Customize\PrfIncidenceLiquidationCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfCreateLayetteDetailCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfLayetteCoolingCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfLayetteDetailOnFloorCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfLayetteDetailTableOnFloorCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfLayetteFilterCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfLayettePositionCE.cs" />
+    <Compile Include="Customize\PrfListTreatment\TreatmentCE.cs" />
+    <Compile Include="Customize\PrfLotDiscartDamage\PrfDiscartDamageCultiveCE__.cs" />
+    <Compile Include="Customize\PrfLayette\PrfLayetteCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfLayetteDetailCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfLayetteFormedCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfLayettePalletCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfLayetteParihuelaDetailCE.cs" />
+    <Compile Include="Customize\PrfLotDiscartBrixCE.cs" />
+    <Compile Include="Customize\PrfLotDiscartBrixColorCE.cs" />
+    <Compile Include="Customize\PrfLotDiscartBrixDetailCE.cs" />
+    <Compile Include="Customize\PrfLotDiscartDamage\PrfLotDiscartDamageCE.cs" />
+    <Compile Include="Customize\PrfLotDiscartDamage\PrfLotDiscartDamageHeaderCE.cs" />
+    <Compile Include="Customize\PrfLotProdSupplyPalletSendTransferCE.cs" />
+    <Compile Include="Customize\PrfLotRejectedByMatureCE.cs" />
+    <Compile Include="Customize\PrfOrderRequestCalibratedCE.cs" />
+    <Compile Include="Customize\PrfOrderRequestCalibratedDetailCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshGetCertificateCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshOrdersCE.cs" />
+    <Compile Include="Customize\PrfPackingParihuelaHideCE.cs" />
+    <Compile Include="Customize\PrfPackingPreGeneratedReportCE.cs" />
+    <Compile Include="Customize\PrfPackingPreSenasaGeneratedExcelCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingCustomerCE___.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingDetailCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingLotProductionCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingOrderCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingOrderFabricationData2CE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingOrderFabricationDataCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingOrderFabricationCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingOrderFabricationDetailCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingOrderProductionCE___.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingPreGeneratedCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingPreSenasaGeneratedCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingSearchCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingShipmentCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPalletPrePackingCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPalletPrePackingDetailCE.cs" />
+    <Compile Include="Customize\PrfReceptionFreshUnloadExcelCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshAnalysisGuideCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshCorrelative.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshHeavyCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshKGCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshTransferCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionUnloadGuideCE.cs" />
+    <Compile Include="Customize\PrfSampleQualityBrixCE.cs" />
+    <Compile Include="Customize\PrfSamples\PrfBrixCE.cs" />
+    <Compile Include="Customize\PrfSamples\PrfBrixColorDetailCE.cs" />
+    <Compile Include="Customize\PrfSamples\PrfBrixDetailCE.cs" />
+    <Compile Include="Customize\PrfChamberCE.cs" />
+    <Compile Include="Customize\PrfCompanyCE.cs" />
+    <Compile Include="Customize\Albaran\PrfAlbaranCE.cs" />
+    <Compile Include="Customize\Albaran\PrfAlbaranCaliberCE.cs" />
+    <Compile Include="Customize\Albaran\PrfAlbaranQualityCE.cs" />
+    <Compile Include="Customize\PrfCountingBoxesPresentationCE.cs" />
+    <Compile Include="Customize\PrfCreatePalletCE.cs" />
+    <Compile Include="Customize\PrfDetailaDiscartLprCE.cs" />
+    <Compile Include="Customize\PrfDetailWeighedByBatchCE.cs" />
+    <Compile Include="Customize\PrfLotProductionDiscartCE.cs" />
+    <Compile Include="Customize\PrfIgvAffectationCE.cs" />
+    <Compile Include="Customize\PrfPacking\PrfPackingStretcherCE.cs" />
+    <Compile Include="Customize\PrfLotProduction_LotDiscartCE.cs" />
+    <Compile Include="Customize\PrfPriceCE.cs" />
+    <Compile Include="Customize\PrfReasonableExpectationsCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfProcessLayetteCE.cs" />
+    <Compile Include="Customize\PrfPrintLabelCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshDriverCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshFundsCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshGangCE.cs" />
+    <Compile Include="Customize\PrfReceptionFresh\PrfReceptionFreshTransportCE.cs" />
+    <Compile Include="Customize\PrfSamples\PrfSampleDamageCultiveCE.cs" />
+    <Compile Include="Customize\PrfSamples\PrfSampleLotCE.cs" />
+    <Compile Include="Customize\PrfSamples\PrfSampleQualityCE.cs" />
+    <Compile Include="Customize\PrfSamples\PrfSampleQualityDamageCE.cs" />
+    <Compile Include="Customize\PrfSamples\PrfSampleQualityDamageDetailCE.cs" />
+    <Compile Include="Customize\PrfSamples\PrfSampleQualityDamageHeadCE.cs" />
+    <Compile Include="Customize\PrfSamples\PrfSampleQualityDetailCE.cs" />
+    <Compile Include="Customize\PrfScaffoldCE.cs" />
+    <Compile Include="Customize\PrfSenasa41CE.cs" />
+    <Compile Include="Customize\PrfSupplingFruitCE.cs" />
+    <Compile Include="Customize\PrfSupplyingCE.cs" />
+    <Compile Include="Customize\PrfSupplyingDetailCE.cs" />
+    <Compile Include="Customize\PrfSupplyingEarringCE.cs" />
+    <Compile Include="Customize\PrfTagBalerCE.cs" />
+    <Compile Include="Customize\PrfTagLotproductionCE.cs" />
+    <Compile Include="Customize\PrfTagPresentationSupervisorCE.cs" />
+    <Compile Include="Customize\PrfTagSupervisorCE.cs" />
+    <Compile Include="Customize\PrfTank\PrfTankCE.cs" />
+    <Compile Include="Customize\PrfTank\PrfTankDetailCE.cs" />
+    <Compile Include="Customize\PrfTank\PrfTankLayetteCE.cs" />
+    <Compile Include="Customize\PrfTemperaturePallet\PrfTemperaturePalletEnvironmentCE.cs" />
+    <Compile Include="Customize\PrfTemperaturePallet\PrfTemperaturePalletPulpeCE.cs" />
+    <Compile Include="Customize\PrfTimeCaliberCE.cs" />
+    <Compile Include="Customize\PrfTraceability\PrfTraceabilityEuropaCE.cs" />
+    <Compile Include="Customize\PrfTrunPresentation\PrfTagPresentationSupervisorCountCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfPackersCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfPresentationConfigCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfReceptionFreshUnloadCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnConfigCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnInProcessCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnPresentationCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReasonStopCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReport\PrfTurnWorkerTransferCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReport\ReportCalibratedCon\PrfTurnCalibratedSupplyAllCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReport\ReportCalibratedCon\PrfTurnCalibratedSupplyCaliberCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReport\ReportCalibratedCon\PrfTurnCalibratedSupplyCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReport\ReportEuropa\PrfTurnPackingEurHeaderCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReport\ReportEuropa\PrfTurnPackingEurKGCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReport\ReportEuropa\PrfTurnPackingEurStopCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReport\ReportEuropa\PrfTurnPackingEurSupplyingCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReport\ReportEuropa\PrfTurnPackingEurWorkerCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReport\ReportReceptionFresh\PrfTurnReceptionFreshTruckCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnReport\ReportReceptionFresh\PrfTurnReceptionFreshUnloadStopCE.cs" />
+    <Compile Include="Customize\PrfTurn\PrfTurnStopCE.cs" />
+    <Compile Include="Customize\PrfWeighedByBatch\PrfWeighedByBatchCE.cs" />
+    <Compile Include="Customize\PrfWeighedByBatch\PrfWeighedByBatchDoorCE.cs" />
+    <Compile Include="Customize\PrfWeighedByBatch\PrfWeighedByBatchGuideCE.cs" />
+    <Compile Include="Customize\PrfWeighedByBatch\PrfWeighedParamConfigCE.cs" />
+    <Compile Include="Customize\ReworkCE.cs" />
+    <Compile Include="Customize\SlsBoardingScheduleCE\SlsBoarningScheduleCE.cs" />
+    <Compile Include="Customize\SlsBoardingScheduleCE\SlsBoarningScheduleDetailCE.cs" />
+    <Compile Include="Entity\LotProductionCalibrated\PrfLotProdCalibratedSupply.cs" />
+    <Compile Include="Entity\LotProductionCalibrated\PrfLotProdSupplyPallet.cs" />
+    <Compile Include="Entity\LotProductionCalibrated\PrfLotProdSupplyPalletTransfer.cs" />
+    <Compile Include="Entity\LotProductionCalibrated\PrfOrderRequestCalibratedDetail.cs" />
+    <Compile Include="Entity\Maintenance\MaintenanceZonLocation.cs" />
+    <Compile Include="Entity\Maintenance\PrfMaintenanceGeneral.cs" />
+    <Compile Include="Entity\PrfReceptionFresh\PrfOrdersProjection.cs" />
+    <Compile Include="Entity\PrfPackingSAPProgress.cs" />
+    <Compile Include="Entity\PrfReceptionFresh\FrzTypeChange.cs" />
+    <Compile Include="Entity\PrfReceptionFresh\PrfSaveOrder.cs" />
+    <Compile Include="Entity\PrfSAPServiceLayer.cs" />
+    <Compile Include="Entity\PrfAlbaran\PrfAlbaranCardCode.cs" />
+    <Compile Include="Entity\PrfReceptionFreshDataUpdate.cs" />
+    <Compile Include="Entity\PrfClosePallet.cs" />
+    <Compile Include="Entity\SupplyingOfLots.cs" />
+    <Compile Include="Entity\PrfTasProducerData.cs" />
+    <Compile Include="Entity\PrfReceptionFreshData.cs" />
+    <Compile Include="Entity\PrfActivityArea.cs" />
+    <Compile Include="Entity\PrfAlbaranCaliberSap.cs" />
+    <Compile Include="Entity\PrfAlbaranSap.cs" />
+    <Compile Include="Entity\PrfAlbaran\PrfAlbaranSAP.cs" />
+    <Compile Include="Entity\PrfArmedFinishedProductHydration.cs" />
+    <Compile Include="Entity\PrfAssignCaliberPerson.cs" />
+    <Compile Include="Entity\PrfAssignTurnWorKerDetail.cs" />
+    <Compile Include="Entity\PrfBrix.cs" />
+    <Compile Include="Entity\PrfBrixColorDetail.cs" />
+    <Compile Include="Entity\PrfBrixDetail.cs" />
+    <Compile Include="Entity\PrfChamber.cs" />
+    <Compile Include="Entity\PrfBrixColorCultive.cs" />
+    <Compile Include="Entity\PrfChamberColumn.cs" />
+    <Compile Include="Entity\PrfChamberPosition.cs" />
+    <Compile Include="Entity\PrfChamberRows.cs" />
+    <Compile Include="Entity\PrfContainer.cs" />
+    <Compile Include="Entity\PrfCoolingChamber.cs" />
+    <Compile Include="Entity\PrfCountingBoxesPresentation.cs" />
+    <Compile Include="Entity\PrfCreatePalletTemp.cs" />
+    <Compile Include="Entity\PrfFsmaChange.cs" />
+    <Compile Include="Entity\PrfDiscartDamageCultive.cs" />
+    <Compile Include="Entity\PrfDiscartDamage\PrfLotDiscartDamageHeader.cs" />
+    <Compile Include="Entity\PrfIncidenceContainer.cs" />
+    <Compile Include="Entity\PrfIncidenceLiquidation.cs" />
+    <Compile Include="Entity\PrfLayette\PrfCreateLayetteDetail.cs" />
+    <Compile Include="Entity\PrfLayette\PrfLayette.cs" />
+    <Compile Include="Entity\PrfLayette\PrfLayetteDetail.cs" />
+    <Compile Include="Entity\PrfLayette\PrfLayetteFrozen.cs" />
+    <Compile Include="Entity\PrfLayette\PrfLayetteFrozenDetail.cs" />
+    <Compile Include="Entity\PrfLayette\PrfLayettePosition.cs" />
+    <Compile Include="Entity\PrfLayette\PrfLayetteRework.cs" />
+    <Compile Include="Entity\PrfLayette\PrfProcessLayette.cs" />
+    <Compile Include="Entity\PrfLiquidationOV.cs" />
+    <Compile Include="Entity\PrfLotDiscartBrix.cs" />
+    <Compile Include="Entity\PrfLotDiscartBrixColor.cs" />
+    <Compile Include="Entity\PrfLotDiscartBrixDetail.cs" />
+    <Compile Include="Entity\PrfDetailaDiscartLpr.cs" />
+    <Compile Include="Entity\PrfDiscartDamage\PrfLotDiscartDamage.cs" />
+    <Compile Include="Entity\PrfLotProductionDiscart.cs" />
+    <Compile Include="Entity\PrfDetailWeighedByBatch.cs" />
+    <Compile Include="Entity\LotProductionCalibrated\PrfOrderRequestCalibrated.cs" />
+    <Compile Include="Entity\PrfPacking\PrfPacking.cs" />
+    <Compile Include="Entity\PrfPacking\PrfPackingDetail.cs" />
+    <Compile Include="Entity\PrfPacking\PrfPackingSAP.cs" />
+    <Compile Include="Entity\PrfPacking\PrfPalletPrePacking.cs" />
+    <Compile Include="Entity\PrfPacking\PrfPalletPrePackingDetail.cs" />
+    <Compile Include="Entity\PrfPrintLabel.cs" />
+    <Compile Include="Entity\PrfReasonableExpectations.cs" />
+    <Compile Include="Entity\PrfReceptionFresh\PrfReceptionFresh.cs" />
+    <Compile Include="Entity\PrfReceptionFresh\PrfReceptionFreshDeriveFrozen.cs" />
+    <Compile Include="Entity\PrfReceptionFresh\PrfReceptionFreshGang.cs" />
+    <Compile Include="Entity\PrfReceptionFresh\PrfReceptionFreshTransport.cs" />
+    <Compile Include="Entity\PrfSampleQualityDamageHead.cs" />
+    <Compile Include="Entity\PrfSamplesDamage\PrfSampleDamageCultive.cs" />
+    <Compile Include="Entity\PrfSamplesDamage\PrfSampleQuality.cs" />
+    <Compile Include="Entity\PrfSamplesDamage\PrfSampleQualityDamage.cs" />
+    <Compile Include="Entity\PrfSamplesDamage\PrfSampleQualityDamageDetail.cs" />
+    <Compile Include="Entity\PrfSamplesDamage\PrfSampleQualityDetail.cs" />
+    <Compile Include="Entity\PrfScaffold.cs" />
+    <Compile Include="Entity\PrfSupplying.cs" />
+    <Compile Include="Entity\PrfTagBaler.cs" />
+    <Compile Include="Entity\PrfTagPresentationSupervisor.cs" />
+    <Compile Include="Entity\PrfTank\PrfTank.cs" />
+    <Compile Include="Entity\PrfTank\PrfTankDetail.cs" />
+    <Compile Include="Entity\PrfSupplyingDetail.cs" />
+    <Compile Include="Entity\PrfTemperaturePallet\PrfTemperaturePalletEnvironment.cs" />
+    <Compile Include="Entity\PrfTemperaturePallet\PrfTemperaturePalletPulpe.cs" />
+    <Compile Include="Entity\PrfTimeCaliber.cs" />
+    <Compile Include="Entity\PrfTurn\PrfAssignTurnWorKerLabel.cs" />
+    <Compile Include="Entity\PrfTurn\PrfPresentationConfig.cs" />
+    <Compile Include="Entity\PrfTurn\PrfReceptionFreshUnload.cs" />
+    <Compile Include="Entity\PrfTurn\PrfReceptionFreshUnloadStop.cs" />
+    <Compile Include="Entity\PrfTurn\PrfTurn.cs" />
+    <Compile Include="Entity\PrfTurn\PrfTurnConfig.cs" />
+    <Compile Include="Entity\PrfTurn\PrfTurnPresentation.cs" />
+    <Compile Include="Entity\PrfTurn\PrfTurnReasonStop.cs" />
+    <Compile Include="Entity\PrfTurn\PrfTurnStop.cs" />
+    <Compile Include="Entity\PrfWeighedParamConfig.cs" />
+    <Compile Include="Entity\SlsBoardingSchedule\SlsBoardingSchedule.cs" />
+    <Compile Include="Entity\SlsBoardingSchedule\SlsBoarningScheduleDetail.cs" />
+    <Compile Include="Filter\PrfClosePalletSFilter.cs" />
+    <Compile Include="Filter\PrfClosePalletFilter.cs" />
+    <Compile Include="Filter\PrfAlbaranFilter.cs" />
+    <Compile Include="Customize\PrfMaterialReceptionCE.cs" />
+    <Compile Include="Customize\PrfLotReceptionFreshCE.cs" />
+    <Compile Include="Customize\PrfAlertHistoryCE.cs" />
+    <Compile Include="Customize\PrfLayette\PrfCreateLayetteCE.cs" />
+    <Compile Include="Customize\prfMaterialReceptionGangCE.cs" />
+    <Compile Include="Customize\PrfMaterialReceptionTransportCE.cs" />
+    <Compile Include="Customize\PrfBoardingSchedule.cs" />
+    <Compile Include="Customize\PrfIncidenceLayette\PrfLayetteIncidenceCE.cs" />
+    <Compile Include="Customize\PrfLotProductionFilterCE.cs" />
+    <Compile Include="Customize\PrfRowColumnCoolingCE.cs" />
+    <Compile Include="Entity\PrfAlbaran\PrfAlbaran.cs" />
+    <Compile Include="Entity\PrfAlbaran\PrfAlbaranQuality.cs" />
+    <Compile Include="Entity\PrfAlbaran\PrfAlbaranCaliber.cs" />
+    <Compile Include="Entity\PrfAlertHistory.cs" />
+    <Compile Include="Entity\PrfMaterialReception.cs" />
+    <Compile Include="Entity\PrfMaterialReceptionGang.cs" />
+    <Compile Include="Entity\PrfMaterialReceptionTransport.cs" />
+    <Compile Include="Entity\PrfWeighedByBatch.cs" />
+    <Compile Include="Entity\PrfIncidence.cs" />
+    <Compile Include="Entity\PrfLotProduction.cs" />
+    <Compile Include="Entity\PrfLotProductionDetail.cs" />
+    <Compile Include="Entity\PrfLayette\PrfCreateLayette.cs" />
+    <Compile Include="Filter\BrixColorCultiveFilter.cs" />
+    <Compile Include="Filter\PrfArmedFinishedProductHydrationFilter.cs" />
+    <Compile Include="Filter\PrfCoolingChamberBatchFilter.cs" />
+    <Compile Include="Filter\PrfCoolingChamberFilter.cs" />
+    <Compile Include="Filter\PrfCountingBoxesPresentationFilter.cs" />
+    <Compile Include="Filter\PrfCreatePalletTempFilter.cs" />
+    <Compile Include="Filter\PrfEntryMaterialRawFilter.cs" />
+    <Compile Include="Filter\PrfGetCertificateFilter.cs" />
+    <Compile Include="Filter\PrfHydrothermalTreatmentReportFilter.cs" />
+    <Compile Include="Filter\PrfLayetteFilter.cs" />
+    <Compile Include="Filter\PrfLotProdCalibratedFilter.cs" />
+    <Compile Include="Filter\PrfLotRejectedByMatureFilter.cs" />
+    <Compile Include="Filter\PrfOrdersProjectionFilter.cs" />
+    <Compile Include="Filter\PrfPackingFilter.cs" />
+    <Compile Include="Filter\PrfPresentationConfigFilter.cs" />
+    <Compile Include="Filter\PrfPriceLoadFilter.cs" />
+    <Compile Include="Filter\PrfPrintLabelFilter.cs" />
+    <Compile Include="Filter\PrfReceptionFreshFilter.cs" />
+    <Compile Include="Filter\PrfReceptionFreshUnloadFilter.cs" />
+    <Compile Include="Filter\PrfSampleQualityFilter.cs" />
+    <Compile Include="Filter\PrfScaffoldFilter.cs" />
+    <Compile Include="Filter\PrfSupplingFruitFilter.cs" />
+    <Compile Include="Filter\SupplyingOfLotsFilter.cs" />
+    <Compile Include="Filter\PrfSupplyingFilter.cs" />
+    <Compile Include="Filter\PrfTankFilter.cs" />
+    <Compile Include="Filter\PrfTemperaturePalletFilter.cs" />
+    <Compile Include="Filter\PrfTreatmentFilter.cs" />
+    <Compile Include="Filter\PrfWeighedByBatchFilter.cs" />
+    <Compile Include="Filter\ReportFreshFilter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9DB54817-0CE7-4799-AA7F-1C6A321A6DE5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.TechnicalAssistance.Domain\SunExpert.TechnicalAssistance.Domain.csproj">
+      <Project>{4BDEB192-702F-4B73-9748-609EEC8195FA}</Project>
+      <Name>SunExpert.TechnicalAssistance.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9DB54817-0CE7-4799-AA7F-1C6A321A6DE5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".editorconfig" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="obj\Debug\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

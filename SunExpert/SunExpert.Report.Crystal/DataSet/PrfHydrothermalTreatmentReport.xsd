@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1" msprop:Generator_UserDSName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="PrfHydrothermalTreatmentReport" msprop:Generator_TableClassName="PrfHydrothermalTreatmentReportDataTable" msprop:Generator_TableVarName="tablePrfHydrothermalTreatmentReport" msprop:Generator_RowChangedName="PrfHydrothermalTreatmentReportRowChanged" msprop:Generator_TablePropName="PrfHydrothermalTreatmentReport" msprop:Generator_RowDeletingName="PrfHydrothermalTreatmentReportRowDeleting" msprop:Generator_RowChangingName="PrfHydrothermalTreatmentReportRowChanging" msprop:Generator_RowEvHandlerName="PrfHydrothermalTreatmentReportRowChangeEventHandler" msprop:Generator_RowDeletedName="PrfHydrothermalTreatmentReportRowDeleted" msprop:Generator_RowClassName="PrfHydrothermalTreatmentReportRow" msprop:Generator_UserTableName="PrfHydrothermalTreatmentReport" msprop:Generator_RowEvArgName="PrfHydrothermalTreatmentReportRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="FECHA" msprop:Generator_ColumnVarNameInTable="columnFECHA" msprop:Generator_ColumnPropNameInRow="FECHA" msprop:Generator_ColumnPropNameInTable="FECHAColumn" msprop:Generator_UserColumnName="FECHA" type="xs:string" minOccurs="0" />
+              <xs:element name="N_PROCESO" msprop:Generator_ColumnVarNameInTable="columnN_PROCESO" msprop:Generator_ColumnPropNameInRow="N_PROCESO" msprop:Generator_ColumnPropNameInTable="N_PROCESOColumn" msprop:Generator_UserColumnName="N_PROCESO" type="xs:string" minOccurs="0" />
+              <xs:element name="N_LOTE" msprop:Generator_ColumnVarNameInTable="columnN_LOTE" msprop:Generator_ColumnPropNameInRow="N_LOTE" msprop:Generator_ColumnPropNameInTable="N_LOTEColumn" msprop:Generator_UserColumnName="N_LOTE" type="xs:string" minOccurs="0" />
+              <xs:element name="TANQUE" msprop:Generator_ColumnVarNameInTable="columnTANQUE" msprop:Generator_ColumnPropNameInRow="TANQUE" msprop:Generator_ColumnPropNameInTable="TANQUEColumn" msprop:Generator_UserColumnName="TANQUE" type="xs:string" minOccurs="0" />
+              <xs:element name="NUM_CANASTA" msprop:Generator_ColumnVarNameInTable="columnNUM_CANASTA" msprop:Generator_ColumnPropNameInRow="NUM_CANASTA" msprop:Generator_ColumnPropNameInTable="NUM_CANASTAColumn" msprop:Generator_UserColumnName="NUM_CANASTA" type="xs:string" minOccurs="0" />
+              <xs:element name="POSICION" msprop:Generator_ColumnVarNameInTable="columnPOSICION" msprop:Generator_ColumnPropNameInRow="POSICION" msprop:Generator_ColumnPropNameInTable="POSICIONColumn" msprop:Generator_UserColumnName="POSICION" type="xs:string" minOccurs="0" />
+              <xs:element name="LINEA" msprop:Generator_ColumnVarNameInTable="columnLINEA" msprop:Generator_ColumnPropNameInRow="LINEA" msprop:Generator_ColumnPropNameInTable="LINEAColumn" msprop:Generator_UserColumnName="LINEA" type="xs:string" minOccurs="0" />
+              <xs:element name="T_TRATAMIENTO" msprop:Generator_ColumnVarNameInTable="columnT_TRATAMIENTO" msprop:Generator_ColumnPropNameInRow="T_TRATAMIENTO" msprop:Generator_ColumnPropNameInTable="T_TRATAMIENTOColumn" msprop:Generator_UserColumnName="T_TRATAMIENTO" type="xs:string" minOccurs="0" />
+              <xs:element name="HORA_INGRESO" msprop:Generator_ColumnVarNameInTable="columnHORA_INGRESO" msprop:Generator_ColumnPropNameInRow="HORA_INGRESO" msprop:Generator_ColumnPropNameInTable="HORA_INGRESOColumn" msprop:Generator_UserColumnName="HORA_INGRESO" type="xs:string" minOccurs="0" />
+              <xs:element name="HORA_SALIDA" msprop:Generator_ColumnVarNameInTable="columnHORA_SALIDA" msprop:Generator_ColumnPropNameInRow="HORA_SALIDA" msprop:Generator_ColumnPropNameInTable="HORA_SALIDAColumn" msprop:Generator_UserColumnName="HORA_SALIDA" type="xs:string" minOccurs="0" />
+              <xs:element name="TIPO_CULTIVO" msprop:Generator_ColumnVarNameInTable="columnTIPO_CULTIVO" msprop:Generator_ColumnPropNameInRow="TIPO_CULTIVO" msprop:Generator_ColumnPropNameInTable="TIPO_CULTIVOColumn" msprop:Generator_UserColumnName="TIPO_CULTIVO" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_5" msprop:Generator_ColumnVarNameInTable="columnCAL_5" msprop:Generator_ColumnPropNameInRow="CAL_5" msprop:Generator_ColumnPropNameInTable="CAL_5Column" msprop:Generator_UserColumnName="CAL_5" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_6" msprop:Generator_ColumnVarNameInTable="columnCAL_6" msprop:Generator_ColumnPropNameInRow="CAL_6" msprop:Generator_ColumnPropNameInTable="CAL_6Column" msprop:Generator_UserColumnName="CAL_6" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_7" msprop:Generator_ColumnVarNameInTable="columnCAL_7" msprop:Generator_ColumnPropNameInRow="CAL_7" msprop:Generator_ColumnPropNameInTable="CAL_7Column" msprop:Generator_UserColumnName="CAL_7" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_8" msprop:Generator_ColumnVarNameInTable="columnCAL_8" msprop:Generator_ColumnPropNameInRow="CAL_8" msprop:Generator_ColumnPropNameInTable="CAL_8Column" msprop:Generator_UserColumnName="CAL_8" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_9" msprop:Generator_ColumnVarNameInTable="columnCAL_9" msprop:Generator_ColumnPropNameInRow="CAL_9" msprop:Generator_ColumnPropNameInTable="CAL_9Column" msprop:Generator_UserColumnName="CAL_9" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_10" msprop:Generator_ColumnVarNameInTable="columnCAL_10" msprop:Generator_ColumnPropNameInRow="CAL_10" msprop:Generator_ColumnPropNameInTable="CAL_10Column" msprop:Generator_UserColumnName="CAL_10" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_11" msprop:Generator_ColumnVarNameInTable="columnCAL_11" msprop:Generator_ColumnPropNameInRow="CAL_11" msprop:Generator_ColumnPropNameInTable="CAL_11Column" msprop:Generator_UserColumnName="CAL_11" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_12" msprop:Generator_ColumnVarNameInTable="columnCAL_12" msprop:Generator_ColumnPropNameInRow="CAL_12" msprop:Generator_ColumnPropNameInTable="CAL_12Column" msprop:Generator_UserColumnName="CAL_12" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_13" msprop:Generator_ColumnVarNameInTable="columnCAL_13" msprop:Generator_ColumnPropNameInRow="CAL_13" msprop:Generator_ColumnPropNameInTable="CAL_13Column" msprop:Generator_UserColumnName="CAL_13" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_14" msprop:Generator_ColumnVarNameInTable="columnCAL_14" msprop:Generator_ColumnPropNameInRow="CAL_14" msprop:Generator_ColumnPropNameInTable="CAL_14Column" msprop:Generator_UserColumnName="CAL_14" type="xs:string" minOccurs="0" />
+              <xs:element name="TOTA_JABAS" msprop:Generator_ColumnVarNameInTable="columnTOTA_JABAS" msprop:Generator_ColumnPropNameInRow="TOTA_JABAS" msprop:Generator_ColumnPropNameInTable="TOTA_JABASColumn" msprop:Generator_UserColumnName="TOTA_JABAS" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

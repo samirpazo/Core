@@ -1,0 +1,253 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E08E79B0-C610-4C1E-96F8-63EF73BF7116}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.FreshProduction.Service</RootNamespace>
+    <AssemblyName>SunExpert.FreshProduction.Service</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Interop.SAPbobsCOM">
+      <HintPath>..\References\Interop.SAPbobsCOM.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="SunExpert.Logger, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\SunExpert.Logger\bin\Debug\SunExpert.Logger.dll</HintPath>
+    </Reference>
+    <Reference Include="SunExpert.Logger">
+      <HintPath>..\SunExpert.Logger\bin\Debug\SunExpert.Logger.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net.Http.WebRequest" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="MaintenanceZonLocationServicio.cs" />
+    <Compile Include="PackagingProduction\PrfShippingProductionReportService.cs" />
+    <Compile Include="PrfAlbaranSapService.cs" />
+    <Compile Include="PrfArmedFinishedProductHydrationService.cs" />
+    <Compile Include="PrfBrixColorCultiveService.cs" />
+    <Compile Include="ComponenstTurnService.cs" />
+    <Compile Include="ComponentPalletService.cs" />
+    <Compile Include="CreateLayette\ComponentCaliberService.cs" />
+    <Compile Include="CreateLayette\PrfLayetteService.cs" />
+    <Compile Include="FreshProductionService.cs" />
+    <Compile Include="Functions\ConvertToDataTable.cs" />
+    <Compile Include="PrfActivityAreaService.cs" />
+    <Compile Include="PrfAssignCaliberPersonService.cs" />
+    <Compile Include="PrfAssignTurnWorKerDetailService.cs" />
+    <Compile Include="PrfBrixColorDetailService.cs" />
+    <Compile Include="PrfBrixDetailService.cs" />
+    <Compile Include="PrfBrixService.cs" />
+    <Compile Include="PrfClosePalletService.cs" />
+    <Compile Include="PrfChamberColumnService.cs" />
+    <Compile Include="PrfChamberRowsService.cs" />
+    <Compile Include="PrfChamberService.cs" />
+    <Compile Include="PrfChamberWarehouseService.cs" />
+    <Compile Include="PrfChamber\PrfChamberZitrapService.cs" />
+    <Compile Include="PrfCoolingChamberService.cs" />
+    <Compile Include="PrfCountingBoxesPresentationService.cs" />
+    <Compile Include="PrfCreatePalletTempMirrorService.cs" />
+    <Compile Include="PrfCreatePalletTempService.cs" />
+    <Compile Include="PrfDiscartDamageCultiveService.cs" />
+    <Compile Include="PrfEntryMaterialRawService.cs" />
+    <Compile Include="PrfHydrothermalTreatmentReportService.cs" />
+    <Compile Include="PrfIncidenceContainerService.cs" />
+    <Compile Include="PrfIncidenceLiquidationService.cs" />
+    <Compile Include="PrfListTreatment\ListTreatmentService.cs" />
+    <Compile Include="PrfLotDiscartBrixColorService.cs" />
+    <Compile Include="PrfLotDiscartBrixDetailService.cs" />
+    <Compile Include="PrfLotDiscartBrixService.cs" />
+    <Compile Include="PrfLotDiscartDamageService.cs" />
+    <Compile Include="PrfCalibrated\PrfLotProdCalibratedService.cs" />
+    <Compile Include="PrfAlbaran\PrfAlbaranService.cs" />
+    <Compile Include="PrfAlertHistoryService.cs" />
+    <Compile Include="CreateLayette\PrfCreatePalletService.cs" />
+    <Compile Include="PrfDetailWeighedByBatchService.cs" />
+    <Compile Include="PrfLotProductionDiscartService.cs" />
+    <Compile Include="PrfLotRejectedByMatureService.cs" />
+    <Compile Include="PrfMaintenanceGeneralService.cs" />
+    <Compile Include="PrfMaterialReceptionGangService___.cs" />
+    <Compile Include="PrfMaterialReceptionService___.cs" />
+    <Compile Include="PrfMaterialReceptionTransportService___.cs" />
+    <Compile Include="PrfOrderRequestCalibratedService.cs" />
+    <Compile Include="PrfPacking\PrfPackingService.cs" />
+    <Compile Include="PrfPacking\PrfPackingShipmentService.cs" />
+    <Compile Include="PrfReasonableExpectationsService.cs" />
+    <Compile Include="PrfPrintLabelService.cs" />
+    <Compile Include="PrfProcessLayetteService.cs" />
+    <Compile Include="PrfReceptionFresh\PrfOrdersProjectionService.cs" />
+    <Compile Include="PrfReceptionFresh\PrfReceptionFreshService.cs" />
+    <Compile Include="PrfReceptionFresh\PrfWeighedParamConfigService.cs" />
+    <Compile Include="PrfReworkService.cs" />
+    <Compile Include="PrfSampleDamage\PrfSampleDamageCultiveService.cs" />
+    <Compile Include="PrfSampleDamage\PrfSampleQualityDamageDetailService.cs" />
+    <Compile Include="PrfSampleDamage\PrfSampleQualityDamageHeadService.cs" />
+    <Compile Include="PrfSampleDamage\PrfSampleQualityService.cs" />
+    <Compile Include="PrfScaffoldService.cs" />
+    <Compile Include="PrfSupplingFruitService.cs" />
+    <Compile Include="PrfSupplyng\PrfSupplyingDetailService.cs" />
+    <Compile Include="PrfSupplyng\PrfSupplyingOfLotsService.cs" />
+    <Compile Include="PrfSupplyng\PrfSupplyingService.cs" />
+    <Compile Include="PrfTagBalerService.cs" />
+    <Compile Include="PrfTagPresentationSupervisorService.cs" />
+    <Compile Include="PrfTagSupervisorService.cs" />
+    <Compile Include="PrfTankService.cs" />
+    <Compile Include="PrfTemperaturePalletService.cs" />
+    <Compile Include="PrfTimeCaliberService.cs" />
+    <Compile Include="PrfTraceability\PrfTraceabilityService.cs" />
+    <Compile Include="PrfTurn\PrfPresentationConfigService.cs" />
+    <Compile Include="PrfTurn\PrfReceptionFreshUnloadService.cs" />
+    <Compile Include="PrfTurn\PrfReceptionFreshUnloadStopService.cs" />
+    <Compile Include="PrfTurn\PrfTurnConfigService.cs" />
+    <Compile Include="PrfTurn\PrfTurnPresentationService.cs" />
+    <Compile Include="PrfTurn\PrfTurnReasonStopService.cs" />
+    <Compile Include="PrfTurn\PrfTurnStopService.cs" />
+    <Compile Include="PrfTurn\PrfTurnService.cs" />
+    <Compile Include="PrfReceptionFresh\PrfWeighedByBatchService.cs" />
+    <Compile Include="PrfCompanyService.cs" />
+    <Compile Include="CreateLayette\PrfCreateLayetteService.cs" />
+    <Compile Include="PrfLayetteIncidenceService.cs" />
+    <Compile Include="PrLotProductionService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Report\PrfHydrothermalReportService.cs" />
+    <Compile Include="Report\PrfMachineCalibrateReportService.cs" />
+    <Compile Include="Report\ReportFreshService.cs" />
+    <Compile Include="Report\ReportReceptionFreshService.cs" />
+    <Compile Include="SlsBoardingScheduleService.cs" />
+    <Compile Include="SlsBoarningScheduleDetailService.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoW\SunExpert.Framework.DataUoW.csproj">
+      <Project>{367E16CD-85BB-49FF-91AD-42AAB57A1916}</Project>
+      <Name>SunExpert.Framework.DataUoW</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Encrypt\SunExpert.Framework.Encrypt.csproj">
+      <Project>{EAE4DCD3-965D-4EF8-B2CB-645CA1DD359B}</Project>
+      <Name>SunExpert.Framework.Encrypt</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Enum\SunExpert.Framework.Enum.csproj">
+      <Project>{9BF82477-556B-4704-B6E8-A6FA57D9C788}</Project>
+      <Name>SunExpert.Framework.Enum</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Sunexpert.FreshProduction.Domain\SunExpert.FreshProduction.Domain.csproj">
+      <Project>{dd1c8feb-3671-4aa2-8217-b364c5691b5d}</Project>
+      <Name>SunExpert.FreshProduction.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FreshProduction.RepositoryInterface\SunExpert.FreshProduction.RepositoryInterface.csproj">
+      <Project>{facdb502-f811-4c21-a8e1-4ac0af359d16}</Project>
+      <Name>SunExpert.FreshProduction.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Sunexpert.FreshProduction.Repository\SunExpert.FreshProduction.Repository.csproj">
+      <Project>{E80E9A59-E9F7-4DF1-BE71-C9B589583F75}</Project>
+      <Name>SunExpert.FreshProduction.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FreshProduction.ServiceInterface\SunExpert.FreshProduction.ServiceInterface.csproj">
+      <Project>{8140c953-6c77-4461-ab92-f85a6e80540b}</Project>
+      <Name>SunExpert.FreshProduction.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.Service\SunExpert.General.Service.csproj">
+      <Project>{bb1ac68d-bc1f-4679-ab87-3e87f0b026a1}</Project>
+      <Name>SunExpert.General.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9db54817-0ce7-4799-aa7f-1c6a321a6de5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.SAP\SunExpert.Helper.SAP.csproj">
+      <Project>{9e502dd7-dfdf-44c4-8f31-deb7f4d959b9}</Project>
+      <Name>SunExpert.Helper.SAP</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83AE44F1-9ECF-4D75-93FD-A6563CA82E36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.TechnicalAssistance.Domain\SunExpert.TechnicalAssistance.Domain.csproj">
+      <Project>{4bdeb192-702f-4b73-9748-609eec8195fa}</Project>
+      <Name>SunExpert.TechnicalAssistance.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.TechnicalAssistance.RepositoryInterface\SunExpert.TechnicalAssistance.RepositoryInterface.csproj">
+      <Project>{7a5f3851-835e-4ac7-95f0-2d7ddec45d3a}</Project>
+      <Name>SunExpert.TechnicalAssistance.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.TechnicalAssistance.Service\SunExpert.TechnicalAssistance.Service.csproj">
+      <Project>{81e98adb-6d49-45ec-a4ac-98aaa180431f}</Project>
+      <Name>SunExpert.TechnicalAssistance.Service</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNet.SignalR.Client">
+      <Version>2.4.1</Version>
+    </PackageReference>
+    <PackageReference Include="System.Data.SQLite">
+      <Version>1.0.115.5</Version>
+    </PackageReference>
+    <PackageReference Include="VoicePickCodeCalculator">
+      <Version>1.0.1</Version>
+    </PackageReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

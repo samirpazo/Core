@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{22B3FE01-786C-4B4C-AC84-EA0039720867}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.Logistics.Domain</RootNamespace>
+    <AssemblyName>SunExpert.Logistics.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customize\LgsArticleCategoryCE.cs" />
+    <Compile Include="Customize\LgsArticleCE.cs" />
+    <Compile Include="Customize\LgsArticleInputCE.cs" />
+    <Compile Include="Customize\LgsArticleOutputCE.cs" />
+    <Compile Include="Customize\ConceptServiceAccountCE.cs" />
+    <Compile Include="Customize\ConceptServiceCE.cs" />
+    <Compile Include="Customize\LgsExitSealsCE.cs" />
+    <Compile Include="Customize\LgsGoodServiceCE.cs" />
+    <Compile Include="Customize\LgsInventoryExitCE.cs" />
+    <Compile Include="Customize\LgsInventoryExitDetailCE.cs" />
+    <Compile Include="Customize\LgsItemsGroupArticleCE.cs" />
+    <Compile Include="Customize\LgsOrderOporCE.cs" />
+    <Compile Include="Customize\LgsOrderPurchaseCE.cs" />
+    <Compile Include="Customize\LgsOrderPurchaseDetailCE.cs" />
+    <Compile Include="Customize\LgsPaymentTermsCE.cs" />
+    <Compile Include="Customize\LgsQuotationCE.cs" />
+    <Compile Include="Customize\LgsQuotationDetailCE.cs" />
+    <Compile Include="Customize\LgsQuotationDetailGroupCE.cs" />
+    <Compile Include="Customize\LgsQuotationSupplierCE.cs" />
+    <Compile Include="Customize\LgsQuoteCE.cs" />
+    <Compile Include="Customize\LgsQuoteDetailCE.cs" />
+    <Compile Include="Customize\LgsReferralGuideCE.cs" />
+    <Compile Include="Customize\LgsReferralGuideDetailCE.cs" />
+    <Compile Include="Customize\LgsReferralGuideDriverCE.cs" />
+    <Compile Include="Customize\LgsReferralGuideRelatedDocumentCE.cs" />
+    <Compile Include="Customize\LgsReferralGuideResponseSunatCE.cs" />
+    <Compile Include="Customize\LgsReferralGuideVehicleCE.cs" />
+    <Compile Include="Customize\LgsReferralGuideXmlCE.cs" />
+    <Compile Include="Customize\LgsReferralGuideXmlResponseCE.cs" />
+    <Compile Include="Customize\LgsRequirementBlockCE.cs" />
+    <Compile Include="Customize\LgsRequirementCE.cs" />
+    <Compile Include="Customize\LgsRequirementCircuitResponseCE.cs" />
+    <Compile Include="Customize\LgsRequirementDetailCE.cs" />
+    <Compile Include="Customize\LgsRequirementDetailReleasedCE.cs" />
+    <Compile Include="Customize\LgsRequirementPermitCE.cs" />
+    <Compile Include="Customize\LgsSupplierCE.cs" />
+    <Compile Include="Customize\LgsUserSupplierCE.cs" />
+    <Compile Include="Customize\LgsWarehouseCE.cs" />
+    <Compile Include="Customize\OperationClassPurchaseCE.cs" />
+    <Compile Include="Customize\PurchasingManagerCE.cs" />
+    <Compile Include="Customize\SupplierCE.cs" />
+    <Compile Include="Customize\SupplierContactCE.cs" />
+    <Compile Include="Customize\TypePurchaseCE.cs" />
+    <Compile Include="Customize\XmlResponseGuideCE.cs" />
+    <Compile Include="Entity\LgsArticleCategory.cs" />
+    <Compile Include="Entity\LgsArticleCategoryArea.cs" />
+    <Compile Include="Entity\LgsExitSeals.cs" />
+    <Compile Include="Entity\LgsOrderPurchase_LW.cs" />
+    <Compile Include="Entity\LgsOrderTraceability.cs" />
+    <Compile Include="Entity\LgsInventoryExit.cs" />
+    <Compile Include="Entity\LgsInventoryExitDetail.cs" />
+    <Compile Include="Entity\LgsItemsGroupArticle.cs" />
+    <Compile Include="Entity\LgsOrderPurchase.cs" />
+    <Compile Include="Entity\LgsOrderPurchaseDetail.cs" />
+    <Compile Include="Entity\LgsQuotation.cs" />
+    <Compile Include="Entity\LgsQuotationDetail.cs" />
+    <Compile Include="Entity\LgsQuotationDetailGroup.cs" />
+    <Compile Include="Entity\LgsQuotationSupplier.cs" />
+    <Compile Include="Entity\LgsQuoteDetail.cs" />
+    <Compile Include="Entity\LgsQuoteGroup.cs" />
+    <Compile Include="Entity\LgsReferralGuide.cs" />
+    <Compile Include="Entity\LgsReferralGuideDetail.cs" />
+    <Compile Include="Entity\LgsReferralGuideDriver.cs" />
+    <Compile Include="Entity\LgsReferralGuideRelatedDocument.cs" />
+    <Compile Include="Entity\LgsReferralGuideResponseFacele.cs" />
+    <Compile Include="Entity\LgsReferralGuideVehicle.cs" />
+    <Compile Include="Entity\LgsRequerimientDetail.cs" />
+    <Compile Include="Entity\LgsRequirement.cs" />
+    <Compile Include="Entity\LgsRequirementDetailReleased.cs" />
+    <Compile Include="Entity\LgsRequirementMovement.cs" />
+    <Compile Include="Entity\LgsRequirementPermit.cs" />
+    <Compile Include="Entity\LgsQuote.cs" />
+    <Compile Include="Entity\LgsSupplier.cs" />
+    <Compile Include="Filter\LgsExitSealsFilter.cs" />
+    <Compile Include="Filter\LgsQuotationFilter.cs" />
+    <Compile Include="Filter\LgsReferralGuideFilter.cs" />
+    <Compile Include="Filter\LgsArticleSapFilter.cs" />
+    <Compile Include="Filter\LgsSupplierFilter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83AE44F1-9ECF-4D75-93FD-A6563CA82E36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="OrderPurchase" targetNamespace="http://tempuri.org/OrderPurchase.xsd" xmlns:mstns="http://tempuri.org/OrderPurchase.xsd" xmlns="http://tempuri.org/OrderPurchase.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="OrderPurchase" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="OrderPurchase" msprop:Generator_UserDSName="OrderPurchase">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="TasPdfTechnicalSummary_x003B_1" msprop:Generator_TableClassName="_TasPdfTechnicalSummary_1DataTable" msprop:Generator_TableVarName="_tableTasPdfTechnicalSummary_1" msprop:Generator_TablePropName="_TasPdfTechnicalSummary_1" msprop:Generator_RowDeletingName="_TasPdfTechnicalSummary_1RowDeleting" msprop:Generator_RowChangingName="_TasPdfTechnicalSummary_1RowChanging" msprop:Generator_RowEvHandlerName="_TasPdfTechnicalSummary_1RowChangeEventHandler" msprop:Generator_RowDeletedName="_TasPdfTechnicalSummary_1RowDeleted" msprop:Generator_UserTableName="TasPdfTechnicalSummary;1" msprop:Generator_RowChangedName="_TasPdfTechnicalSummary_1RowChanged" msprop:Generator_RowEvArgName="_TasPdfTechnicalSummary_1RowChangeEvent" msprop:Generator_RowClassName="_TasPdfTechnicalSummary_1Row">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PRODUCTOR" msprop:Generator_ColumnVarNameInTable="columnPRODUCTOR" msprop:Generator_ColumnPropNameInRow="PRODUCTOR" msprop:Generator_ColumnPropNameInTable="PRODUCTORColumn" msprop:Generator_UserColumnName="PRODUCTOR" type="xs:string" minOccurs="0" />
+              <xs:element name="FUNDO" msprop:Generator_ColumnVarNameInTable="columnFUNDO" msprop:Generator_ColumnPropNameInRow="FUNDO" msprop:Generator_ColumnPropNameInTable="FUNDOColumn" msprop:Generator_UserColumnName="FUNDO" type="xs:string" minOccurs="0" />
+              <xs:element name="NOMBREDEPARCELA" msprop:Generator_ColumnVarNameInTable="columnNOMBREDEPARCELA" msprop:Generator_ColumnPropNameInRow="NOMBREDEPARCELA" msprop:Generator_ColumnPropNameInTable="NOMBREDEPARCELAColumn" msprop:Generator_UserColumnName="NOMBREDEPARCELA" type="xs:string" minOccurs="0" />
+              <xs:element name="DIRECCION" msprop:Generator_ColumnVarNameInTable="columnDIRECCION" msprop:Generator_ColumnPropNameInRow="DIRECCION" msprop:Generator_ColumnPropNameInTable="DIRECCIONColumn" msprop:Generator_UserColumnName="DIRECCION" type="xs:string" minOccurs="0" />
+              <xs:element name="TIPOCULTIVO" msprop:Generator_ColumnVarNameInTable="columnTIPOCULTIVO" msprop:Generator_ColumnPropNameInRow="TIPOCULTIVO" msprop:Generator_ColumnPropNameInTable="TIPOCULTIVOColumn" msprop:Generator_UserColumnName="TIPOCULTIVO" type="xs:string" minOccurs="0" />
+              <xs:element name="CODIGOSENASA" msprop:Generator_ColumnVarNameInTable="columnCODIGOSENASA" msprop:Generator_ColumnPropNameInRow="CODIGOSENASA" msprop:Generator_ColumnPropNameInTable="CODIGOSENASAColumn" msprop:Generator_UserColumnName="CODIGOSENASA" type="xs:string" minOccurs="0" />
+              <xs:element name="CULTIVO" msprop:Generator_ColumnVarNameInTable="columnCULTIVO" msprop:Generator_ColumnPropNameInRow="CULTIVO" msprop:Generator_ColumnPropNameInTable="CULTIVOColumn" msprop:Generator_UserColumnName="CULTIVO" type="xs:string" minOccurs="0" />
+              <xs:element name="VARIEDAD" msprop:Generator_ColumnVarNameInTable="columnVARIEDAD" msprop:Generator_ColumnPropNameInRow="VARIEDAD" msprop:Generator_ColumnPropNameInTable="VARIEDADColumn" msprop:Generator_UserColumnName="VARIEDAD" type="xs:string" minOccurs="0" />
+              <xs:element name="RESPONSABLE" msprop:Generator_ColumnVarNameInTable="columnRESPONSABLE" msprop:Generator_ColumnPropNameInRow="RESPONSABLE" msprop:Generator_ColumnPropNameInTable="RESPONSABLEColumn" msprop:Generator_UserColumnName="RESPONSABLE" type="xs:string" minOccurs="0" />
+              <xs:element name="NZONA" msprop:Generator_ColumnVarNameInTable="columnNZONA" msprop:Generator_ColumnPropNameInRow="NZONA" msprop:Generator_ColumnPropNameInTable="NZONAColumn" msprop:Generator_UserColumnName="NZONA" type="xs:string" minOccurs="0" />
+              <xs:element name="LOCALIDAD" msprop:Generator_ColumnVarNameInTable="columnLOCALIDAD" msprop:Generator_ColumnPropNameInRow="LOCALIDAD" msprop:Generator_ColumnPropNameInTable="LOCALIDADColumn" msprop:Generator_UserColumnName="LOCALIDAD" type="xs:string" minOccurs="0" />
+              <xs:element name="ZONA" msprop:Generator_ColumnVarNameInTable="columnZONA" msprop:Generator_ColumnPropNameInRow="ZONA" msprop:Generator_ColumnPropNameInTable="ZONAColumn" msprop:Generator_UserColumnName="ZONA" type="xs:string" minOccurs="0" />
+              <xs:element name="ANIOSIEMBRA" msprop:Generator_ColumnVarNameInTable="columnANIOSIEMBRA" msprop:Generator_ColumnPropNameInRow="ANIOSIEMBRA" msprop:Generator_ColumnPropNameInTable="ANIOSIEMBRAColumn" msprop:Generator_UserColumnName="ANIOSIEMBRA" type="xs:string" minOccurs="0" />
+              <xs:element name="NPLANTA" msprop:Generator_ColumnVarNameInTable="columnNPLANTA" msprop:Generator_ColumnPropNameInRow="NPLANTA" msprop:Generator_ColumnPropNameInTable="NPLANTAColumn" msprop:Generator_UserColumnName="NPLANTA" type="xs:string" minOccurs="0" />
+              <xs:element name="AREA" msprop:Generator_ColumnVarNameInTable="columnAREA" msprop:Generator_ColumnPropNameInRow="AREA" msprop:Generator_ColumnPropNameInTable="AREAColumn" msprop:Generator_UserColumnName="AREA" type="xs:string" minOccurs="0" />
+              <xs:element name="CILINDROS" msprop:Generator_ColumnVarNameInTable="columnCILINDROS" msprop:Generator_ColumnPropNameInRow="CILINDROS" msprop:Generator_ColumnPropNameInTable="CILINDROSColumn" msprop:Generator_UserColumnName="CILINDROS" type="xs:string" minOccurs="0" />
+              <xs:element name="CAUDAL" msprop:Generator_ColumnVarNameInTable="columnCAUDAL" msprop:Generator_ColumnPropNameInRow="CAUDAL" msprop:Generator_ColumnPropNameInTable="CAUDALColumn" msprop:Generator_UserColumnName="CAUDAL" type="xs:string" minOccurs="0" />
+              <xs:element name="CAMPANA" msprop:Generator_ColumnVarNameInTable="columnCAMPANA" msprop:Generator_ColumnPropNameInRow="CAMPANA" msprop:Generator_ColumnPropNameInTable="CAMPANAColumn" msprop:Generator_UserColumnName="CAMPANA" type="xs:string" minOccurs="0" />
+              <xs:element name="LATITUD" msprop:Generator_ColumnVarNameInTable="columnLATITUD" msprop:Generator_ColumnPropNameInRow="LATITUD" msprop:Generator_ColumnPropNameInTable="LATITUDColumn" msprop:Generator_UserColumnName="LATITUD" type="xs:string" minOccurs="0" />
+              <xs:element name="LONGITUD" msprop:Generator_ColumnVarNameInTable="columnLONGITUD" msprop:Generator_ColumnPropNameInRow="LONGITUD" msprop:Generator_ColumnPropNameInTable="LONGITUDColumn" msprop:Generator_UserColumnName="LONGITUD" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

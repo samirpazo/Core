@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="CardWorker" targetNamespace="http://tempuri.org/CardWorker.xsd" xmlns:mstns="http://tempuri.org/CardWorker.xsd" xmlns="http://tempuri.org/CardWorker.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="CardWorker" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="CardWorker" msprop:Generator_UserDSName="CardWorker">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="FrzSamplingReceptionMangoes_Report" msprop:Generator_TableClassName="FrzSamplingReceptionMangoes_ReportDataTable" msprop:Generator_TableVarName="tableFrzSamplingReceptionMangoes_Report" msprop:Generator_RowChangedName="FrzSamplingReceptionMangoes_ReportRowChanged" msprop:Generator_TablePropName="FrzSamplingReceptionMangoes_Report" msprop:Generator_RowDeletingName="FrzSamplingReceptionMangoes_ReportRowDeleting" msprop:Generator_RowChangingName="FrzSamplingReceptionMangoes_ReportRowChanging" msprop:Generator_RowEvHandlerName="FrzSamplingReceptionMangoes_ReportRowChangeEventHandler" msprop:Generator_RowDeletedName="FrzSamplingReceptionMangoes_ReportRowDeleted" msprop:Generator_RowClassName="FrzSamplingReceptionMangoes_ReportRow" msprop:Generator_UserTableName="FrzSamplingReceptionMangoes_Report" msprop:Generator_RowEvArgName="FrzSamplingReceptionMangoes_ReportRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="LOTE" msprop:Generator_ColumnVarNameInTable="columnLOTE" msprop:Generator_ColumnPropNameInRow="LOTE" msprop:Generator_ColumnPropNameInTable="LOTEColumn" msprop:Generator_UserColumnName="LOTE" type="xs:string" minOccurs="0" />
+              <xs:element name="FECHA" msprop:Generator_ColumnVarNameInTable="columnFECHA" msprop:Generator_ColumnPropNameInRow="FECHA" msprop:Generator_ColumnPropNameInTable="FECHAColumn" msprop:Generator_UserColumnName="FECHA" type="xs:string" minOccurs="0" />
+              <xs:element name="JULIANO" msprop:Generator_ColumnVarNameInTable="columnJULIANO" msprop:Generator_ColumnPropNameInRow="JULIANO" msprop:Generator_ColumnPropNameInTable="JULIANOColumn" msprop:Generator_UserColumnName="JULIANO" type="xs:string" minOccurs="0" />
+              <xs:element name="VARIEDAD" msprop:Generator_ColumnVarNameInTable="columnVARIEDAD" msprop:Generator_ColumnPropNameInRow="VARIEDAD" msprop:Generator_ColumnPropNameInTable="VARIEDADColumn" msprop:Generator_UserColumnName="VARIEDAD" type="xs:string" minOccurs="0" />
+              <xs:element name="PROVEEDOR" msprop:Generator_ColumnVarNameInTable="columnPROVEEDOR" msprop:Generator_ColumnPropNameInRow="PROVEEDOR" msprop:Generator_ColumnPropNameInTable="PROVEEDORColumn" msprop:Generator_UserColumnName="PROVEEDOR" type="xs:string" minOccurs="0" />
+              <xs:element name="JABAS_x0020_INGRESO" msprop:Generator_ColumnVarNameInTable="columnJABAS_INGRESO" msprop:Generator_ColumnPropNameInRow="JABAS_INGRESO" msprop:Generator_ColumnPropNameInTable="JABAS_INGRESOColumn" msprop:Generator_UserColumnName="JABAS INGRESO" type="xs:string" minOccurs="0" />
+              <xs:element name="PESO_x0020_NETO" msprop:Generator_ColumnVarNameInTable="columnPESO_NETO" msprop:Generator_ColumnPropNameInRow="PESO_NETO" msprop:Generator_ColumnPropNameInTable="PESO_NETOColumn" msprop:Generator_UserColumnName="PESO NETO" type="xs:string" minOccurs="0" />
+              <xs:element name="JABAS_x0020_MU" msprop:Generator_ColumnVarNameInTable="columnJABAS_MU" msprop:Generator_ColumnPropNameInRow="JABAS_MU" msprop:Generator_ColumnPropNameInTable="JABAS_MUColumn" msprop:Generator_UserColumnName="JABAS MU" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeCropName" msprop:Generator_ColumnVarNameInTable="columnTypeCropName" msprop:Generator_ColumnPropNameInRow="TypeCropName" msprop:Generator_ColumnPropNameInTable="TypeCropNameColumn" msprop:Generator_UserColumnName="TypeCropName" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,1606 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{1D383B10-FE6C-43D1-AC30-36B913D17D84}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.Api.Sunshine</RootNamespace>
+    <AssemblyName>SunExpert.Api.Sunshine</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress>true</Use64BitIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>2</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <CodeAnalysisRuleSet>MixedRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Aspose.PDF, Version=23.5.0.0, Culture=neutral, PublicKeyToken=716fcc553a201e56, processorArchitecture=MSIL">
+      <HintPath>..\packages\Aspose.PDF.23.5.0\lib\net4.0\Aspose.PDF.dll</HintPath>
+    </Reference>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.6.2\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="CodeFirstStoreFunctions">
+      <HintPath>..\References\CodeFirstStoreFunctions.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ClientDoc, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.ClientDoc.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommLayer, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.CommLayer.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommonControls, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.CommonControls.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommonObjectModel, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.CommonObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.Controllers, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.Controllers.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CubeDefModel, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.CubeDefModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.DataDefModel, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.DataDefModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.DataSetConversion, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.DataSetConversion.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ObjectFactory, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.ObjectFactory.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.Prompting, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.Prompting.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ReportDefModel, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.ReportDefModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.XmlSerialize, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\CrystalDecisions.ReportAppServer.XmlSerialize.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus, Version=4.0.1.1, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.4.0.1.1\lib\net20\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="FirebaseAdmin, Version=3.3.0.0, Culture=neutral, PublicKeyToken=97c8d00c348326ed, processorArchitecture=MSIL">
+      <HintPath>..\packages\FirebaseAdmin.3.3.0\lib\net462\FirebaseAdmin.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Api.Gax, Version=4.8.0.0, Culture=neutral, PublicKeyToken=3ec5ea7f18953e47, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Api.Gax.4.8.0\lib\net462\Google.Api.Gax.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Api.Gax.Rest, Version=4.8.0.0, Culture=neutral, PublicKeyToken=3ec5ea7f18953e47, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Api.Gax.Rest.4.8.0\lib\net462\Google.Api.Gax.Rest.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis, Version=1.73.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.1.73.0\lib\net462\Google.Apis.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Auth, Version=1.73.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.Auth.1.73.0\lib\net462\Google.Apis.Auth.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Core, Version=1.73.0.0, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.Core.1.73.0\lib\net462\Google.Apis.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Apis.Sheets.v4, Version=1.73.0.4061, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Apis.Sheets.v4.1.73.0.4061\lib\net462\Google.Apis.Sheets.v4.dll</HintPath>
+    </Reference>
+    <Reference Include="Hangfire.Core, Version=1.8.18.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Hangfire.Core.1.8.18\lib\net46\Hangfire.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Hangfire.SqlServer, Version=1.8.18.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Hangfire.SqlServer.1.8.18\lib\net451\Hangfire.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.SAPbobsCOM, Version=9.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\References\Interop.SAPbobsCOM.dll</HintPath>
+    </Reference>
+    <Reference Include="Ionic.Zip">
+      <HintPath>..\References\Ionic.Zip.dll</HintPath>
+    </Reference>
+    <Reference Include="itext.bouncy-castle-adapter, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.bouncy-castle-adapter.9.5.0\lib\net461\itext.bouncy-castle-adapter.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="itext.commons, Version=9.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\itext.commons.9.5.0\lib\net461\itext.commons.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="libzkfpcsharp">
+      <HintPath>..\References\libzkfpcsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.SignalR.Client, Version=2.4.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\References\Microsoft.AspNet.SignalR.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.SignalR.Core, Version=2.4.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.SignalR.Core.2.4.1\lib\net45\Microsoft.AspNet.SignalR.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.SignalR.SystemWeb, Version=2.4.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.SignalR.SystemWeb.2.4.1\lib\net45\Microsoft.AspNet.SignalR.SystemWeb.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNetCore.Http.Features, Version=2.2.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNetCore.Http.Features.2.2.0\lib\netstandard2.0\Microsoft.AspNetCore.Http.Features.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.9.0.2\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=3.6.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.3.6.0\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Extensions.DependencyInjection, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.5.0.0\lib\net461\Microsoft.Extensions.DependencyInjection.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.6.0.0\lib\net461\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.5.0.0\lib\net461\Microsoft.Extensions.Logging.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.Abstractions.5.0.0\lib\net461\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Options, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Options.5.0.0\lib\net461\Microsoft.Extensions.Options.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Primitives.5.0.0\lib\net461\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.JsonWebTokens, Version=6.7.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IdentityModel.JsonWebTokens.6.7.1\lib\net461\Microsoft.IdentityModel.JsonWebTokens.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Logging, Version=6.7.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IdentityModel.Logging.6.7.1\lib\net461\Microsoft.IdentityModel.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Tokens, Version=6.7.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IdentityModel.Tokens.6.7.1\lib\net461\Microsoft.IdentityModel.Tokens.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IO.RecyclableMemoryStream, Version=1.4.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IO.RecyclableMemoryStream.1.4.1\lib\net46\Microsoft.IO.RecyclableMemoryStream.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin, Version=4.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.4.1.0\lib\net45\Microsoft.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Cors, Version=4.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Cors.4.1.0\lib\net45\Microsoft.Owin.Cors.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Host.SystemWeb, Version=4.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Host.SystemWeb.4.1.0\lib\net45\Microsoft.Owin.Host.SystemWeb.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security, Version=4.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Owin.Security.4.1.0\lib\net45\Microsoft.Owin.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Owin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=f0ebd12fd5e55cc5, processorArchitecture=MSIL">
+      <HintPath>..\packages\Owin.1.0\lib\net40\Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.CodeDom, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.CodeDom.7.0.0\lib\net462\System.CodeDom.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Immutable, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Collections.Immutable.8.0.0\lib\net462\System.Collections.Immutable.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ComponentModel.Annotations.4.7.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=5.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.5.0.0\lib\net46\System.Diagnostics.DiagnosticSource.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IdentityModel.Tokens.Jwt, Version=6.7.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IdentityModel.Tokens.Jwt.6.7.1\lib\net461\System.IdentityModel.Tokens.Jwt.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.IO.Compression.ZipFile, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Compression.ZipFile.4.3.0\lib\net46\System.IO.Compression.ZipFile.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.IO.Pipelines, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.9.0.2\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Text.Encodings.Web, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.9.0.2\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.9.0.2\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks" />
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Cors, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Cors.5.2.7\lib\net45\System.Web.Cors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Http.Cors, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Cors.5.2.7\lib\net45\System.Web.Http.Cors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.7\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages">
+      <HintPath>..\References\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment">
+      <HintPath>..\References\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor">
+      <HintPath>..\References\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.Formatting, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Client.5.2.7\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Web.Http, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Core.5.2.7\lib\net45\System.Web.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.WebHost.5.2.7\lib\net45\System.Web.Http.WebHost.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Abstractions, Version=5.11.6.0, Culture=neutral, PublicKeyToken=489b6accfaf20ef0, processorArchitecture=MSIL">
+      <HintPath>..\packages\Unity.5.11.7\lib\net47\Unity.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Container, Version=5.11.8.0, Culture=neutral, PublicKeyToken=489b6accfaf20ef0, processorArchitecture=MSIL">
+      <HintPath>..\packages\Unity.5.11.7\lib\net47\Unity.Container.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.WebApi, Version=5.4.0.0, Culture=neutral, PublicKeyToken=43da31bc42a85347, processorArchitecture=MSIL">
+      <HintPath>..\packages\Unity.WebAPI.5.4.0\lib\net45\Unity.WebApi.dll</HintPath>
+    </Reference>
+    <Reference Include="WebActivatorEx, Version=2.0.0.0, Culture=neutral, PublicKeyToken=7b26dc2a43f6a0d4, processorArchitecture=MSIL">
+      <HintPath>..\packages\WebActivatorEx.2.2.0\lib\net40\WebActivatorEx.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Api\Accounting\CntAccountingPeriodController.cs" />
+    <Compile Include="Api\Accounting\CntBudgetAgileController.cs" />
+    <Compile Include="Api\Accounting\CntBudgetController.cs" />
+    <Compile Include="Api\Accounting\CntInvoicesXMLController.cs" />
+    <Compile Include="Api\Application\HelperController.cs" />
+    <Compile Include="Api\Crm\CrmHomeController.cs" />
+    <Compile Include="Api\Crm\CrmSalesOrderController.cs" />
+    <Compile Include="Api\DinningHall\DghBalanceDinningRoom.cs" />
+    <Compile Include="Api\DinningHall\DghReservationNewPersonController.cs" />
+    <Compile Include="Api\DinningHall\MealConsumptionController.cs" />
+    <Compile Include="Api\DinningHall\MealRateController.cs" />
+    <Compile Include="Api\DinningHall\MealTypeController.cs" />
+    <Compile Include="Api\DinningHall\MealTypeDetailController.cs" />
+    <Compile Include="Api\DinningHall\MenuDailyController.cs" />
+    <Compile Include="Api\DinningHall\DhgMenuReviewController.cs" />
+    <Compile Include="Api\DinningHall\MenuTypeController.cs" />
+    <Compile Include="Api\DinningHall\MenuTypeWorkerController.cs" />
+    <Compile Include="Api\ExternalTrade\CustomerContactController.cs" />
+    <Compile Include="Api\ExternalTrade\CustomerContactEmailController.cs" />
+    <Compile Include="Api\ExternalTrade\CustomerContactNotificationController.cs" />
+    <Compile Include="Api\ExternalTrade\ExtDeliveyController.cs" />
+    <Compile Include="Api\ExternalTrade\ExtSaleOrderController.cs" />
+    <Compile Include="Api\ExternalTrade\LiquidationController.cs" />
+    <Compile Include="Api\ExternalTrade\LiquidationExpenseController.cs" />
+    <Compile Include="Api\ExternalTrade\ProvisionalNotesController.cs" />
+    <Compile Include="Api\ExternalTrade\SealController.cs" />
+    <Compile Include="Api\ExternalTrade\ShipmentController.cs" />
+    <Compile Include="Api\ExternalTrade\TransportController.cs" />
+    <Compile Include="Api\ExternalTrade\TransportLineController.cs" />
+    <Compile Include="Api\ExternalTrade\TypeTransportLineController.cs" />
+    <Compile Include="Api\FreshProduction\ActivityAreaController.cs" />
+    <Compile Include="Api\FreshProduction\AlbaranController.cs" />
+    <Compile Include="Api\FreshProduction\AlbaranSapController.cs" />
+    <Compile Include="Api\FreshProduction\AlertHistoryController.cs" />
+    <Compile Include="Api\FreshProduction\BoardingScheduleController.cs" />
+    <Compile Include="Api\FreshProduction\ChamberController.cs" />
+    <Compile Include="Api\FreshProduction\CoolingChamberController.cs" />
+    <Compile Include="Api\FreshProduction\CountingBoxesPresentationController.cs" />
+    <Compile Include="Api\FreshProduction\CreateLayette\ComponentCaliberController.cs" />
+    <Compile Include="Api\FreshProduction\CreateLayette\ComponentPalletController.cs" />
+    <Compile Include="Api\FreshProduction\CreateLayette\CreateLayetteController.cs" />
+    <Compile Include="Api\FreshProduction\CreateLayette\LayetteController.cs" />
+    <Compile Include="Api\FreshProduction\CreatePalletController.cs" />
+    <Compile Include="Api\FreshProduction\DetailWeighedByBatchController.cs" />
+    <Compile Include="Api\FreshProduction\DiscartDamageCultiveController.cs" />
+    <Compile Include="Api\FreshProduction\EntryMaterialRawController.cs" />
+    <Compile Include="Api\FreshProduction\HydrothermalReport\PrfHydrothermalReportController.cs" />
+    <Compile Include="Api\FreshProduction\HydrothermalTreatmentReportController.cs" />
+    <Compile Include="Api\FreshProduction\HydroTreatmentController.cs" />
+    <Compile Include="Api\FreshProduction\IncidenceContainerController.cs" />
+    <Compile Include="Api\FreshProduction\IncidenceLiquidationController.cs" />
+    <Compile Include="Api\FreshProduction\ListTreatmentController.cs" />
+    <Compile Include="Api\FreshProduction\LotDiscartBrixController.cs" />
+    <Compile Include="Api\FreshProduction\LotDiscartDamageController.cs" />
+    <Compile Include="Api\FreshProduction\LotProdCalibratedController.cs" />
+    <Compile Include="Api\FreshProduction\LotProductionDiscartController.cs" />
+    <Compile Include="Api\FreshProduction\LotProductionPacking\PrfShippingProductionReportController.cs" />
+    <Compile Include="Api\FreshProduction\LotRejectedByMatureController.cs" />
+    <Compile Include="Api\FreshProduction\Maintenance\MaintenanceZonLocationController.cs" />
+    <Compile Include="Api\FreshProduction\Maintenance\PrfMaintenanceGeneralController.cs" />
+    <Compile Include="Api\FreshProduction\MaterialReceptionController.cs" />
+    <Compile Include="Api\FreshProduction\MaterialReceptionGangController.cs" />
+    <Compile Include="Api\FreshProduction\MaterialReceptionTransportController.cs" />
+    <Compile Include="Api\FreshProduction\LotProductionController.cs" />
+    <Compile Include="Api\FreshProduction\OrderRequestCalibratedController.cs" />
+    <Compile Include="Api\FreshProduction\PackingController.cs" />
+    <Compile Include="Api\FreshProduction\PackingShipmentController.cs" />
+    <Compile Include="Api\FreshProduction\PrfArmedFinishedProductHydrationConstroller.cs" />
+    <Compile Include="Api\FreshProduction\PrfAssignCaliberPersonController.cs" />
+    <Compile Include="Api\FreshProduction\PrfAssignTurnWorKerDetailController.cs" />
+    <Compile Include="Api\FreshProduction\PrfBrixController.cs" />
+    <Compile Include="Api\FreshProduction\PrfBrixDetailController.cs" />
+    <Compile Include="Api\FreshProduction\PrfChamberColumnController.cs" />
+    <Compile Include="Api\FreshProduction\PrfChamberRowsController.cs" />
+    <Compile Include="Api\FreshProduction\PrfChamberWarehouseController.cs" />
+    <Compile Include="Api\FreshProduction\PrfCreatePalletTempController.cs" />
+    <Compile Include="Api\FreshProduction\PrfCreatePalletTempMirrorController.cs" />
+    <Compile Include="Api\FreshProduction\PrfOrdersProjectionController.cs" />
+    <Compile Include="Api\FreshProduction\PrfPresentationConfigController.cs" />
+    <Compile Include="Api\FreshProduction\PrfPrfBrixColorCultiveController.cs" />
+    <Compile Include="Api\FreshProduction\PrfReworkController.cs" />
+    <Compile Include="Api\FreshProduction\PrfScaffoldController.cs" />
+    <Compile Include="Api\FreshProduction\PrfSupplyingOfLotsController.cs" />
+    <Compile Include="Api\FreshProduction\PrfSupplyingController.cs" />
+    <Compile Include="Api\FreshProduction\PrfSupplyingDetailController.cs" />
+    <Compile Include="Api\FreshProduction\PrfTagBalerController.cs" />
+    <Compile Include="Api\FreshProduction\PrfTimeCaliberController.cs" />
+    <Compile Include="Api\FreshProduction\PrfTraceability\PrfTraceabilityController.cs" />
+    <Compile Include="Api\FreshProduction\PrfTurnConfigController.cs" />
+    <Compile Include="Api\FreshProduction\PrfWeighedParamConfigController.cs" />
+    <Compile Include="Api\FreshProduction\ReasonableExpectationsController.cs" />
+    <Compile Include="Api\FreshProduction\PrintLabelController.cs" />
+    <Compile Include="Api\FreshProduction\ProcessLayetteController.cs" />
+    <Compile Include="Api\FreshProduction\ReceptionFreshController.cs" />
+    <Compile Include="Api\FreshProduction\ReceptionFreshUnloadController.cs" />
+    <Compile Include="Api\FreshProduction\Report\ReceptionFreshController.cs" />
+    <Compile Include="Api\FreshProduction\Report\ReportFreshController.cs" />
+    <Compile Include="Api\FreshProduction\SampleDamage\SampleDamageCultiveController.cs" />
+    <Compile Include="Api\FreshProduction\ComponentsTurnController.cs" />
+    <Compile Include="Api\FreshProduction\SampleDamage\SampleQualityController.cs" />
+    <Compile Include="Api\FreshProduction\SupplingFruitController.cs" />
+    <Compile Include="Api\FreshProduction\TagPresentationSupervisorController.cs" />
+    <Compile Include="Api\FreshProduction\TagSupervisorController.cs" />
+    <Compile Include="Api\FreshProduction\PrfClosePalletController.cs" />
+    <Compile Include="Api\FreshProduction\TankController.cs" />
+    <Compile Include="Api\FreshProduction\TemperaturePalletController.cs" />
+    <Compile Include="Api\FreshProduction\TurnController.cs" />
+    <Compile Include="Api\FreshProduction\TurnPresentationController.cs" />
+    <Compile Include="Api\FreshProduction\TurnStopController.cs" />
+    <Compile Include="Api\FreshProduction\Turn\TurnReasonStopController.cs" />
+    <Compile Include="Api\FreshProduction\WeighedByBatchController.cs" />
+    <Compile Include="Api\Frozen\FrzAssemblyBigBoxController.cs" />
+    <Compile Include="Api\Frozen\FrzAssemblyStaticController.cs" />
+    <Compile Include="Api\Frozen\FrzAssingBingToLineController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberCustomerBrandController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberDispatchPickingController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberDispatchTunnelsChamberController.cs" />
+    <Compile Include="Api\Frozen\FrzchamberdispatchtunnelsLevelController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberIncomePalletController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberPalletDispatchController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberPalletLossesController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberPalletLossesDtlController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberPickingController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberPrePackingController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberPrePackingDispatchController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberReEntryController.cs" />
+    <Compile Include="Api\Frozen\FrzConditioningRoleController.cs" />
+    <Compile Include="Api\Frozen\FrzConfigurationFrozenController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnAddDefectsProcessController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnDetailLinesProcessController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnLinesProcessController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnLinesProcessCutController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnLinesProcessStopController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnMangosHoursController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnMeasurementMinuteController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnPalletsDiscartLotController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnPermissionsPersonByGroupController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnProcessContainersController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnResponsibleStopController.cs" />
+    <Compile Include="Api\Frozen\FrzCtnSendKgLinesProcessController.cs" />
+    <Compile Include="Api\Frozen\FrzDefectsProcessController.cs" />
+    <Compile Include="Api\Frozen\FrzDistributionBoxesPalletsController.cs" />
+    <Compile Include="Api\Frozen\FrzDollProccessController.cs" />
+    <Compile Include="Api\Frozen\FrzBoardingChamberController.cs" />
+    <Compile Include="Api\Frozen\FrzCalifornianController.cs" />
+    <Compile Include="Api\Frozen\FrzCategoryStateFruitController.cs" />
+    <Compile Include="Api\Frozen\FrzChangeMaturationController.cs" />
+    <Compile Include="Api\Frozen\FrzColorByCultiveController.cs" />
+    <Compile Include="Api\Frozen\FrzConfigTunnelStatusController.cs" />
+    <Compile Include="Api\Frozen\FrzCoolingChamberController.cs" />
+    <Compile Include="Api\Frozen\FrzCreateTableController.cs" />
+    <Compile Include="Api\Frozen\FrzCustomersMaturationController.cs" />
+    <Compile Include="Api\Frozen\FrzDamageFlawCultiveController.cs" />
+    <Compile Include="Api\Frozen\FrzDamageJabaController.cs" />
+    <Compile Include="Api\Frozen\FrzDashboardMaturationController.cs" />
+    <Compile Include="Api\Frozen\FrzDiscardDefectCultiveController.cs" />
+    <Compile Include="Api\Frozen\FrzDisinfectedPalletController.cs" />
+    <Compile Include="Api\Frozen\FrzDisinfectedSelectionController.cs" />
+    <Compile Include="Api\Frozen\FrzDollTableController.cs" />
+    <Compile Include="Api\Frozen\FrzExportPalletController.cs" />
+    <Compile Include="Api\Frozen\FrzExportPalletCustomerController.cs" />
+    <Compile Include="Api\Frozen\FrzExportPalletDetailController.cs" />
+    <Compile Include="Api\Frozen\FrzfrozenSamplingController.cs" />
+    <Compile Include="Api\Frozen\FrzFruitStateController.cs" />
+    <Compile Include="Api\Frozen\FrzIncomePalletChamberAreaController.cs" />
+    <Compile Include="Api\Frozen\FrzIncomePalletObservedChamberController.cs" />
+    <Compile Include="Api\Frozen\FrzIncomePalletRepackingController.cs" />
+    <Compile Include="Api\Frozen\FrzLinesPackingOutController.cs" />
+    <Compile Include="Api\Frozen\FrzLinesPackingViewController.cs" />
+    <Compile Include="Api\Frozen\FrzLotProductionSelectionPalletController.cs" />
+    <Compile Include="Api\Frozen\FrzLotProductionSelectionPalletDefectController.cs" />
+    <Compile Include="Api\Frozen\FrzLotProductionSelectionPalletListController.cs" />
+    <Compile Include="Api\Frozen\FrzLotProductionSelectionPalletSendController.cs" />
+    <Compile Include="Api\Frozen\FrzLotUnderObservationController.cs" />
+    <Compile Include="Api\Frozen\FrzMaturationAmbientController.cs" />
+    <Compile Include="Api\Frozen\FrzMaturationFloorPalletController.cs" />
+    <Compile Include="Api\Frozen\FrzMaturationStateController.cs" />
+    <Compile Include="Api\Frozen\FrzMaturationTunnelPalletController.cs" />
+    <Compile Include="Api\Frozen\FrzMaturationTunnelPalletReEntryController.cs" />
+    <Compile Include="Api\Frozen\FrzMatureBalancePalletController.cs" />
+    <Compile Include="Api\Frozen\FrzObservationsPackingController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingArmedBoxController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingArmedPalletController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingAssingBingToTableController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingAssistanceLineInProcessController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingAssistanceLineOutProcessController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingAssistanceWorkStationController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingCreateBinsController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingGroupController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingImportPalletController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingLineInPeriodsController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingLinesController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingLinesGroupController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingLinesInProcessController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingLinesOutProcessController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingLinesProcessPauseController.cs" />
+    <Compile Include="Api\Frozen\FrzChamberDispatchTunnelsController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingLinesProcessResponsibleController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingLossController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingResponsibleLinesController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingSealedBagsController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingSealersBagController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingWorkStationController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingWorkStationProcessController.cs" />
+    <Compile Include="Api\Frozen\FrzPackingWorkStationRolesController.cs" />
+    <Compile Include="Api\Frozen\FrzPalletProcessController.cs" />
+    <Compile Include="Api\Frozen\FrzPrePackingController.cs" />
+    <Compile Include="Api\Frozen\FrzProcessRegistrationController.cs" />
+    <Compile Include="Api\Frozen\FrzProductionGroupController.cs" />
+    <Compile Include="Api\Frozen\FrzProductionCategoryController.cs" />
+    <Compile Include="Api\Frozen\FrzProductionLineController.cs" />
+    <Compile Include="Api\Frozen\FrzReceptionFrozenController.cs" />
+    <Compile Include="Api\Frozen\FrzSamplingLocationController.cs" />
+    <Compile Include="Api\Frozen\FrzSamplingLocationSelectionController.cs" />
+    <Compile Include="Api\Frozen\FrzSelectionGreenController.cs" />
+    <Compile Include="Api\Frozen\FrzSelectionGreenPalletController.cs" />
+    <Compile Include="Api\Frozen\FrzSelectionLotController.cs" />
+    <Compile Include="Api\Frozen\FrzStockMadurationController.cs" />
+    <Compile Include="Api\Frozen\FrzSubGroupController.cs" />
+    <Compile Include="Api\Frozen\FrzTechnicalSpecificationController.cs" />
+    <Compile Include="Api\Frozen\FrzTechnicalspecificationsByCultiveController.cs" />
+    <Compile Include="Api\Frozen\FrzTemperatureHoursEthyleneController.cs" />
+    <Compile Include="Api\Frozen\FrzTreatmentController.cs" />
+    <Compile Include="Api\Frozen\FrzTunnelMaturationController.cs" />
+    <Compile Include="Api\Frozen\FrzTypeCutPackingController.cs" />
+    <Compile Include="Api\Frozen\FrzTypeExitCategoryController.cs" />
+    <Compile Include="Api\Frozen\FrzTypeStateFinalController.cs" />
+    <Compile Include="Api\Frozen\FrzWashSelectionController.cs" />
+    <Compile Include="Api\Frozen\FrzZoomSelectionController.cs" />
+    <Compile Include="Api\Frozen\FrzProcessSamplingController.cs" />
+    <Compile Include="Api\Frozen\ReportMaduracion\ReportMadurationController.cs" />
+    <Compile Include="Api\General\GenEmailController.cs" />
+    <Compile Include="Api\General\GenObjectAliasController.cs" />
+    <Compile Include="Api\General\GenPushNotificationsCollaboratorsController.cs" />
+    <Compile Include="Api\General\PushNotificationController.cs" />
+    <Compile Include="Api\General\GenPaymentSlipsController.cs" />
+    <Compile Include="Api\General\AreaController.cs" />
+    <Compile Include="Api\General\CampaignController.cs" />
+    <Compile Include="Api\General\DefinitionController.cs" />
+    <Compile Include="Api\General\DefinitionGroupController.cs" />
+    <Compile Include="Api\General\GenCampaignAreaController.cs" />
+    <Compile Include="Api\General\GenScrudController.cs" />
+    <Compile Include="Api\General\GenCompanyController.cs" />
+    <Compile Include="Api\General\GenGenericTypeController.cs" />
+    <Compile Include="Api\General\GenPersonController.cs" />
+    <Compile Include="Api\General\GenPersonVisitController.cs" />
+    <Compile Include="Api\General\GenPersonZonController.cs" />
+    <Compile Include="Api\General\GenPositionController.cs" />
+    <Compile Include="Api\General\GenPositionRecordController.cs" />
+    <Compile Include="Api\General\GenPositionTrainingsController.cs" />
+    <Compile Include="Api\General\GenServiceResponsabilityController.cs" />
+    <Compile Include="Api\General\GenProfessionController.cs" />
+    <Compile Include="Api\General\GenPropertySettingsController.cs" />
+    <Compile Include="Api\General\GenSearchSunarpController.cs" />
+    <Compile Include="Api\General\IGeneralUoW.cs" />
+    <Compile Include="Api\General\NumerationController.cs" />
+    <Compile Include="Api\General\ParameterController.cs" />
+    <Compile Include="Api\General\GenParameterPermissionUserController.cs" />
+    <Compile Include="Api\General\PruebaController.cs" />
+    <Compile Include="Api\General\PurchaseController.cs" />
+    <Compile Include="Api\General\SendMessageController.cs" />
+    <Compile Include="Api\General\SignatureCircuitController.cs" />
+    <Compile Include="Api\General\SystemController.cs" />
+    <Compile Include="Api\HelpDesk\HdkAgentController.cs" />
+    <Compile Include="Api\HelpDesk\HdkHelpSubjectController.cs" />
+    <Compile Include="Api\HelpDesk\HdkTicketController.cs" />
+    <Compile Include="Api\General\GenUploadFilesController.cs" />
+    <Compile Include="Api\HumanResource\HmnAttendanceRemoteController.cs" />
+    <Compile Include="Api\HumanResource\HmnCandidateInterviewResponseController.cs" />
+    <Compile Include="Api\HumanResource\HmnCandidateProcessController.cs" />
+    <Compile Include="Api\HumanResource\HmnMassiveRecruitmentController.cs" />
+    <Compile Include="Api\HumanResource\HmnPreviousContractController.cs" />
+    <Compile Include="Api\HumanResource\HmnPublicRecruitmentContactEventController.cs" />
+    <Compile Include="Api\HumanResource\HmnPublicRecruitmentController.cs" />
+    <Compile Include="Api\HumanResource\HmnQRGeneratorController.cs" />
+    <Compile Include="Api\HumanResource\HmnDigitalConsentAriController.cs" />
+    <Compile Include="Api\HumanResource\HmnRecruitmentProcessController.cs" />
+    <Compile Include="Api\HumanResource\HmnReportAriStartController.cs" />
+    <Compile Include="Api\HumanResource\HmnOccupationalGroupController.cs" />
+    <Compile Include="Api\HumanResource\HmnHierarchicalLevelController.cs" />
+    <Compile Include="Api\HumanResource\HmnCreationPeriodsController.cs" />
+    <Compile Include="Api\HumanResource\HmnContractReportController.cs" />
+    <Compile Include="Api\HumanResource\HmnDangerSSTController.cs" />
+    <Compile Include="Api\HumanResource\HmnDistributionControlController.cs" />
+    <Compile Include="Api\HumanResource\HmnDistributionControlWorkerController.cs" />
+    <Compile Include="Api\HumanResource\HmnRequirementApprovalController.cs" />
+    <Compile Include="Api\HumanResource\HmnStaffingRequirementController.cs" />
+    <Compile Include="Api\HumanResource\HmnUtilitiesController.cs" />
+    <Compile Include="Api\HumanResource\HmnVacationsReportManagementController.cs" />
+    <Compile Include="Api\HumanResource\HmnHoursReportController.cs" />
+    <Compile Include="Api\HumanResource\HmnHoursWorkedController.cs" />
+    <Compile Include="Api\HumanResource\HmnMassiveAssistanceGangController.cs" />
+    <Compile Include="Api\HumanResource\HmnPersonnelNotSubjectsController.cs" />
+    <Compile Include="Api\HumanResource\HmnCasualtyListController.cs" />
+    <Compile Include="Api\HumanResource\HmnRecruitmentCallController.cs" />
+    <Compile Include="Api\HumanResource\HmnRemoteTasksController.cs" />
+    <Compile Include="Api\HumanResource\HmnRemoteWorkController.cs" />
+    <Compile Include="Api\HumanResource\HmnScheduleWorkerDetailController.cs" />
+    <Compile Include="Api\HumanResource\HmnScheduleWorkerController.cs" />
+    <Compile Include="Api\HumanResource\HmnSchedulesController.cs" />
+    <Compile Include="Api\HumanResource\HmnContractListController.cs" />
+    <Compile Include="Api\HumanResource\AccessSchedulingController.cs" />
+    <Compile Include="Api\HumanResource\AdmonitionController.cs" />
+    <Compile Include="Api\HumanResource\HmnBiometricWorkerController.cs" />
+    <Compile Include="Api\HumanResource\HmnChangeShiftMassController.cs" />
+    <Compile Include="Api\HumanResource\HmnConfigEppsController.cs" />
+    <Compile Include="Api\HumanResource\HmnGenerateTxtController.cs" />
+    <Compile Include="Api\HumanResource\HmnHolidayController.cs" />
+    <Compile Include="Api\HumanResource\CardController.cs" />
+    <Compile Include="Api\HumanResource\HmnAgreementController.cs" />
+    <Compile Include="Api\HumanResource\HmnAccessProfitPaymentController.cs" />
+    <Compile Include="Api\HumanResource\HmnAccessRestrictionController.cs" />
+    <Compile Include="Api\HumanResource\HmnAssignBusPersonController.cs" />
+    <Compile Include="Api\HumanResource\HmnBiometricEquipmentController.cs" />
+    <Compile Include="Api\HumanResource\HmnBusTurnController.cs" />
+    <Compile Include="Api\HumanResource\HmnEducationalLevelController.cs" />
+    <Compile Include="Api\HumanResource\HmnGangController.cs" />
+    <Compile Include="Api\HumanResource\HmnMarkingController.cs" />
+    <Compile Include="Api\HumanResource\HmnPreRegisterPersonController.cs" />
+    <Compile Include="Api\HumanResource\HmnHistoryWorkerController.cs" />
+    <Compile Include="Api\HumanResource\HmnVacationsControlController.cs" />
+    <Compile Include="Api\HumanResource\HmnVacationsProgramingController.cs" />
+    <Compile Include="Api\HumanResource\HmnVacationsDetailController.cs" />
+    <Compile Include="Api\HumanResource\HmnVacationsController.cs" />
+    <Compile Include="Api\HumanResource\HmnWeeklyProjectionController.cs" />
+    <Compile Include="Api\HumanResource\HmnWorkerTabController.cs" />
+    <Compile Include="Api\HumanResource\HouseholdAllowanceController.cs" />
+    <Compile Include="Api\HumanResource\HumanResourceRequest\AssignHolidayMass.cs" />
+    <Compile Include="Api\HumanResource\HumanResourceRequest\HmnCacheRequest.cs" />
+    <Compile Include="Api\HumanResource\HumanResourceRequest\MarkingRequest.cs" />
+    <Compile Include="Api\HumanResource\HumanResourceRequest\PrintPhysicalRequest.cs" />
+    <Compile Include="Api\HumanResource\HumanResourceRequest\SaveDetailScheduleRequest.cs" />
+    <Compile Include="Api\HumanResource\HmnPaymentSlipConfirmedController.cs" />
+    <Compile Include="Api\HumanResource\ReasonForLivelihoodController.cs" />
+    <Compile Include="Api\HumanResource\ScireSAPController.cs" />
+    <Compile Include="Api\HumanResource\OrganizationLevelController.cs" />
+    <Compile Include="Api\HumanResource\VaccineController.cs" />
+    <Compile Include="Api\HumanResource\WorkerAlowanceController.cs" />
+    <Compile Include="Api\HumanResource\HmnAgreementMovemtController.cs" />
+    <Compile Include="Api\HumanResource\WorkerController.cs" />
+    <Compile Include="Api\InformationTechnology\EquipmentAsignmentController.cs" />
+    <Compile Include="Api\InformationTechnology\HelpDeskController.cs" />
+    <Compile Include="Api\InformationTechnology\TicEquipmentAccessoryController.cs" />
+    <Compile Include="Api\InformationTechnology\TicEquipmentCharacteristicController - Copia.cs" />
+    <Compile Include="Api\InformationTechnology\TicEquipmentLicenseController.cs" />
+    <Compile Include="Api\InformationTechnology\TicEquipmentMaintenanceController.cs" />
+    <Compile Include="Api\InformationTechnology\TicEquipmentMaintenanceTasksController.cs" />
+    <Compile Include="Api\InformationTechnology\TicRequirementsRequestController.cs" />
+    <Compile Include="Api\InformationTechnology\TicSprintController.cs" />
+    <Compile Include="Api\InformationTechnology\TicUnsubscribeController.cs" />
+    <Compile Include="Api\InformationTechnology\TicEquipmentAssignamentNewController.cs" />
+    <Compile Include="Api\InformationTechnology\TicEquipmentController.cs" />
+    <Compile Include="Api\InformationTechnology\TicBrandComponentController.cs" />
+    <Compile Include="Api\InformationTechnology\TicLicenseController.cs" />
+    <Compile Include="Api\InformationTechnology\TiComponentController.cs" />
+    <Compile Include="Api\InformationTechnology\TicPhysicalItemController.cs" />
+    <Compile Include="Api\InformationTechnology\TicProjectController.cs" />
+    <Compile Include="Api\InformationTechnology\TicSunDriveController.cs" />
+    <Compile Include="Api\InformationTechnology\TicTaskController.cs" />
+    <Compile Include="Api\InformationTechnology\TicTaskProyectController.cs" />
+    <Compile Include="Api\InformationTechnology\TicTaskProyectPermitController.cs" />
+    <Compile Include="Api\InformationTechnology\TicTaskProyectTargetController.cs" />
+    <Compile Include="Api\InformationTechnology\TicTaskUsersController.cs" />
+    <Compile Include="Api\InformationTechnology\TicTaskConditionController.cs" />
+    <Compile Include="Api\Logger\LogController.cs" />
+    <Compile Include="Api\Logistics\ArticleController.cs" />
+    <Compile Include="Api\Logistics\LgsArticleCategoryController.cs" />
+    <Compile Include="Api\Logistics\LgsArticlesController.cs" />
+    <Compile Include="Api\Logistics\LgsExitSealsController.cs" />
+    <Compile Include="Api\Logistics\LgsItemsGroupArticleController.cs" />
+    <Compile Include="Api\Logistics\LgsOrderTraceabilityController.cs" />
+    <Compile Include="Api\Logistics\LgsOrderPurcharseApprovalsController.cs" />
+    <Compile Include="Api\Logistics\LgsOrderPurchaseApprovalController.cs" />
+    <Compile Include="Api\Logistics\LgsOrderPurchaseController.cs" />
+    <Compile Include="Api\Logistics\LgsPaymentTermsController.cs" />
+    <Compile Include="Api\Logistics\LgsQuotationController.cs" />
+    <Compile Include="Api\Logistics\LgsQuoteController.cs" />
+    <Compile Include="Api\Logistics\LgsReferralGuideController.cs" />
+    <Compile Include="Api\Logistics\LgsRequirementApprovalController.cs" />
+    <Compile Include="Api\Logistics\LgsRequirementDetailController.cs" />
+    <Compile Include="Api\Logistics\LgsRequirementPermitController.cs" />
+    <Compile Include="Api\Logistics\LgsUserController.cs" />
+    <Compile Include="Api\Logistics\PurchaseController.cs" />
+    <Compile Include="Api\Logistics\LgsRequirementController.cs" />
+    <Compile Include="Api\Logistics\RequerimentFlowChartController.cs" />
+    <Compile Include="Api\Logistics\SupplierController.cs" />
+    <Compile Include="Api\Management\AccessHistoryController.cs" />
+    <Compile Include="Api\Management\MngEmalController.cs" />
+    <Compile Include="Api\Management\MngRoomReservationController.cs" />
+    <Compile Include="Api\Management\ArchivistController.cs" />
+    <Compile Include="Api\Management\DetractionController.cs" />
+    <Compile Include="Api\Management\InstructionController.cs" />
+    <Compile Include="Api\Management\MngAuthExitEquipController.cs" />
+    <Compile Include="Api\Management\MngMonitoringBusController.cs" />
+    <Compile Include="Api\Management\MngParkingPermitController.cs" />
+    <Compile Include="Api\Management\MngParkingPermitRegisterController.cs" />
+    <Compile Include="Api\Management\ProgrammingVehicleController.cs" />
+    <Compile Include="Api\Management\FuelVoucherController.cs" />
+    <Compile Include="Api\Management\VehicleController.cs" />
+    <Compile Include="Api\Management\InstructionSubjectController.cs" />
+    <Compile Include="Api\Quality\QaRawMaterialSupplierController.cs" />
+    <Compile Include="Api\QueryManager\QryConfigurationController.cs" />
+    <Compile Include="Api\QueryManager\QryConfigurationDetailController.cs" />
+    <Compile Include="Api\QueryManager\QryConfigurationPermissionUserController.cs" />
+    <Compile Include="Api\SafetyHealthAtWork\MedicalAptitudeController.cs" />
+    <Compile Include="Api\SafetyHealthAtWork\MedicalHistoryController.cs" />
+    <Compile Include="Api\Sale\AccSireController.cs" />
+    <Compile Include="Api\Sale\ConfigurationCostController.cs" />
+    <Compile Include="Api\Sale\SleStatementRegisterController.cs" />
+    <Compile Include="Api\Sale\SleStatementController.cs" />
+    <Compile Include="Api\Sale\SleBillingController.cs" />
+    <Compile Include="Api\Sale\SleSalesOrdersController.cs" />
+    <Compile Include="Api\Sale\SleCampaignSalesOrderController.cs" />
+    <Compile Include="Api\Sale\SleCriteriaAdvanceController.cs" />
+    <Compile Include="Api\Sale\SleCriteriaCollectionController.cs" />
+    <Compile Include="Api\Sale\SleDriverCommitmentController.cs" />
+    <Compile Include="Api\Sale\SlePackingBoatController.cs" />
+    <Compile Include="Api\Sale\SlePreCampaignPaymentController.cs" />
+    <Compile Include="Api\Sale\SleProjectionWeekController.cs" />
+    <Compile Include="Api\Sale\SleProjectionWeekDetailController.cs" />
+    <Compile Include="Api\Sale\SleSaleProgramController.cs" />
+    <Compile Include="Api\Sale\SleSaleProgramDetailController.cs" />
+    <Compile Include="Api\Security\ApprovalCircuitController.cs" />
+    <Compile Include="Api\Security\OtherSupportController.cs" />
+    <Compile Include="Api\Security\ConfigurationUserController.cs" />
+    <Compile Include="Api\Security\SecAlertController.cs" />
+    <Compile Include="Api\Security\SecDesktopNotificationController.cs" />
+    <Compile Include="Api\Security\UserController.cs" />
+    <Compile Include="Api\Security\OptionController.cs" />
+    <Compile Include="Api\Security\FacialReconognitionController.cs" />
+    <Compile Include="Api\Security\UserCriticalController.cs" />
+    <Compile Include="Api\Security\UserSAPController.cs" />
+    <Compile Include="Api\SupplyChain\SpcCarrierController.cs" />
+    <Compile Include="Api\SupplyChain\SpcDocumentController.cs" />
+    <Compile Include="Api\SupplyChain\SpcTrafficViolationController.cs" />
+    <Compile Include="Api\Sync\SyncController.cs" />
+    <Compile Include="Api\TechnicalAssistance\AgriculturalFarmController.cs" />
+    <Compile Include="Api\TechnicalAssistance\AsignmentSuperviceForemanController.cs" />
+    <Compile Include="Api\TechnicalAssistance\AssignLicenseVehicleController.cs" />
+    <Compile Include="Api\TechnicalAssistance\AssistementDriverVehicleController.cs" />
+    <Compile Include="Api\TechnicalAssistance\CertificationProducerController.cs" />
+    <Compile Include="Api\TechnicalAssistance\CertificationProducerRequirementController.cs" />
+    <Compile Include="Api\TechnicalAssistance\CertificationRequirementController.cs" />
+    <Compile Include="Api\TechnicalAssistance\CertificationScheduleController.cs" />
+    <Compile Include="Api\TechnicalAssistance\DocumentSignatureController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasAdvanceProducerApprovalController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasConfigurationPriceTransportController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasParamTypeMaterialController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasProducerContractController.cs" />
+    <Compile Include="Api\TechnicalAssistance\CertificationsController.cs" />
+    <Compile Include="Api\TechnicalAssistance\ConfigurationPriceController.cs" />
+    <Compile Include="Api\TechnicalAssistance\ConfigurationPriceGroupController.cs" />
+    <Compile Include="Api\TechnicalAssistance\ConfigurationVehicleController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasAdvanceProducerController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasFarmLotPlantsController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasReceptionTransferController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasReports\TasChartReportController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasTransportPaymentRecordController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasTransportPriceRateController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasVisitsToProducersController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasWeeklyProjectionController.cs" />
+    <Compile Include="Api\TechnicalAssistance\FarmLotPhoneController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasProgrammingStorageMaquilaController.cs" />
+    <Compile Include="Api\TechnicalAssistance\ReceptionPlantController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasAgriculturalFarmResponsibleSupervisorController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasApprovedProvidersController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasCrewsAssitance\TasCrewsAssitanceController.cs" />
+    <Compile Include="Api\TechnicalAssistance\FarmLotController.cs" />
+    <Compile Include="Api\TechnicalAssistance\GenUbigeeController.cs" />
+    <Compile Include="Api\TechnicalAssistance\HarvestMaterialController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasGroupZonController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasHarvestSchedule\HarvestScheduleController.cs" />
+    <Compile Include="Api\FreshProduction\LayetteIncidenceController.cs" />
+    <Compile Include="Api\TechnicalAssistance\ListSuppliesController.cs" />
+    <Compile Include="Api\TechnicalAssistance\PaymentCategoryController.cs" />
+    <Compile Include="Api\TechnicalAssistance\PaymentCategoryDetailController.cs" />
+    <Compile Include="Api\TechnicalAssistance\PlagueController.cs" />
+    <Compile Include="Api\TechnicalAssistance\PlagueCultiveController.cs" />
+    <Compile Include="Api\TechnicalAssistance\ProducerController.cs" />
+    <Compile Include="Api\TechnicalAssistance\ProgrammingStorageController.cs" />
+    <Compile Include="Api\TechnicalAssistance\SectorController.cs" />
+    <Compile Include="Api\TechnicalAssistance\ReceptionSurveillanceController.cs" />
+    <Compile Include="Api\TechnicalAssistance\SubZonController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasAgriculturalFarmResponsibleCollectingController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasDriverEngagementController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasHarvestSchedule\TasHarvestSchedulleGuideController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasProjectionsController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasRawMaterialAnalysisController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasRawMaterialAnalysisDetailController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasTruckTransportCostController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasVisitController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TransferTruckController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TransportCoste\TasTransportCosteController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasPaymentSchedulingController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TypeCertificationController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TypeCertificationDetailController.cs" />
+    <Compile Include="Api\TechnicalAssistance\Visits\TasAlertDefinitionController.cs" />
+    <Compile Include="Api\TechnicalAssistance\WarehouseEntranceController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TransportPriceController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasArticleTypeVisitaController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasMarginPriceController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasInputOutputMaterialDetailController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasTechnicalVisitController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasCommitmentCarrierMaterialController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasInputOutputMaterialController.cs" />
+    <Compile Include="Api\TechnicalAssistance\TasSubSectorController.cs" />
+    <Compile Include="Api\TechnicalAssistance\VarietyController.cs" />
+    <Compile Include="Api\TechnicalAssistance\Visits\TechnicalVisitBySupervisorByDateController.cs" />
+    <Compile Include="Api\TechnicalAssistance\Visits\VisitFilterController.cs" />
+    <Compile Include="Api\TechnicalAssistance\Visits\VisitSaveController.cs" />
+    <Compile Include="Api\TechnicalAssistance\WarehouseController.cs" />
+    <Compile Include="Api\TechnicalAssistance\WarehouseEntranceDetailController.cs" />
+    <Compile Include="Api\TechnicalAssistance\ZonController.cs" />
+    <Compile Include="Api\Treasury\TrsPaymentSchedulingController.cs" />
+    <Compile Include="Api\Utility\TltCheckListController.cs" />
+    <Compile Include="Api\Utility\TltCheckListDetailController.cs" />
+    <Compile Include="Api\Utility\TltCheckListUserController.cs" />
+    <Compile Include="Api\Utility\TltTaskConditionController.cs" />
+    <Compile Include="Api\Utility\TltTaskController.cs" />
+    <Compile Include="Api\Utility\TltTaskProyectController.cs" />
+    <Compile Include="Api\Utility\TltTaskProyectPermitController.cs" />
+    <Compile Include="Api\Utility\TltTaskProyectTargetController.cs" />
+    <Compile Include="Api\Utility\TltTaskUsersController.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\GlobalExceptionFilter.cs" />
+    <Compile Include="App_Start\Hangfire\UnityJobActivator.cs" />
+    <Compile Include="App_Start\Jobs\ChangeTypeJob.cs" />
+    <Compile Include="App_Start\Jobs\CountingBoxesPresentationJob.cs" />
+    <Compile Include="App_Start\Jobs\DailyBirthdayJob.cs" />
+    <Compile Include="App_Start\Jobs\GenEmailWithAttachJob.cs" />
+    <Compile Include="App_Start\Jobs\HouseholdAllowanceDailyReportJob.cs" />
+    <Compile Include="App_Start\Jobs\WhatsAppTemplateMetaSendJob.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="App_Start\Startup.cs" />
+    <Compile Include="App_Start\UnityConfig.cs" />
+    <Compile Include="App_Start\WebApiConfig.cs" />
+    <Compile Include="Api\Application\AccountController.cs" />
+    <Compile Include="Api\BaseApiController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Hubs\Notification.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Security\IpWhitelistAttribute.cs" />
+    <Compile Include="Security\TokenGenerator.cs" />
+    <Compile Include="Security\TokenValidationFilter.cs" />
+    <Compile Include="Security\TokenValidationHandler.cs" />
+    <Compile Include="Security\ValidateRecaptchaAttribute.cs" />
+    <Compile Include="Services\HtmlToImageService.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Global.asax" />
+    <Content Include="Images\bday\1\15_320_-20_70_60_1_3D3B3A_2_0.jpg" />
+    <Content Include="Images\bday\2\20_200_0_70_60_1_3D3B3A_1_1.jpg" />
+    <Content Include="Images\bday\3\20_230_0_40_30_2_4B556E_1_1.jpg" />
+    <Content Include="Images\bday\CUMPLE1.jpg" />
+    <Content Include="Images\dinninghall\1.jpg" />
+    <Content Include="Images\dinninghall\2.jpg" />
+    <Content Include="Images\dinninghall\3.jpg" />
+    <Content Include="Images\dinninghall\4.jpg" />
+    <Content Include="Images\Firmas\ADANAQUE VIVANCO ALFREDO MANUEL.jpg" />
+    <Content Include="Images\Firmas\BARDALES GUILLERMO ANGELLO JEANFRANCO.jpg" />
+    <Content Include="Images\Firmas\CASTILLO RAYMUNDO ELVER.jpg" />
+    <Content Include="Images\Firmas\COSSIO NAVARRO VICTOR MANUEL.jpg" />
+    <Content Include="Images\Firmas\CRISANTO NIMA CRISTHIAN PAUL.jpg" />
+    <Content Include="Images\Firmas\ESPINOZA VILLEGAS JOSE GABRIEL.jpg" />
+    <Content Include="Images\Firmas\FLORES PANDURO FERNANDO ALBERTO.jpg" />
+    <Content Include="Images\Firmas\GINO HERNAN BENITES CIEZA.jpg" />
+    <Content Include="Images\Firmas\HERRERA JUAREZ JUNIOR EDIX.jpg" />
+    <Content Include="Images\Firmas\IPANAQUE VALLADOLID CARLOS AGUSTIN.jpg" />
+    <Content Include="Images\Firmas\JUAREZ DOMINGUEZ WILMER.jpg" />
+    <Content Include="Images\Firmas\NUÑEZ JUAREZ HECTOR.jpg" />
+    <Content Include="Images\Firmas\SANCHEZ CUEVA CARLOS DANIEL.jpg" />
+    <Content Include="Images\Firmas\SILVA NUNURA JUAN ELADIO.jpg" />
+    <Content Include="Images\Firmas\SILVA ZAPATA JORGE LUIS.jpg" />
+    <Content Include="Images\Firmas\TIZON VEGA ALEX AMIDEY.jpg" />
+    <Content Include="Images\Firmas\VALDIVIEZO ARIZOLA MARTIN ARTURO.jpg" />
+    <Content Include="Images\Firmas\VARGAS OLAYA LUIS FRANCISCO.jpg" />
+    <Content Include="Images\Firmas\white.jpg" />
+    <Content Include="Images\User.png" />
+    <Content Include="Templates\Recruitment\RejectionCandidateTemplate.html" />
+    <Content Include="Templates\Recruitment\WelcomeBGTemplate.png" />
+    <Content Include="Templates\Recruitment\WelcomeBGTemplate1.png" />
+    <Content Include="Templates\Recruitment\WelcomeCandidateTemplate.html" />
+    <Content Include="Images\bday\fonts\ArimaMadurai-Medium.ttf" />
+    <Content Include="Images\bday\fonts\BonheurRoyale-Regular.ttf" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.DniSigning\SunExpert.DniSigning.csproj">
+      <Project>{D6BB9F5B-7E79-4A9F-9C2A-5F0A3E6B5D15}</Project>
+      <Name>SunExpert.DniSigning</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Accounting.Domain\SunExpert.Accounting.Domain.csproj">
+      <Project>{bf655650-c67a-44bc-a999-230b88669f54}</Project>
+      <Name>SunExpert.Accounting.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Accounting.Repository\SunExpert.Accounting.Repository.csproj">
+      <Project>{5256d47c-51f7-4585-930b-33e86ff2ca9d}</Project>
+      <Name>SunExpert.Accounting.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Accounting.ServiceInterface\SunExpert.Accounting.ServiceInterface.csproj">
+      <Project>{fa307bf1-7189-4d7f-8d7e-8abcb63950c6}</Project>
+      <Name>SunExpert.Accounting.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Accounting.Service\SunExpert.Accounting.Service.csproj">
+      <Project>{bcab266f-7621-4803-ad82-213921de5e1e}</Project>
+      <Name>SunExpert.Accounting.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Crm.Domain\SunExpert.Crm.Domain.csproj">
+      <Project>{307f471e-ea07-474b-8bf5-2acc0604b9a4}</Project>
+      <Name>SunExpert.Crm.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Crm.Repository\SunExpert.Crm.Repository.csproj">
+      <Project>{0d7bf04c-f3bc-4524-9fde-319cb0ac0d74}</Project>
+      <Name>SunExpert.Crm.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Crm.ServiceInterface\SunExpert.Crm.ServiceInterface.csproj">
+      <Project>{5ccb776c-fbd3-45d4-9933-1985d629273e}</Project>
+      <Name>SunExpert.Crm.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Crm.Service\SunExpert.Crm.Service.csproj">
+      <Project>{b9988be7-6b45-4f0b-80d4-d6b857d6d437}</Project>
+      <Name>SunExpert.Crm.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.DinningHall.Domain\SunExpert.DinningHall.Domain.csproj">
+      <Project>{fb41aee0-1eeb-479d-8bad-753444b868bd}</Project>
+      <Name>SunExpert.DinningHall.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.DinningHall.ServiceInterface\SunExpert.DinningHall.ServiceInterface.csproj">
+      <Project>{8b728cf5-fac2-495c-a808-3a90cbd0c548}</Project>
+      <Name>SunExpert.DinningHall.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.DinningHall.Service\SunExpert.DinningHall.Service.csproj">
+      <Project>{b70751f7-de85-4306-87bd-34464c16a9a4}</Project>
+      <Name>SunExpert.DinningHall.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.ExternalTrade.Domain\SunExpert.ExternalTrade.Domain.csproj">
+      <Project>{32CEAE6D-F4DA-4EAB-9FB3-8E2547E05217}</Project>
+      <Name>SunExpert.ExternalTrade.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.ExternalTrade.ServiceInterface\SunExpert.ExternalTrade.ServiceInterface.csproj">
+      <Project>{FE24C4E0-763F-4C46-8085-EB1B8DB84028}</Project>
+      <Name>SunExpert.ExternalTrade.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.ExternalTrade.Service\SunExpert.ExternalTrade.Service.csproj">
+      <Project>{a6ee46b4-d09c-4e5d-a263-664cfacd3b86}</Project>
+      <Name>SunExpert.ExternalTrade.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Encrypt\SunExpert.Framework.Encrypt.csproj">
+      <Project>{EAE4DCD3-965D-4EF8-B2CB-645CA1DD359B}</Project>
+      <Name>SunExpert.Framework.Encrypt</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Sunexpert.FreshProduction.Domain\SunExpert.FreshProduction.Domain.csproj">
+      <Project>{DD1C8FEB-3671-4AA2-8217-B364C5691B5D}</Project>
+      <Name>SunExpert.FreshProduction.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FreshProduction.ServiceInterface\SunExpert.FreshProduction.ServiceInterface.csproj">
+      <Project>{8140C953-6C77-4461-AB92-F85A6E80540B}</Project>
+      <Name>SunExpert.FreshProduction.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FreshProduction.Service\SunExpert.FreshProduction.Service.csproj">
+      <Project>{e08e79b0-c610-4c1e-96f8-63ef73bf7116}</Project>
+      <Name>SunExpert.FreshProduction.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FrozenProduction.Domain\SunExpert.FrozenProduction.Domain.csproj">
+      <Project>{17589D86-A0C6-4C26-B224-DEEBD2C43523}</Project>
+      <Name>SunExpert.FrozenProduction.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FrozenProduction.ServiceInterface\SunExpert.FrozenProduction.ServiceInterface.csproj">
+      <Project>{CA4B3BD8-F844-49B7-A82E-05EEF7CAE301}</Project>
+      <Name>SunExpert.FrozenProduction.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FrozenProduction.Service\SunExpert.FrozenProduction.Service.csproj">
+      <Project>{44916E88-1294-4F2C-97B6-03304CF1BA36}</Project>
+      <Name>SunExpert.FrozenProduction.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232C9-7FA8-4452-BEB2-306563EA046D}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.ServiceInterface\SunExpert.General.ServiceInterface.csproj">
+      <Project>{21e675f5-37f8-4d4c-b2eb-adf86ab14292}</Project>
+      <Name>SunExpert.General.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.Service\SunExpert.General.Service.csproj">
+      <Project>{bb1ac68d-bc1f-4679-ab87-3e87f0b026a1}</Project>
+      <Name>SunExpert.General.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HelpDesk.Domain\SunExpert.HelpDesk.Domain.csproj">
+      <Project>{BFEE6898-1D6B-4AEC-9880-E7AD974945A0}</Project>
+      <Name>SunExpert.HelpDesk.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HelpDesk.ServiceInterface\SunExpert.HelpDesk.ServiceInterface.csproj">
+      <Project>{DB7C7DB7-B2EB-4580-A512-C9DB054E6689}</Project>
+      <Name>SunExpert.HelpDesk.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HelpDesk.Service\SunExpert.HelpDesk.Service.csproj">
+      <Project>{19A3F11E-D991-430C-8654-2F158296C326}</Project>
+      <Name>SunExpert.HelpDesk.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Domain\SunExpert.Helper.Domain.csproj">
+      <Project>{5E07F6BA-7021-47D8-A530-64CC564E28E0}</Project>
+      <Name>SunExpert.Helper.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.ExchangeRate\SunExpert.Helper.ExchangeRate.csproj">
+      <Project>{EAD79CA2-9CA4-432A-9D43-CECC250F02B8}</Project>
+      <Name>SunExpert.Helper.ExchangeRate</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Mail\SunExpert.Helper.Mail.csproj">
+      <Project>{EF5F2729-E0A2-477D-A3B3-779F8E0EA016}</Project>
+      <Name>SunExpert.Helper.Mail</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9db54817-0ce7-4799-aa7f-1c6a321a6de5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.ServiceInterface\SunExpert.Helper.ServiceInterface.csproj">
+      <Project>{BC4DB7D2-9B2D-44B8-B9C8-4BE4A8AE3EB5}</Project>
+      <Name>SunExpert.Helper.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Service\SunExpert.Helper.Service.csproj">
+      <Project>{ED257832-E512-4152-903E-846E64920636}</Project>
+      <Name>SunExpert.Helper.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HumanResource.Domain\SunExpert.HumanResource.Domain.csproj">
+      <Project>{397AB920-59F7-4F45-A295-C319C8547B1E}</Project>
+      <Name>SunExpert.HumanResource.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HumanResource.ServiceInterface\SunExpert.HumanResource.ServiceInterface.csproj">
+      <Project>{A98B4179-A7C6-49F8-AE8F-3BCC1F582B49}</Project>
+      <Name>SunExpert.HumanResource.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.HumanResource.Service\SunExpert.HumanResource.Service.csproj">
+      <Project>{2A26E593-0AA1-43E0-B0F9-D56A6043043A}</Project>
+      <Name>SunExpert.HumanResource.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.InformationTechnology.Domain\SunExpert.InformationTechnology.Domain.csproj">
+      <Project>{7EEA6680-061B-49A5-BE66-06052947CEA0}</Project>
+      <Name>SunExpert.InformationTechnology.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.InformationTechnology.ServiceInterface\SunExpert.InformationTechnology.ServiceInterface.csproj">
+      <Project>{dea48438-4e52-46e9-a03e-6a8e3e4fa5dd}</Project>
+      <Name>SunExpert.InformationTechnology.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.InformationTechnology.Service\SunExpert.InformationTechnology.Service.csproj">
+      <Project>{fbf68395-542e-477d-9810-353fe37c8591}</Project>
+      <Name>SunExpert.InformationTechnology.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Logger\SunExpert.Logger.csproj">
+      <Project>{DD5EAC4F-DBF5-425D-A2F5-842E951C64A3}</Project>
+      <Name>SunExpert.Logger</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Logistics.Domain\SunExpert.Logistics.Domain.csproj">
+      <Project>{22b3fe01-786c-4b4c-ac84-ea0039720867}</Project>
+      <Name>SunExpert.Logistics.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Logistics.ServiceInterface\SunExpert.Logistics.ServiceInterface.csproj">
+      <Project>{221b2d27-6e5c-4490-a2fb-d737f8ffaee6}</Project>
+      <Name>SunExpert.Logistics.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Logistics.Service\SunExpert.Logistics.Service.csproj">
+      <Project>{a83530a6-50e4-4bad-84c1-4a4fa61f7655}</Project>
+      <Name>SunExpert.Logistics.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Management.Domain\SunExpert.Management.Domain.csproj">
+      <Project>{46e0e449-df91-48ba-bfdf-8f4b6ab39ea8}</Project>
+      <Name>SunExpert.Management.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Management.ServiceInterface\SunExpert.Management.ServiceInterface.csproj">
+      <Project>{BE33E8AC-324D-459E-A45A-8B5F8F30082D}</Project>
+      <Name>SunExpert.Management.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Management.Service\SunExpert.Management.Service.csproj">
+      <Project>{BB6C1E10-E26A-4EDB-9C56-E16F84BB8878}</Project>
+      <Name>SunExpert.Management.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Ptar.ServiceInterface\SunExpert.Ptar.ServiceInterface.csproj">
+      <Project>{6cae701c-cca0-42cf-8d8c-13fc5d258628}</Project>
+      <Name>SunExpert.Ptar.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Quality.Domain\SunExpert.Quality.Domain.csproj">
+      <Project>{759E4A4B-0296-4252-AC30-787F74BDB12A}</Project>
+      <Name>SunExpert.Quality.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Quality.RepositoryInterface\SunExpert.Quality.RepositoryInterface.csproj">
+      <Project>{cbcf5174-f1b4-4bf8-aa11-27ea26e69414}</Project>
+      <Name>SunExpert.Quality.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Quality.Repository\SunExpert.Quality.Repository.csproj">
+      <Project>{efd83bb2-273f-40fe-98be-123ca51a1893}</Project>
+      <Name>SunExpert.Quality.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Quality.ServiceInterface\SunExpert.Quality.ServiceInterface.csproj">
+      <Project>{936C2E1C-87EC-4A2C-9A5E-4665F2DCE2C5}</Project>
+      <Name>SunExpert.Quality.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Quality.Service\SunExpert.Quality.Service.csproj">
+      <Project>{F69DEA52-6648-4EC1-A641-4702D7F2BDC6}</Project>
+      <Name>SunExpert.Quality.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.QueryManager.Domain\SunExpert.QueryManager.Domain.csproj">
+      <Project>{848B7687-E76E-4A6E-BA16-2B5FFBE39F62}</Project>
+      <Name>SunExpert.QueryManager.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.QueryManager.ServiceInterface\SunExpert.QueryManager.ServiceInterface.csproj">
+      <Project>{3B843D95-24B5-4408-9DFD-2A26D0A922B7}</Project>
+      <Name>SunExpert.QueryManager.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.QueryManager.Service\SunExpert.QueryManager.Service.csproj">
+      <Project>{ADFBE452-0752-4A6A-8535-6BC0015D8187}</Project>
+      <Name>SunExpert.QueryManager.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.SafetyHealthAtWork.Domain\SunExpert.SafetyHealthAtWork.Domain.csproj">
+      <Project>{EE208B91-7349-4AA3-9484-8EBDBA091256}</Project>
+      <Name>SunExpert.SafetyHealthAtWork.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.SafetyHealthAtWork.ServiceInterface\SunExpert.SafetyHealthAtWork.ServiceInterface.csproj">
+      <Project>{2800F929-6F50-42B9-B113-D96CFAF61A18}</Project>
+      <Name>SunExpert.SafetyHealthAtWork.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.SafetyHealthAtWork.Service\SunExpert.SafetyHealthAtWork.Service.csproj">
+      <Project>{84539077-3FBB-4305-998A-997A159843C8}</Project>
+      <Name>SunExpert.SafetyHealthAtWork.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Sale.Domain\SunExpert.Sale.Domain.csproj">
+      <Project>{6900b178-6ada-4556-98d7-47c47cd7968d}</Project>
+      <Name>SunExpert.Sale.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Sale.ServiceInterface\SunExpert.Sale.ServiceInterface.csproj">
+      <Project>{9b75800a-6273-488d-a145-9d0babd05307}</Project>
+      <Name>SunExpert.Sale.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Sale.Service\SunExpert.Sale.Service.csproj">
+      <Project>{77b1f122-cb2c-4886-9d81-5ad0b3cb564b}</Project>
+      <Name>SunExpert.Sale.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83ae44f1-9ecf-4d75-93fd-a6563ca82e36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.RepositoryInterface\SunExpert.Security.RepositoryInterface.csproj">
+      <Project>{56e0389a-b37e-481c-8ff0-b0b0d76b7f39}</Project>
+      <Name>SunExpert.Security.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Repository\SunExpert.Security.Repository.csproj">
+      <Project>{D7EC5B61-2EEF-4DCB-A942-90122925BE5B}</Project>
+      <Name>SunExpert.Security.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.ServiceInterface\SunExpert.Security.ServiceInterface.csproj">
+      <Project>{05AFB972-73A7-4892-A083-3177AD7FDCE0}</Project>
+      <Name>SunExpert.Security.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Service\SunExpert.Security.Service.csproj">
+      <Project>{5A06CBF5-BE48-46C4-9D41-A8913CAF7FFD}</Project>
+      <Name>SunExpert.Security.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.SupplyChain.Domain\SunExpert.SupplyChain.Domain.csproj">
+      <Project>{2adfb520-3ce6-424e-b677-2ec47c3e7d1a}</Project>
+      <Name>SunExpert.SupplyChain.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.SupplyChain.ServiceInterface\SunExpert.SupplyChain.ServiceInterface.csproj">
+      <Project>{724b2e7b-7a66-4dd9-bb0a-27d3039da436}</Project>
+      <Name>SunExpert.SupplyChain.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.SupplyChain.Service\SunExpert.SupplyChain.Service.csproj">
+      <Project>{ce5b356b-6576-4758-816c-f015ee8d267f}</Project>
+      <Name>SunExpert.SupplyChain.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.TechnicalAssistance.Domain\SunExpert.TechnicalAssistance.Domain.csproj">
+      <Project>{4bdeb192-702f-4b73-9748-609eec8195fa}</Project>
+      <Name>SunExpert.TechnicalAssistance.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.TechnicalAssistance.ServiceInterface\SunExpert.TechnicalAssistance.ServiceInterface.csproj">
+      <Project>{4ec046bc-6341-4360-a3ce-45eb4171ccf9}</Project>
+      <Name>SunExpert.TechnicalAssistance.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.TechnicalAssistance.Service\SunExpert.TechnicalAssistance.Service.csproj">
+      <Project>{81E98ADB-6D49-45EC-A4AC-98AAA180431F}</Project>
+      <Name>SunExpert.TechnicalAssistance.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Treasury.Domain\SunExpert.Treasury.Domain.csproj">
+      <Project>{a8ebb0d3-6494-480a-b61f-07c6bf5ba4d0}</Project>
+      <Name>SunExpert.Treasury.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Treasury.ServiceInterface\SunExpert.Treasury.ServiceInterface.csproj">
+      <Project>{2c45fdb2-6158-4891-b942-62afbaa5d9a8}</Project>
+      <Name>SunExpert.Treasury.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Treasury.Service\SunExpert.Treasury.Service.csproj">
+      <Project>{b28fb504-0ac1-4309-8187-2a3ef83cc0db}</Project>
+      <Name>SunExpert.Treasury.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Utility.Domain\SunExpert.Utility.Domain.csproj">
+      <Project>{c44515dc-762e-42d9-990c-ce2cba414fa0}</Project>
+      <Name>SunExpert.Utility.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Utility.ServiceInterface\SunExpert.Utility.ServiceInterface.csproj">
+      <Project>{d1b886e6-6451-414a-a6ea-d78e49b65d3d}</Project>
+      <Name>SunExpert.Utility.ServiceInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Utility.Service\SunExpert.Utility.Service.csproj">
+      <Project>{53e62ef5-60c7-415d-8c1d-52b8abc4c7ea}</Project>
+      <Name>SunExpert.Utility.Service</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Api\FreshProduction\Components\" />
+    <Folder Include="Api\FrozenProduction\" />
+    <Folder Include="Views\AgriculturalFarm\" />
+    <Folder Include="Views\Albaran\" />
+    <Folder Include="Views\AlertHistory\" />
+    <Folder Include="Views\AssignLicenseVehicle\" />
+    <Folder Include="Views\BoardingSchedule\" />
+    <Folder Include="Views\CalibrateReport\" />
+    <Folder Include="Views\CertificationProducerRequirement\" />
+    <Folder Include="Views\CertificationProducer\" />
+    <Folder Include="Views\CertificationRequirement\" />
+    <Folder Include="Views\CertificationSchedule\" />
+    <Folder Include="Views\Chamber\" />
+    <Folder Include="Views\Component\" />
+    <Folder Include="Views\ConfigurationPriceGroup\" />
+    <Folder Include="Views\CoolingChamber\" />
+    <Folder Include="Views\CountingBoxesPresentation\" />
+    <Folder Include="Views\CrewsAssitance\" />
+    <Folder Include="Views\CustomerContactEmail\" />
+    <Folder Include="Views\CustomerContactNotification\" />
+    <Folder Include="Views\CustomerContact\" />
+    <Folder Include="Views\DetailWeighedByBatch\" />
+    <Folder Include="Views\EntryMaterialRaw\" />
+    <Folder Include="Views\EquipmentAsignment\" />
+    <Folder Include="Views\ExtDelivey\" />
+    <Folder Include="Views\ExtLiquidation\" />
+    <Folder Include="Views\FrzBoardingChamber\" />
+    <Folder Include="Views\FrzCalifornian\" />
+    <Folder Include="Views\FrzCategoryStateFruit\" />
+    <Folder Include="Views\FrzColorByCultive\" />
+    <Folder Include="Views\FrzCoolingChamber\" />
+    <Folder Include="Views\FrzDamageFlawCultive\" />
+    <Folder Include="Views\FrzDamageJaba\" />
+    <Folder Include="Views\FrzDashboardMaturation\" />
+    <Folder Include="Views\FrzDiscardDefectCultive\" />
+    <Folder Include="Views\FrzDisinfectedPallet\" />
+    <Folder Include="Views\FrzDisinfectedSelection\" />
+    <Folder Include="Views\FrzExportPalletCustomer\" />
+    <Folder Include="Views\FrzExportPalletDetail\" />
+    <Folder Include="Views\FrzExportPallet\" />
+    <Folder Include="Views\FrzFrozenPacking\" />
+    <Folder Include="Views\FrzfrozenSampling\" />
+    <Folder Include="Views\FrzFruitState\" />
+    <Folder Include="Views\FrzLotProductionSelectionPalletDefect\" />
+    <Folder Include="Views\FrzLotProductionSelectionPalletSend\" />
+    <Folder Include="Views\FrzLotProductionSelectionPallet\" />
+    <Folder Include="Views\FrzLotUnderObservation\" />
+    <Folder Include="Views\FrzMaturationAmbient\" />
+    <Folder Include="Views\FrzMaturationFloorPallet\" />
+    <Folder Include="Views\FrzMaturationState\" />
+    <Folder Include="Views\FrzMaturationTunnelPalletReEntry\" />
+    <Folder Include="Views\FrzMaturationTunnelPallet\" />
+    <Folder Include="Views\FrzMatureBalancePallet\" />
+    <Folder Include="Views\FrzPalletProcess\" />
+    <Folder Include="Views\FrzPrePacking\" />
+    <Folder Include="Views\FrzProcessRegistration\" />
+    <Folder Include="Views\FrzReceptionFrozen\" />
+    <Folder Include="Views\FrzSamplingLocationSelection\" />
+    <Folder Include="Views\FrzSamplingLocation\" />
+    <Folder Include="Views\FrzSelectionLot\" />
+    <Folder Include="Views\FrzStockMaduration\" />
+    <Folder Include="Views\FrzTechnicalspecificationsByCultive\" />
+    <Folder Include="Views\FrzTechnicalSpecification\" />
+    <Folder Include="Views\FrzTreatment\" />
+    <Folder Include="Views\FrzTunnelMaturation\" />
+    <Folder Include="Views\FrzWashSelection\" />
+    <Folder Include="Views\GenPushNotificationsCollaborators\" />
+    <Folder Include="Views\GenSearchSunarp\" />
+    <Folder Include="Views\GenSignature\" />
+    <Folder Include="Views\HarvestMaterial\" />
+    <Folder Include="Views\HmnBusTurn\" />
+    <Folder Include="Views\HmnPreRegistrationPerson\" />
+    <Folder Include="Views\HydrothermalTreatmentReport\" />
+    <Folder Include="Views\LayetteReport\" />
+    <Folder Include="Views\Layette\" />
+    <Folder Include="Views\LgsArticles\" />
+    <Folder Include="Views\LgsOrderPurcharseApprovals\" />
+    <Folder Include="Views\LiquidationExpense\" />
+    <Folder Include="Views\Log\" />
+    <Folder Include="Views\LotDiscartBrix\" />
+    <Folder Include="Views\LotDiscartDamage\" />
+    <Folder Include="Views\LotProdCalibratedSupply\" />
+    <Folder Include="Views\LotProductionCalibrated\" />
+    <Folder Include="Views\LotRejectedByMature\" />
+    <Folder Include="Views\MaterialReceptionGang\" />
+    <Folder Include="Views\MaterialReceptionTransport\" />
+    <Folder Include="Views\MaterialReception\" />
+    <Folder Include="Views\OrderRequestCalibrated\" />
+    <Folder Include="Views\OtherSupport\" />
+    <Folder Include="Views\PackingShipment\" />
+    <Folder Include="Views\Packing\" />
+    <Folder Include="Views\PaymentSlipConfirmed\" />
+    <Folder Include="Views\PresentationArticles\" />
+    <Folder Include="Views\PrfAssignCaliberPerson\" />
+    <Folder Include="Views\PrfBrix\" />
+    <Folder Include="Views\PrfColor\" />
+    <Folder Include="Views\PrfHydrothermalReport\" />
+    <Folder Include="Views\PrfMaintenanceGeneral\" />
+    <Folder Include="Views\PrfOrdersProjection\" />
+    <Folder Include="Views\PrfRework\" />
+    <Folder Include="Views\PrfShippingProductionReport\" />
+    <Folder Include="Views\PrfSupplyingDetail\" />
+    <Folder Include="Views\PrfSupplyingOfLotsDetail\" />
+    <Folder Include="Views\PrfSupplying\" />
+    <Folder Include="Views\PrfTagBaler\" />
+    <Folder Include="Views\PrfTraceability\" />
+    <Folder Include="Views\PrfTurnConfig\" />
+    <Folder Include="Views\PrfWeighedParamConfig\" />
+    <Folder Include="Views\ProgrammingStorage\" />
+    <Folder Include="Views\Prueba\" />
+    <Folder Include="Views\QaRawMaterialSupplier\" />
+    <Folder Include="Views\QryConfigurationDetail\" />
+    <Folder Include="Views\QryConfiguration\" />
+    <Folder Include="Views\ReasonableExpectations\" />
+    <Folder Include="Views\ReceptionFreshUnload\" />
+    <Folder Include="Views\ReceptionFresh\" />
+    <Folder Include="Views\ReceptionTransfer\" />
+    <Folder Include="Views\ReportMaduration\" />
+    <Folder Include="Views\Sector\" />
+    <Folder Include="Views\SendMessage\" />
+    <Folder Include="Views\Shipment\" />
+    <Folder Include="Views\Shipping\" />
+    <Folder Include="Views\Ship\" />
+    <Folder Include="Views\SleBilling\" />
+    <Folder Include="Views\SleDriverCommitment\" />
+    <Folder Include="Views\SlePackingBoat\" />
+    <Folder Include="Views\SlePreCampaignPayment\" />
+    <Folder Include="Views\SleProjectionWeekDetail\" />
+    <Folder Include="Views\SleSaleProgramDetail\" />
+    <Folder Include="Views\SleSaleProgram\" />
+    <Folder Include="Views\SlsClients\" />
+    <Folder Include="Views\SpcCarrier\" />
+    <Folder Include="Views\SpcDocument\" />
+    <Folder Include="Views\SpcTrafficViolation\" />
+    <Folder Include="Views\SupplingFruit\" />
+    <Folder Include="Views\TagPresentationSupervisor\" />
+    <Folder Include="Views\TagSupervisor\" />
+    <Folder Include="Views\Tank\" />
+    <Folder Include="Views\TasAdvanceProducer\" />
+    <Folder Include="Views\TasAgriculturalFarmResponsibleCollecting\" />
+    <Folder Include="Views\TasAgriculturalFarmResponsibleSupervisor\" />
+    <Folder Include="Views\TasApprovedProviders\" />
+    <Folder Include="Views\TasCommitmentCarrierMaterial\" />
+    <Folder Include="Views\TasConfigurationPriceTransport\" />
+    <Folder Include="Views\TasGroupZon\" />
+    <Folder Include="Views\TasInputOutputMaterialDetail\" />
+    <Folder Include="Views\TasInputOutputMaterial\" />
+    <Folder Include="Views\TasParamTypeMaterial\" />
+    <Folder Include="Views\TasReceptionTransfer\" />
+    <Folder Include="Views\TasSubSector\" />
+    <Folder Include="Views\TasTransportPaymentRecord\" />
+    <Folder Include="Views\TasTransportPriceRate\" />
+    <Folder Include="Views\TasTruckTransportCost2\" />
+    <Folder Include="Views\TasWarehouseEntrance\" />
+    <Folder Include="Views\TemperaturePallet\" />
+    <Folder Include="Views\TicEquipmentMaintenanceTasks\" />
+    <Folder Include="Views\TicEquipmentMaintenance\" />
+    <Folder Include="Views\TicLicense\" />
+    <Folder Include="Views\TicTask\" />
+    <Folder Include="Views\TransferTruck\" />
+    <Folder Include="Views\TransportConfiguration\" />
+    <Folder Include="Views\TransportCoste\" />
+    <Folder Include="Views\TurnPresentationStop\" />
+    <Folder Include="Views\TypeTransportLine\" />
+    <Folder Include="Views\WarehouseEntranceDetail\" />
+    <Folder Include="Views\Warehouse\" />
+    <Folder Include="Views\WeighedByBatch\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="COMSVCSLib">
+      <Guid>{2A005C00-A5DE-11CF-9E66-00AA00A3F464}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="LabelManager2">
+      <Guid>{3624B9C2-9E5D-11D3-A896-00C04F324E22}</Guid>
+      <VersionMajor>9</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="LppxLT">
+      <Guid>{149F1984-480F-4830-B50D-B63BDA859FBF}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Word">
+      <Guid>{00020905-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>8</VersionMajor>
+      <VersionMinor>7</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <WarningLevel>2</WarningLevel>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MixedRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>49684</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:5005/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.3.6.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.3.6.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.3.6.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.3.6.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>

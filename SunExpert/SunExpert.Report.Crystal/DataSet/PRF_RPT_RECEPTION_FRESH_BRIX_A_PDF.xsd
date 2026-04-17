@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Admonition" targetNamespace="http://tempuri.org/Admonition.xsd" xmlns:mstns="http://tempuri.org/Admonition.xsd" xmlns="http://tempuri.org/Admonition.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Admonition" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="Admonition" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Admonition">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="PRF_RPT_RECEPTION_FRESH_BRIX_A_PDF" msprop:Generator_RowEvHandlerName="AdmonitionRowChangeEventHandler" msprop:Generator_RowDeletedName="AdmonitionRowDeleted" msprop:Generator_RowDeletingName="AdmonitionRowDeleting" msprop:Generator_RowEvArgName="AdmonitionRowChangeEvent" msprop:Generator_TablePropName="_Admonition" msprop:Generator_RowChangedName="AdmonitionRowChanged" msprop:Generator_UserTableName="Admonition" msprop:Generator_RowChangingName="AdmonitionRowChanging" msprop:Generator_RowClassName="AdmonitionRow" msprop:Generator_TableClassName="AdmonitionDataTable" msprop:Generator_TableVarName="tableAdmonition">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="RcfID" msprop:Generator_UserColumnName="AdmID" msprop:Generator_ColumnPropNameInTable="AdmIDColumn" msprop:Generator_ColumnPropNameInRow="AdmID" msprop:Generator_ColumnVarNameInTable="columnAdmID" type="xs:int" minOccurs="0" />
+              <xs:element name="RcfGngID" msprop:Generator_UserColumnName="AdmDate" msprop:Generator_ColumnPropNameInTable="AdmDateColumn" msprop:Generator_ColumnPropNameInRow="AdmDate" msprop:Generator_ColumnVarNameInTable="columnAdmDate" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Semana_x005D_" msprop:Generator_UserColumnName="AdmDocumentNumber" msprop:Generator_ColumnPropNameInTable="AdmDocumentNumberColumn" msprop:Generator_ColumnPropNameInRow="AdmDocumentNumber" msprop:Generator_ColumnVarNameInTable="columnAdmDocumentNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Fecha_x0020_de_x0020_Ingreso_x005D_" msprop:Generator_UserColumnName="TypeAdmonition" msprop:Generator_ColumnPropNameInTable="TypeAdmonitionColumn" msprop:Generator_ColumnPropNameInRow="TypeAdmonition" msprop:Generator_ColumnVarNameInTable="columnTypeAdmonition" type="xs:byte" minOccurs="0" />
+              <xs:element name="_x005B_Productor_x005D_" msprop:Generator_UserColumnName="TypeAdmonitionText" msprop:Generator_ColumnPropNameInTable="TypeAdmonitionTextColumn" msprop:Generator_ColumnPropNameInRow="TypeAdmonitionText" msprop:Generator_ColumnVarNameInTable="columnTypeAdmonitionText" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Capataz_x005D_" msprop:Generator_UserColumnName="AreName" msprop:Generator_ColumnPropNameInTable="AreNameColumn" msprop:Generator_ColumnPropNameInRow="AreName" msprop:Generator_ColumnVarNameInTable="columnAreName" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Lote_x002F_Pro_x005D_" msprop:Generator_UserColumnName="PrsDocumentNumber" msprop:Generator_ColumnPropNameInTable="PrsDocumentNumberColumn" msprop:Generator_ColumnPropNameInRow="PrsDocumentNumber" msprop:Generator_ColumnVarNameInTable="columnPrsDocumentNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Variedad_x005D_" msprop:Generator_UserColumnName="WkrName" msprop:Generator_ColumnPropNameInTable="WkrNameColumn" msprop:Generator_ColumnPropNameInRow="WkrName" msprop:Generator_ColumnVarNameInTable="columnWkrName" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Tipo_x0020_de_x0020_Cultivo_x005D_" msprop:Generator_UserColumnName="PstName" msprop:Generator_ColumnPropNameInTable="PstNameColumn" msprop:Generator_ColumnPropNameInRow="PstName" msprop:Generator_ColumnVarNameInTable="columnPstName" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Procedencia_x005D_" msprop:Generator_UserColumnName="CmpName" msprop:Generator_ColumnPropNameInTable="CmpNameColumn" msprop:Generator_ColumnPropNameInRow="CmpName" msprop:Generator_ColumnVarNameInTable="columnCmpName" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Num_x0020_Jabas_x005D_" msprop:Generator_UserColumnName="UsrName" msprop:Generator_ColumnPropNameInTable="UsrNameColumn" msprop:Generator_ColumnPropNameInRow="UsrName" msprop:Generator_ColumnVarNameInTable="columnUsrName" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_x0020_Cal_x0020_14_x005D_" msprop:Generator_UserColumnName="UsrID" msprop:Generator_ColumnPropNameInTable="UsrIDColumn" msprop:Generator_ColumnPropNameInRow="UsrID" msprop:Generator_ColumnVarNameInTable="columnUsrID" type="xs:int" minOccurs="0" />
+              <xs:element name="_x005B_Color_x0020_Cal_x0020_14_x005D_" msprop:Generator_UserColumnName="AdmDateStart" msprop:Generator_ColumnPropNameInTable="AdmDateStartColumn" msprop:Generator_ColumnPropNameInRow="AdmDateStart" msprop:Generator_ColumnVarNameInTable="columnAdmDateStart" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_x0020_Cal_x0020_12_x005D_" msprop:Generator_UserColumnName="AdmDateFinish" msprop:Generator_ColumnPropNameInTable="AdmDateFinishColumn" msprop:Generator_ColumnPropNameInRow="AdmDateFinish" msprop:Generator_ColumnVarNameInTable="columnAdmDateFinish" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="_x005B_Color_x0020_Cal_x0020_12_x005D_" msprop:Generator_UserColumnName="Boss" msprop:Generator_ColumnPropNameInTable="BossColumn" msprop:Generator_ColumnPropNameInRow="Boss" msprop:Generator_ColumnVarNameInTable="columnBoss" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_x0020_Cal_x0020_10_x005D_" msprop:Generator_UserColumnName="TypeDocumentText" msprop:Generator_ColumnPropNameInTable="TypeDocumentTextColumn" msprop:Generator_ColumnPropNameInRow="TypeDocumentText" msprop:Generator_ColumnVarNameInTable="columnTypeDocumentText" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Color_x0020_Cal_x0020_10_x005D_" msprop:Generator_UserColumnName="AdmObservation" msprop:Generator_ColumnPropNameInTable="AdmObservationColumn" msprop:Generator_ColumnPropNameInRow="AdmObservation" msprop:Generator_ColumnVarNameInTable="columnAdmObservation" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_x0020_Cal_x0020_9_x005D_" msprop:Generator_UserColumnName="AdmReason" msprop:Generator_ColumnPropNameInTable="AdmReasonColumn" msprop:Generator_ColumnPropNameInRow="AdmReason" msprop:Generator_ColumnVarNameInTable="columnAdmReason" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Color_x0020_Cal_x0020_9_x005D_" msprop:Generator_UserColumnName="PstPositionBoss" msprop:Generator_ColumnPropNameInTable="PstPositionBossColumn" msprop:Generator_ColumnPropNameInRow="PstPositionBoss" msprop:Generator_ColumnVarNameInTable="columnPstPositionBoss" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_x0020_Cal_x0020_8_x005D_" msprop:Generator_UserColumnName="CountDays" msprop:Generator_ColumnPropNameInTable="CountDaysColumn" msprop:Generator_ColumnPropNameInRow="CountDays" msprop:Generator_ColumnVarNameInTable="columnCountDays" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Color_x0020_Cal_x0020_8_x005D_" msprop:Generator_UserColumnName="ConsultationDate" msprop:Generator_ColumnPropNameInTable="ConsultationDateColumn" msprop:Generator_ColumnPropNameInRow="ConsultationDate" msprop:Generator_ColumnVarNameInTable="columnConsultationDate" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_x0020_Cal_x0020_7_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Color_x0020_Cal_x0020_7_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_x0020_Cal_x0020_6_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Color_x0020_Cal_x0020_6_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_x0020_Mínimo_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_x0020_Máximo_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_x0020_Promedio_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Color_x0020_1_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Color_x0020_1.5_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Color_x0020_2_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0020__x005B_P_Color_x0020_3_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Color_x0020_4_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Jabas_x0020_Color_x0020_1_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Jabas_x0020_Color_x0020_1.5_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0020__x005B_Jabas_x0020_Color_x0020_2_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Jabas_x0020_Color_x0020_3_x005D_" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Jabas_x0020_Color_x0020_4_x005D_" msprop:Generator_UserColumnName="Comentary" msprop:Generator_ColumnPropNameInTable="ComentaryColumn" msprop:Generator_ColumnPropNameInRow="Comentary" msprop:Generator_ColumnVarNameInTable="columnComentary" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PRF_RPT_RECEPTION_FRESH_BRIX_DET_A_PDF">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="_x005B_Capataz_x005D__x0020_" msdata:Caption="RcfID" type="xs:int" minOccurs="0" />
+              <xs:element name="_x005B_Lote_Pro_x005D_" msdata:Caption="RcfGngID" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_Cal_14_x005D_" msdata:Caption="[Semana]" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Color_Cal_14_x005D_" msdata:Caption="[Fecha de Ingreso]" type="xs:byte" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_Cal_12_x005D_" msdata:Caption="[Productor]" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Color_Cal_12_x005D_" msdata:Caption="[Capataz]" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_Cal_10_x005D_" msdata:Caption="[Lote/Pro]" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Color_Cal_10_x005D_" msdata:Caption="[Variedad]" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_Cal_9_x005D_" msdata:Caption="[Tipo de Cultivo]" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Color_Cal_9_x005D_" msdata:Caption="[Procedencia]" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_Cal_8_x005D_" msdata:Caption="[Num Jabas]" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Color_Cal_8_x005D_" msdata:Caption="[P_Brix Cal 14]" type="xs:int" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_Cal_7_x005D_" msdata:Caption="[Color Cal 14]" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="_x005B_Color_Cal_7_x005D_" msdata:Caption="[P_Brix Cal 12]" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="_x005B_P_Brix_Cal_6_x005D_" msdata:Caption="[Color Cal 12]" type="xs:string" minOccurs="0" />
+              <xs:element name="_x005B_Color_Cal_6_x005D_" msdata:Caption="[P_Brix Cal 10]" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

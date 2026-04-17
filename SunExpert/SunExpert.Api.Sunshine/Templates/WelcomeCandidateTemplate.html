@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bienvenida</title>
+
+    <style>
+      @font-face {
+        font-family: "Galaxie Polaris";
+        src: url("/static/fonts/Galaxie Polaris Medium.otf") format("opentype");
+        font-weight: 500;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "Galaxie Polaris";
+        src: url("/static/fonts/Galaxie Polaris Bold.otf") format("opentype");
+        font-weight: 700;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "Galaxie Polaris";
+        src: url("/static/fonts/Galaxie Polaris Heavy.otf") format("opentype");
+        font-weight: 900;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "PT Sans";
+        src: url("/static/fonts/PTS55F.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "PT Sans";
+        src: url("/static/fonts/PTS75F.ttf") format("truetype");
+        font-weight: 700;
+        font-style: normal;
+      }
+
+      body {
+        font-family: "PT Sans", Arial, Helvetica, sans-serif;
+        background: #ffffff;
+        background-image: url("{{backgroundImageUrl}}");
+        background-size: cover;
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        height: 350px;
+      }
+
+      .container {
+        width: 650px;
+        margin: 10px auto;
+        padding: 0 28px;
+        min-height: 630px;
+        text-align: center;
+        box-sizing: border-box;
+      }
+
+      /* TITULO FELICIDADES */
+      .title {
+        font-family: "Galaxie Polaris", "PT Sans", Arial, Helvetica, sans-serif;
+        color: white;
+        font-weight: 900;
+        font-size: 58px;
+        line-height: 0.95;
+        letter-spacing: -0.03em;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 2px;
+        padding: 0;
+        text-align: center;
+        text-shadow:
+          -3px -3px 0 #FFBE00,
+           0   -3px 0 #FFBE00,
+           3px -3px 0 #FFBE00,
+          -3px  0   0 #FFBE00,
+           3px  0   0 #FFBE00,
+          -3px  3px 0 #FFBE00,
+           0    3px 0 #FFBE00,
+           3px  3px 0 #FFBE00,
+           0    4px 10px rgba(0, 0, 0, 0.08);
+      }
+
+      .title-name {
+        font-family: "Galaxie Polaris Heavy", "PT Sans", Arial, Helvetica, sans-serif;
+        color: white;
+        font-weight: 900;
+        font-size: 20px;
+        line-height: 0.92;
+        text-transform: uppercase;
+        letter-spacing: 0.0px;
+        width: 100%;
+        max-width: 100%;
+        margin: 25px 0 16px 0;
+        padding: 0 10px;
+        box-sizing: border-box;
+        text-align: center;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        text-shadow:
+          -2px -2px 0 #FFBE00,
+           0   -2px 0 #FFBE00,
+           2px -2px 0 #FFBE00,
+          -2px  0   0 #FFBE00,
+           2px  0   0 #FFBE00,
+          -2px  2px 0 #FFBE00,
+           0    2px 0 #FFBE00,
+           2px  2px 0 #FFBE00,
+           0    4px 10px rgba(0, 0, 0, 0.08);
+      }
+
+      /* TEXTO SUPERIOR */
+      .subtitle {
+        font-family: "PT Sans", Arial, Helvetica, sans-serif;
+        margin-top: 4px;
+        font-size: 14px;
+        color: #193062;
+      }
+
+      /* PUESTO */
+      .position {
+        font-family: "Galaxie Polaris Heavy", "PT Sans", Arial, Helvetica, sans-serif;
+        font-weight: 900;
+        color: #193062;
+        font-size: 17px;
+        margin-top: 8px;
+        margin-bottom: 10px;
+      }
+
+      /* PARRAFOS */
+      .text {
+        font-family: "Galaxie Polaris Medium","PT Sans", Arial, Helvetica, sans-serif;
+        text-align: justify;
+        font-size: 15px;
+        color: #193062;
+        line-height: 1.2;
+        margin: 15px 36px;
+      }
+
+      .text {
+        text-align: justify;
+        text-justify: inter-word;
+      }
+
+      /* BADGES INFO */
+      .info-container {
+        margin: 0 30px;
+        margin-top: 10px;
+        display: flex;
+    justify-content: space-between;
+      }
+
+      .badge {
+        font-family: "PT Sans", Arial, Helvetica, sans-serif;
+        font-weight: 600;
+        background: #6e9628;
+        color: white;
+        padding: 8px 18px;
+        border-radius: 6px;
+        min-with:120px;
+        font-size: 11px;
+        margin: 15px;
+      }
+
+      /* FOOTER */
+      .footer {
+        margin-top: 15px;
+        font-weight: 600;
+        font-size: 13px;
+        color: #193062;
+        font-family: "Galaxie Polaris Bold", Arial, Helvetica, sans-serif;
+      }
+
+      .slogan {
+        margin-top: 10px;
+        font-weight: 600;
+        font-size: 13px;
+        color: #193062;
+        font-family: "Galaxie Polaris Bold", Arial, Helvetica, sans-serif;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- TITULO -->
+      <div class="title-name">¡Felicidades {{fullName}}!</div>
+
+      <!-- SUBTITULO -->
+      <div class="subtitle">
+        Por haber sido seleccionado(a) para el puesto de:
+      </div>
+
+      <!-- PUESTO -->
+      <div class="position">{{positionName}}</div>
+
+      <!-- TEXTO -->
+      <div class="text">
+        Nos complace darte la más cordial bienvenida a nuestra gran familia
+        SUNSHINE, estamos seguros que con tu talento, compromiso y expertise
+        lograremos aportar al desarrollo sostenible de la compañía para
+        continuar cosechando logros.
+      </div>
+
+      <div class="text">
+        Adjuntamos la carta de entendimiento considerando los beneficios
+        acordados para la posición. El documento deberá ser firmado y enviado en
+        conformidad de los términos y condiciones laborales, en un plazo no
+        mayor a 48 horas.
+      </div>
+
+      <div class="text">
+        Recuerda completar los documentos adjuntos y traerlos contigo al momento
+        de tu incorporación.
+      </div>
+
+      <div class="text">
+        Una vez más, ¡Felicitaciones y bienvenido(a) al equipo!
+      </div>
+
+      <!-- FECHA / HORA / LUGAR -->
+      <div class="info-container">
+        <span class="badge">📅 {{startDate}}</span>
+        <span class="badge">⏰ 08:00 AM</span>
+        <span class="badge">📍 Planta Tambogrande</span>
+      </div>
+      <!-- FOOTER -->
+      <div class="footer">
+      Gerencia de Recursos Humanos
+
+      <div class="slogan">
+      “Desde 1984 exportando lo mejor de nuestra tierra”
+      </div>
+    </div>
+  </body>
+</html>

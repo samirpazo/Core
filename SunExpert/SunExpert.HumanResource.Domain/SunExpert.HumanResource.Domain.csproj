@@ -1,0 +1,335 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{397AB920-59F7-4F45-A295-C319C8547B1E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.HumanResource.Domain</RootNamespace>
+    <AssemblyName>SunExpert.HumanResource.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customize\HmnAgreementPagCE.cs" />
+    <Compile Include="Customize\HmnAttendanceRemoteCE.cs" />
+    <Compile Include="Customize\HmnBiometricWorkerExcelCE.cs" />
+    <Compile Include="Customize\HmnCandidateInterviewResponseCE.cs" />
+    <Compile Include="Customize\HmnCandidateProcessCE.cs" />
+    <Compile Include="Customize\HmnCandidateProcessWelcomeCE.cs" />
+    <Compile Include="Customize\HmnCandidateStageHistoryCE.cs" />
+    <Compile Include="Customize\HmnCreationPeriodsCE.cs" />
+    <Compile Include="Customize\HmnContractReportUnloadExcelCE.cs" />
+    <Compile Include="Customize\HmnContractReportCE.cs" />
+    <Compile Include="Customize\HmnDangerSSTCE.cs" />
+    <Compile Include="Customize\HmnDangerSSTDataCE.cs" />
+    <Compile Include="Customize\HmnDangerSSTDetailCE.cs" />
+    <Compile Include="Customize\HmnDistributionControlCE.cs" />
+    <Compile Include="Customize\HmnDistributionControlWorkerCE.cs" />
+    <Compile Include="Customize\HmnHoursReportCE.cs" />
+    <Compile Include="Customize\HmnHoursReportUnique.cs" />
+    <Compile Include="Customize\HmnHoursReportExcelData.cs" />
+    <Compile Include="Customize\HmnHoursReportExcelCE.cs" />
+    <Compile Include="Customize\HmnHoursWorkedCE.cs" />
+    <Compile Include="Customize\HmnMarkingInsertCE.cs" />
+    <Compile Include="Customize\HmnMassiveAssistanceGangCE.cs" />
+    <Compile Include="Customize\HmnMassiveAssistanceGangWithMarkingsCE.cs" />
+    <Compile Include="Customize\HmnHierarchicalLevelCE.cs" />
+    <Compile Include="Customize\HmnMassiveRecruitmentCE.cs" />
+    <Compile Include="Customize\HmnOccupationalGroupCE.cs" />
+    <Compile Include="Customize\HmnPaymentSlipConfirmedCE.cs" />
+    <Compile Include="Customize\HmnPaymentSlipListCE.cs" />
+    <Compile Include="Customize\HmnPaymentSlipResultCE.cs" />
+    <Compile Include="Customize\HmnPaymentSlipStatisticsCE.cs" />
+    <Compile Include="Customize\HmnPermissionCE.cs" />
+    <Compile Include="Customize\HmnPersonnelNotSubjectsCE.cs" />
+    <Compile Include="Customize\HmnContractListCE.cs" />
+    <Compile Include="Customize\HmnContractListDataCE.cs" />
+    <Compile Include="Customize\HmnPreviousContractCE.cs" />
+    <Compile Include="Customize\HmnPublicRecruitmentCE.cs" />
+    <Compile Include="Customize\HmnPublicRecruitmentContactEventCE.cs" />
+    <Compile Include="Customize\HmnRecruitmentProcessCE.cs" />
+    <Compile Include="Customize\HmnRemoteTasksCE.cs" />
+    <Compile Include="Customize\HmnQRGeneratorCE.cs" />
+    <Compile Include="Customize\HmnDigitalConsentAriCE.cs" />
+    <Compile Include="Customize\HmnRequirementApprovalCE.cs" />
+    <Compile Include="Customize\HmnScheduleCacheDetailCE.cs" />
+    <Compile Include="Customize\HmnScheduleCacheCE.cs" />
+    <Compile Include="Customize\HmnSchedulesCE.cs" />
+    <Compile Include="Customize\HmnAccesProfitPaymentCE.cs" />
+    <Compile Include="Customize\HmnAccessRestrictionCE.cs" />
+    <Compile Include="Customize\HmnAccessSchedulingCE.cs" />
+    <Compile Include="Customize\HmnAdmonitionCE.cs" />
+    <Compile Include="Customize\HmnAdmonitionDocumentCE.cs" />
+    <Compile Include="Customize\HmnAgreementCE.cs" />
+    <Compile Include="Customize\HmnAgreementMovemtsCE.cs" />
+    <Compile Include="Customize\HmnAssignBusPersonCE.cs" />
+    <Compile Include="Customize\HmnBankAccountCE.cs" />
+    <Compile Include="Customize\HmnBiometricWorkerFingerPrintCE.cs" />
+    <Compile Include="Customize\HmnBiometricWorkerCE.cs" />
+    <Compile Include="Customize\HmnBiometricEquipmentCE.cs" />
+    <Compile Include="Customize\HmnBusTurnCE.cs" />
+    <Compile Include="Customize\HmnChangeShiftMassCE.cs" />
+    <Compile Include="Customize\HmnConfigSegurityEquipmentCE.cs" />
+    <Compile Include="Customize\HmnGenerateTxtCE.cs" />
+    <Compile Include="Customize\HmnHolidayCE.cs" />
+    <Compile Include="Customize\HmnCardCE.cs" />
+    <Compile Include="Customize\HmnContractCE.cs" />
+    <Compile Include="Customize\HmnEducationalLevelCE.cs" />
+    <Compile Include="Customize\HmnHealthCE.cs" />
+    <Compile Include="Customize\HmnHouseHoldAllowanceCE.cs" />
+    <Compile Include="Customize\HmnHouseHoldAllowanceDetailCE.cs" />
+    <Compile Include="Customize\HmnHouseHoldAllowanceDocumentCE.cs" />
+    <Compile Include="Customize\HmnJournalEntryCE.cs" />
+    <Compile Include="Customize\HmnJournalEntryDetailCE.cs" />
+    <Compile Include="Customize\HmnMarkingCE.cs" />
+    <Compile Include="Customize\HmnOrganizationLevelCE.cs" />
+    <Compile Include="Customize\HmnPensionCE.cs" />
+    <Compile Include="Customize\HmnPositionCE.cs" />
+    <Compile Include="Customize\HmnPreRegisterPersonCE.cs" />
+    <Compile Include="Customize\HmnReasonForLivelihoodCE.cs" />
+    <Compile Include="Customize\HmnRemoteWorkCE.cs" />
+    <Compile Include="Customize\HmnScheduleWorkerDetailCE.cs" />
+    <Compile Include="Customize\HmnScheduleWorkerCE.cs" />
+    <Compile Include="Customize\HmnScheduleWorkerFromDatesCE.cs" />
+    <Compile Include="Customize\HmnHistoryWorkerCE.cs" />
+    <Compile Include="Customize\HmnStaffingRequirementCE.cs" />
+    <Compile Include="Customize\HmnTypeDocumentPaymentSlip.cs" />
+    <Compile Include="Customize\HmnVacationsControlCE.cs" />
+    <Compile Include="Customize\HmnVacationsProgramingCE.cs" />
+    <Compile Include="Customize\HmnVacationsExcelCE.cs" />
+    <Compile Include="Customize\HmnVacationsDetailExcelCE.cs" />
+    <Compile Include="Customize\HmnVacationsDetailCE.cs" />
+    <Compile Include="Customize\HmnVacationsListEventCE.cs" />
+    <Compile Include="Customize\HmnVacationsListCE.cs" />
+    <Compile Include="Customize\HmnVacationsCE.cs" />
+    <Compile Include="Customize\HmnVaccineCE.cs" />
+    <Compile Include="Customize\HmnWeeklyProjectionCE.cs" />
+    <Compile Include="Customize\HmnWorkerAllowanceCE.cs" />
+    <Compile Include="Customize\HmnFingerDataWorker.cs" />
+    <Compile Include="Customize\HmnWorkerCE.cs" />
+    <Compile Include="Customize\HmnWorkerTabCE.cs" />
+    <Compile Include="Customize\HmnWorkertCE.cs" />
+    <Compile Include="Customize\HmnScheduleDetailCE.cs" />
+    <Compile Include="Customize\HmnWorketActiveCE.cs" />
+    <Compile Include="Entity\HmnBusTurnAssign.cs" />
+    <Compile Include="Customize\HmnReportAriStartCE.cs" />
+    <Compile Include="Entity\HmnCandidateInterviewResponse.cs" />
+    <Compile Include="Entity\HmnCandidateProcess.cs" />
+    <Compile Include="Entity\HmnCandidateStageHistory.cs" />
+    <Compile Include="Entity\HmnDistributionControl.cs" />
+    <Compile Include="Entity\HmnBirthdayMonth.cs" />
+    <Compile Include="Entity\HmnBirthday.cs" />
+    <Compile Include="Entity\HmnAttendanceRemote.cs" />
+    <Compile Include="Entity\HmnCreationPeriods.cs" />
+    <Compile Include="Entity\HmnContractPrinted.cs" />
+    <Compile Include="Entity\HmnDangerSST.cs" />
+    <Compile Include="Entity\HmnDangerSSTDetail.cs" />
+    <Compile Include="Entity\HmnDangerSSTRecommendation.cs" />
+    <Compile Include="Entity\HmnDistributionControlWorker.cs" />
+    <Compile Include="Entity\HmnHoursReport.cs" />
+    <Compile Include="Entity\HmnHierarchicalLevel.cs" />
+    <Compile Include="Entity\HmnMassiveRecruitment.cs" />
+    <Compile Include="Entity\HmnOccupationalGroup.cs" />
+    <Compile Include="Entity\HmnPaymentSlipConsolidated.cs" />
+    <Compile Include="Entity\HmnPermission.cs" />
+    <Compile Include="Entity\HmnPersonnelNotSubjects.cs" />
+    <Compile Include="Entity\HmnAccessProfitPayment.cs" />
+    <Compile Include="Entity\HmnCasualtyList.cs" />
+    <Compile Include="Entity\HmnContractListDataDetail.cs" />
+    <Compile Include="Entity\HmnPublicRecruitment.cs" />
+    <Compile Include="Entity\HmnPublicRecruitmentContactEvent.cs" />
+    <Compile Include="Entity\HmnRecruitmentCall.cs" />
+    <Compile Include="Entity\HmnRecruitmentProcess.cs" />
+    <Compile Include="Entity\HmnRemoteTasks.cs" />
+    <Compile Include="Customize\ReconsiderationHistory.cs" />
+    <Compile Include="Entity\HmnRequirementApproval.cs" />
+    <Compile Include="Entity\HmnScheduleCacheDetailConsideration.cs" />
+    <Compile Include="Entity\HmnScheduleCache.cs" />
+    <Compile Include="Entity\HmnSchedulesDetail.cs" />
+    <Compile Include="Entity\HmnSchedules.cs" />
+    <Compile Include="Entity\HmnAccessRestriction.cs" />
+    <Compile Include="Entity\HmnAccessScheduling.cs" />
+    <Compile Include="Entity\HmnAdmonition.cs" />
+    <Compile Include="Entity\HmnAdmonitionDocument.cs" />
+    <Compile Include="Entity\HmnContractListCertificated.cs" />
+    <Compile Include="Entity\HmnContractListData.cs" />
+    <Compile Include="Entity\HmnContractList.cs" />
+    <Compile Include="Entity\HmnAgreement.cs" />
+    <Compile Include="Entity\HmnAgreementMovemts.cs" />
+    <Compile Include="Entity\HmnAssignBusPerson.cs" />
+    <Compile Include="Entity\HmnBackground.cs" />
+    <Compile Include="Entity\HmnBiometricWorkerFingerPrint.cs" />
+    <Compile Include="Entity\HmnBiometricWorker.cs" />
+    <Compile Include="Entity\HmnConfigSegurityEquipment.cs" />
+    <Compile Include="Entity\HmnHoliday.cs" />
+    <Compile Include="Entity\HmnBiometricEquipment.cs" />
+    <Compile Include="Entity\HmnBackgroundDetail.cs" />
+    <Compile Include="Entity\HmnBankAccount.cs" />
+    <Compile Include="Entity\HmnBusTurn.cs" />
+    <Compile Include="Entity\HmnCancelDocument.cs" />
+    <Compile Include="Entity\HmnCard.cs" />
+    <Compile Include="Entity\HmnEducationalLevel.cs" />
+    <Compile Include="Entity\HmnEntryPersonBus.cs" />
+    <Compile Include="Entity\HmnHealth.cs" />
+    <Compile Include="Entity\HmnMarking.cs" />
+    <Compile Include="Entity\HmnPension.cs" />
+    <Compile Include="Entity\Hmnquadrille.cs" />
+    <Compile Include="Entity\HmnHouseHoldAllowance.cs" />
+    <Compile Include="Entity\HmnHouseHoldAllowanceDetail.cs" />
+    <Compile Include="Entity\HmnHouseHoldAllowanceDocument.cs" />
+    <Compile Include="Entity\HmnMedicRest.cs" />
+    <Compile Include="Entity\HmnOrganizationLevel.cs" />
+    <Compile Include="Entity\HmnPersonWorkExperience.cs" />
+    <Compile Include="Entity\HmnPostulation.cs" />
+    <Compile Include="Entity\HmnPostulationPosition.cs" />
+    <Compile Include="Entity\HmnPostulationProfile.cs" />
+    <Compile Include="Entity\HmnPostulationSelection.cs" />
+    <Compile Include="Entity\HmnPostulationWorkingCondition.cs" />
+    <Compile Include="Entity\HmnPreRegisterPerson.cs" />
+    <Compile Include="Entity\HmnReasonForLivelihood.cs" />
+    <Compile Include="Entity\HmnRemoteWork.cs" />
+    <Compile Include="Entity\HmnScheduleWorkerDetail.cs" />
+    <Compile Include="Entity\HmnScheduleWorker.cs" />
+    <Compile Include="Entity\HmnStaffingRequirement.cs" />
+    <Compile Include="Entity\HmnStaffRequirement.cs" />
+    <Compile Include="Entity\HmnStaffRequirementApproval.cs" />
+    <Compile Include="Entity\HmnStaffRequirementReprogrammed.cs" />
+    <Compile Include="Entity\HmnUserIPConfig.cs" />
+    <Compile Include="Entity\HmnVacationsControl.cs" />
+    <Compile Include="Entity\HmnVacationsProgramingApprovedDetail.cs" />
+    <Compile Include="Entity\HmnVacationsProgramingApproved.cs" />
+    <Compile Include="Entity\HmnVacationsPrograming.cs" />
+    <Compile Include="Entity\HmnVacationsDetail.cs" />
+    <Compile Include="Entity\HmnVacations.cs" />
+    <Compile Include="Entity\HmnVaccine.cs" />
+    <Compile Include="Entity\HmnVaccineMassive.cs" />
+    <Compile Include="Entity\HmnWeeklyProjection.cs" />
+    <Compile Include="Filter\HmnMedicalEvaluationFilter.cs" />
+    <Compile Include="Filter\HmnPreviousContractFilter.cs" />
+    <Compile Include="Filter\HmnQRGeneratorFilter.cs" />
+    <Compile Include="Filter\HmnDigitalConsentAriFilter.cs" />
+    <Compile Include="Filter\HmnReportAriStartFilter.cs" />
+    <Compile Include="Filter\HmnAttendanceRemoteFilter.cs" />
+    <Compile Include="Filter\HmnDistributionControlFilter.cs" />
+    <Compile Include="Filter\HmnPaymentSlideConfirmedFilter.cs" />
+    <Compile Include="Filter\HmnStaffingRequirementFilter.cs" />
+    <Compile Include="Filter\HmnUtilitiesFilter.cs" />
+    <Compile Include="Filter\HmnVacationsReportManagementFilter.cs" />
+    <Compile Include="Filter\HmnHoursWorkedFilter.cs" />
+    <Compile Include="Filter\HmnHistoryWorkerFilter.cs" />
+    <Compile Include="Filter\HmnVacationsControlFilter.cs" />
+    <Compile Include="Filter\HmnVacationsProgramingFilter.cs" />
+    <Compile Include="Filter\HmnVacationsReportFilter.cs" />
+    <Compile Include="Filter\HmnVacationsDetailFilter.cs" />
+    <Compile Include="Filter\HmnRemoteTasksFilter.cs" />
+    <Compile Include="Filter\HmnVacationsFilter.cs" />
+    <Compile Include="Filter\HmnCreationPeriodsFilter.cs" />
+    <Compile Include="Filter\HmnContractReportFilter.cs" />
+    <Compile Include="Filter\HmnAgreementFilter.cs" />
+    <Compile Include="Filter\HmnPublicRecruitmentFilter.cs" />
+    <Compile Include="Filter\HmnPublicRecruitmentContactEventFilter.cs" />
+    <Compile Include="Entity\HmnWorkerFingerprint.cs" />
+    <Compile Include="Entity\HmnWorkerFingerprintTemp.cs" />
+    <Compile Include="Filter\HmnBiometricWorkerFilter.cs" />
+    <Compile Include="Filter\HmnChangeShiftMassFilter.cs" />
+    <Compile Include="Filter\HmnDangerSSTFilter.cs" />
+    <Compile Include="Filter\HmnHolidayFilter.cs" />
+    <Compile Include="Entity\HmnWorkert.cs" />
+    <Compile Include="Filter\HmnBiometricEquipmentFilter.cs" />
+    <Compile Include="Entity\HmnWorkerAllowance.cs" />
+    <Compile Include="Entity\HmnWorkerAttendanceDevice.cs" />
+    <Compile Include="Entity\HmnWorkerMail.cs" />
+    <Compile Include="Filter\HmnHoursReportFilter.cs" />
+    <Compile Include="Filter\HmnMassiveAssistanceGangFilter.cs" />
+    <Compile Include="Filter\HmnScheduleWorkerDetailFilter.cs" />
+    <Compile Include="Filter\HmnRemoteWorkFilter.cs" />
+    <Compile Include="Filter\HmnScheduleWorkerFilter.cs" />
+    <Compile Include="Filter\HmnMarkingFilter.cs" />
+    <Compile Include="Filter\HmnPositionFilter.cs" />
+    <Compile Include="Filter\HmnPreRegisterPersonFilter.cs" />
+    <Compile Include="Filter\HmnWorkerFilter.cs" />
+    <Compile Include="Filter\HmnquadrilleFilter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Request\HmnCandidateNotificationRequest.cs" />
+    <Compile Include="Request\HmnCandidateWelcomeRequest.cs" />
+    <Compile Include="Request\HmnPublicRecruitmentPublicSaveRequest.cs" />
+    <Compile Include="Request\HmnPublicRecruitmentRecaptchaVerifyRequest.cs" />
+    <Compile Include="Request\ScheduleHoursRequest.cs" />
+    <Compile Include="Request\ScheduleWorkerFromDates.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.Encrypt\SunExpert.Framework.Encrypt.csproj">
+      <Project>{eae4dcd3-965d-4ef8-b2cb-645ca1dd359b}</Project>
+      <Name>SunExpert.Framework.Encrypt</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232C9-7FA8-4452-BEB2-306563EA046D}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9DB54817-0CE7-4799-AA7F-1C6A321A6DE5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Admonition" targetNamespace="http://tempuri.org/Admonition.xsd" xmlns:mstns="http://tempuri.org/Admonition.xsd" xmlns="http://tempuri.org/Admonition.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Admonition" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Admonition" msprop:Generator_UserDSName="Admonition">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="LetterTemperature" msprop:Generator_TableClassName="LetterTemperatureDataTable" msprop:Generator_TableVarName="tableLetterTemperature" msprop:Generator_TablePropName="LetterTemperature" msprop:Generator_RowDeletingName="LetterTemperatureRowDeleting" msprop:Generator_RowChangingName="LetterTemperatureRowChanging" msprop:Generator_RowEvHandlerName="LetterTemperatureRowChangeEventHandler" msprop:Generator_RowDeletedName="LetterTemperatureRowDeleted" msprop:Generator_UserTableName="LetterTemperature" msprop:Generator_RowChangedName="LetterTemperatureRowChanged" msprop:Generator_RowEvArgName="LetterTemperatureRowChangeEvent" msprop:Generator_RowClassName="LetterTemperatureRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Ship" msprop:Generator_ColumnVarNameInTable="columnShip" msprop:Generator_ColumnPropNameInRow="Ship" msprop:Generator_ColumnPropNameInTable="ShipColumn" msprop:Generator_UserColumnName="Ship" type="xs:string" minOccurs="0" />
+              <xs:element name="Booking" msprop:Generator_ColumnVarNameInTable="columnBooking" msprop:Generator_ColumnPropNameInRow="Booking" msprop:Generator_ColumnPropNameInTable="BookingColumn" msprop:Generator_UserColumnName="Booking" type="xs:string" minOccurs="0" />
+              <xs:element name="Sender" msprop:Generator_ColumnVarNameInTable="columnSender" msprop:Generator_ColumnPropNameInRow="Sender" msprop:Generator_ColumnPropNameInTable="SenderColumn" msprop:Generator_UserColumnName="Sender" type="xs:string" minOccurs="0" />
+              <xs:element name="Customer" msprop:Generator_ColumnVarNameInTable="columnCustomer" msprop:Generator_ColumnPropNameInRow="Customer" msprop:Generator_ColumnPropNameInTable="CustomerColumn" msprop:Generator_UserColumnName="Customer" type="xs:string" minOccurs="0" />
+              <xs:element name="Commodoty" msprop:Generator_ColumnVarNameInTable="columnCommodoty" msprop:Generator_ColumnPropNameInRow="Commodoty" msprop:Generator_ColumnPropNameInTable="CommodotyColumn" msprop:Generator_UserColumnName="Commodoty" type="xs:string" minOccurs="0" />
+              <xs:element name="PortLoading" msprop:Generator_ColumnVarNameInTable="columnPortLoading" msprop:Generator_ColumnPropNameInRow="PortLoading" msprop:Generator_ColumnPropNameInTable="PortLoadingColumn" msprop:Generator_UserColumnName="PortLoading" type="xs:string" minOccurs="0" />
+              <xs:element name="PortDestinity" msprop:Generator_ColumnVarNameInTable="columnPortDestinity" msprop:Generator_ColumnPropNameInRow="PortDestinity" msprop:Generator_ColumnPropNameInTable="PortDestinityColumn" msprop:Generator_UserColumnName="PortDestinity" type="xs:string" minOccurs="0" />
+              <xs:element name="ContainerNumber" msprop:Generator_ColumnVarNameInTable="columnContainerNumber" msprop:Generator_ColumnPropNameInRow="ContainerNumber" msprop:Generator_ColumnPropNameInTable="ContainerNumberColumn" msprop:Generator_UserColumnName="ContainerNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="Temperature" msprop:Generator_ColumnVarNameInTable="columnTemperature" msprop:Generator_ColumnPropNameInRow="Temperature" msprop:Generator_ColumnPropNameInTable="TemperatureColumn" msprop:Generator_UserColumnName="Temperature" type="xs:string" minOccurs="0" />
+              <xs:element name="Humidity" msprop:Generator_ColumnVarNameInTable="columnHumidity" msprop:Generator_ColumnPropNameInRow="Humidity" msprop:Generator_ColumnPropNameInTable="HumidityColumn" msprop:Generator_UserColumnName="Humidity" type="xs:string" minOccurs="0" />
+              <xs:element name="ventilation" msprop:Generator_ColumnVarNameInTable="columnventilation" msprop:Generator_ColumnPropNameInRow="ventilation" msprop:Generator_ColumnPropNameInTable="ventilationColumn" msprop:Generator_UserColumnName="ventilation" type="xs:string" minOccurs="0" />
+              <xs:element name="ColdTreatment" msprop:Generator_ColumnVarNameInTable="columnColdTreatment" msprop:Generator_ColumnPropNameInRow="ColdTreatment" msprop:Generator_ColumnPropNameInTable="ColdTreatmentColumn" msprop:Generator_UserColumnName="ColdTreatment" type="xs:string" minOccurs="0" />
+              <xs:element name="ControlAtmosphere" msprop:Generator_ColumnVarNameInTable="columnControlAtmosphere" msprop:Generator_ColumnPropNameInRow="ControlAtmosphere" msprop:Generator_ColumnPropNameInTable="ControlAtmosphereColumn" msprop:Generator_UserColumnName="ControlAtmosphere" type="xs:string" minOccurs="0" />
+              <xs:element name="Thecnology" msprop:Generator_ColumnVarNameInTable="columnThecnology" msprop:Generator_ColumnPropNameInRow="Thecnology" msprop:Generator_ColumnPropNameInTable="ThecnologyColumn" msprop:Generator_UserColumnName="Thecnology" type="xs:string" minOccurs="0" />
+              <xs:element name="Co2" msprop:Generator_ColumnVarNameInTable="columnCo2" msprop:Generator_ColumnPropNameInRow="Co2" msprop:Generator_ColumnPropNameInTable="Co2Column" msprop:Generator_UserColumnName="Co2" type="xs:string" minOccurs="0" />
+              <xs:element name="O2" msprop:Generator_ColumnVarNameInTable="columnO2" msprop:Generator_ColumnPropNameInRow="O2" msprop:Generator_ColumnPropNameInTable="O2Column" msprop:Generator_UserColumnName="O2" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

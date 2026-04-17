@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Admonition" targetNamespace="http://tempuri.org/Admonition.xsd" xmlns:mstns="http://tempuri.org/Admonition.xsd" xmlns="http://tempuri.org/Admonition.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Admonition" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Admonition" msprop:Generator_UserDSName="Admonition">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Reporte_de_Brix" msprop:Generator_TableClassName="Reporte_de_BrixDataTable" msprop:Generator_TableVarName="tableReporte_de_Brix" msprop:Generator_RowChangedName="Reporte_de_BrixRowChanged" msprop:Generator_TablePropName="Reporte_de_Brix" msprop:Generator_RowDeletingName="Reporte_de_BrixRowDeleting" msprop:Generator_RowChangingName="Reporte_de_BrixRowChanging" msprop:Generator_RowEvHandlerName="Reporte_de_BrixRowChangeEventHandler" msprop:Generator_RowDeletedName="Reporte_de_BrixRowDeleted" msprop:Generator_RowClassName="Reporte_de_BrixRow" msprop:Generator_UserTableName="Reporte_de_Brix" msprop:Generator_RowEvArgName="Reporte_de_BrixRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PRODUCTOR" msprop:Generator_ColumnVarNameInTable="columnPRODUCTOR" msprop:Generator_ColumnPropNameInRow="PRODUCTOR" msprop:Generator_ColumnPropNameInTable="PRODUCTORColumn" msprop:Generator_UserColumnName="PRODUCTOR" type="xs:int" minOccurs="0" />
+              <xs:element name="CAPATAZ" msprop:Generator_ColumnVarNameInTable="columnCAPATAZ" msprop:Generator_ColumnPropNameInRow="CAPATAZ" msprop:Generator_ColumnPropNameInTable="CAPATAZColumn" msprop:Generator_UserColumnName="CAPATAZ" type="xs:string" minOccurs="0" />
+              <xs:element name="LOTE" msprop:Generator_ColumnVarNameInTable="columnLOTE" msprop:Generator_ColumnPropNameInRow="LOTE" msprop:Generator_ColumnPropNameInTable="LOTEColumn" msprop:Generator_UserColumnName="LOTE" type="xs:string" minOccurs="0" />
+              <xs:element name="VARIEDAD" msprop:Generator_ColumnVarNameInTable="columnVARIEDAD" msprop:Generator_ColumnPropNameInRow="VARIEDAD" msprop:Generator_ColumnPropNameInTable="VARIEDADColumn" msprop:Generator_UserColumnName="VARIEDAD" type="xs:byte" minOccurs="0" />
+              <xs:element name="N_x00B0__x0020_JABAS_x0020_REALES" msprop:Generator_ColumnVarNameInTable="_columnN__JABAS_REALES" msprop:Generator_ColumnPropNameInRow="_N__JABAS_REALES" msprop:Generator_ColumnPropNameInTable="_N__JABAS_REALESColumn" msprop:Generator_UserColumnName="N° JABAS REALES" type="xs:string" minOccurs="0" />
+              <xs:element name="N_x00B0__x0020_JABAS_x0020_ESTIMADAS" msprop:Generator_ColumnVarNameInTable="_columnN__JABAS_ESTIMADAS" msprop:Generator_ColumnPropNameInRow="_N__JABAS_ESTIMADAS" msprop:Generator_ColumnPropNameInTable="_N__JABAS_ESTIMADASColumn" msprop:Generator_UserColumnName="N° JABAS ESTIMADAS" type="xs:string" minOccurs="0" />
+              <xs:element name="BRIX_x0020_MAXIMO" msprop:Generator_ColumnVarNameInTable="columnBRIX_MAXIMO" msprop:Generator_ColumnPropNameInRow="BRIX_MAXIMO" msprop:Generator_ColumnPropNameInTable="BRIX_MAXIMOColumn" msprop:Generator_UserColumnName="BRIX MAXIMO" type="xs:string" minOccurs="0" />
+              <xs:element name="BRIX_x0020_MINIMO" msprop:Generator_ColumnVarNameInTable="columnBRIX_MINIMO" msprop:Generator_ColumnPropNameInRow="BRIX_MINIMO" msprop:Generator_ColumnPropNameInTable="BRIX_MINIMOColumn" msprop:Generator_UserColumnName="BRIX MINIMO" type="xs:string" minOccurs="0" />
+              <xs:element name="BRIX_x0020_PROMEDIO" msprop:Generator_ColumnVarNameInTable="columnBRIX_PROMEDIO" msprop:Generator_ColumnPropNameInRow="BRIX_PROMEDIO" msprop:Generator_ColumnPropNameInTable="BRIX_PROMEDIOColumn" msprop:Generator_UserColumnName="BRIX PROMEDIO" type="xs:string" minOccurs="0" />
+              <xs:element name="OBSERVACIONES" msprop:Generator_ColumnVarNameInTable="columnOBSERVACIONES" msprop:Generator_ColumnPropNameInRow="OBSERVACIONES" msprop:Generator_ColumnPropNameInTable="OBSERVACIONESColumn" msprop:Generator_UserColumnName="OBSERVACIONES" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_x0020_06" msprop:Generator_ColumnVarNameInTable="columnCAL_06" msprop:Generator_ColumnPropNameInRow="CAL_06" msprop:Generator_ColumnPropNameInTable="CAL_06Column" msprop:Generator_UserColumnName="CAL 06" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_x0020_07" msprop:Generator_ColumnVarNameInTable="columnCAL_07" msprop:Generator_ColumnPropNameInRow="CAL_07" msprop:Generator_ColumnPropNameInTable="CAL_07Column" msprop:Generator_UserColumnName="CAL 07" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_x0020_08" msprop:Generator_ColumnVarNameInTable="columnCAL_08" msprop:Generator_ColumnPropNameInRow="CAL_08" msprop:Generator_ColumnPropNameInTable="CAL_08Column" msprop:Generator_UserColumnName="CAL 08" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_x0020_09" msprop:Generator_ColumnVarNameInTable="columnCAL_09" msprop:Generator_ColumnPropNameInRow="CAL_09" msprop:Generator_ColumnPropNameInTable="CAL_09Column" msprop:Generator_UserColumnName="CAL 09" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_x0020_10" msprop:Generator_ColumnVarNameInTable="columnCAL_10" msprop:Generator_ColumnPropNameInRow="CAL_10" msprop:Generator_ColumnPropNameInTable="CAL_10Column" msprop:Generator_UserColumnName="CAL 10" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_x0020_11" msprop:Generator_ColumnVarNameInTable="columnCAL_11" msprop:Generator_ColumnPropNameInRow="CAL_11" msprop:Generator_ColumnPropNameInTable="CAL_11Column" msprop:Generator_UserColumnName="CAL 11" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_x0020_12" msprop:Generator_ColumnVarNameInTable="columnCAL_12" msprop:Generator_ColumnPropNameInRow="CAL_12" msprop:Generator_ColumnPropNameInTable="CAL_12Column" msprop:Generator_UserColumnName="CAL 12" type="xs:string" minOccurs="0" />
+              <xs:element name="CAL_x0020_14" msprop:Generator_ColumnVarNameInTable="columnCAL_14" msprop:Generator_ColumnPropNameInRow="CAL_14" msprop:Generator_ColumnPropNameInTable="CAL_14Column" msprop:Generator_UserColumnName="CAL 14" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

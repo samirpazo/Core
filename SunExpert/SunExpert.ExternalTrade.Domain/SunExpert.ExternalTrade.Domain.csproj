@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{32CEAE6D-F4DA-4EAB-9FB3-8E2547E05217}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.ExternalTrade.Domain</RootNamespace>
+    <AssemblyName>SunExpert.ExternalTrade.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customize\ExtContainerDetailCE.cs" />
+    <Compile Include="Customize\ExtContainerHeaderCE.cs" />
+    <Compile Include="Customize\ExtContainerTotalCE.cs" />
+    <Compile Include="Customize\ExtCustomerContactCE.cs" />
+    <Compile Include="Customize\ExtCustomerContactEmailCE.cs" />
+    <Compile Include="Customize\ExtCustomerContactNotificationCE.cs" />
+    <Compile Include="Customize\ExtDeliveryCE.cs" />
+    <Compile Include="Customize\ExtDeliveryDetailCE.cs" />
+    <Compile Include="Customize\ExtDeliveryPalletCE.cs" />
+    <Compile Include="Customize\ExtDeliveryReportContainerCE.cs" />
+    <Compile Include="Customize\ExtDeliverySummaryCE.cs" />
+    <Compile Include="Customize\ExtLiquidationCE.cs" />
+    <Compile Include="Customize\ExtLiquidationDetailCE.cs" />
+    <Compile Include="Customize\ExtLiquidationExpenseCE.cs" />
+    <Compile Include="Customize\ExtSaleOrderCE.cs" />
+    <Compile Include="Customize\ExtSaleOrderDefinitionCE.cs" />
+    <Compile Include="Customize\ExtSaleOrderDetailCE.cs" />
+    <Compile Include="Customize\ExtSaleOrderDetailOVCE.cs" />
+    <Compile Include="Customize\ExtSaleOrderOVCE.cs" />
+    <Compile Include="Customize\ExtSealCE.cs" />
+    <Compile Include="Customize\ExtShipmentNotifierCE.cs" />
+    <Compile Include="Customize\ExtTransportCE.cs" />
+    <Compile Include="Customize\ExtTransportLineCE.cs" />
+    <Compile Include="Customize\ExtTypeTransportLineCE.cs" />
+    <Compile Include="Customize\ExtShipmentCE.cs" />
+    <Compile Include="Entity\ExtCustomerContact.cs" />
+    <Compile Include="Entity\ExtCustomerContactEmail.cs" />
+    <Compile Include="Entity\ExtCustomerContactNotification.cs" />
+    <Compile Include="Entity\ExtLiquidation.cs" />
+    <Compile Include="Entity\ExtLiquidationDetail.cs" />
+    <Compile Include="Entity\ExtLiquidationExpense.cs" />
+    <Compile Include="Entity\ExtProvisionalNotes.cs" />
+    <Compile Include="Entity\ExtSeal.cs" />
+    <Compile Include="Entity\ExtShipmentNotifier.cs" />
+    <Compile Include="Entity\ExtTransport.cs" />
+    <Compile Include="Entity\ExtTransportLine.cs" />
+    <Compile Include="Entity\ExtTypeTransportLine.cs" />
+    <Compile Include="Entity\ExtShipment.cs" />
+    <Compile Include="Filter\ExtProvisionalNoteFilter.cs" />
+    <Compile Include="Filter\ExtSaleOrderFilter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9DB54817-0CE7-4799-AA7F-1C6A321A6DE5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="OrderPurchase" targetNamespace="http://tempuri.org/OrderPurchase.xsd" xmlns:mstns="http://tempuri.org/OrderPurchase.xsd" xmlns="http://tempuri.org/OrderPurchase.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="OrderPurchase" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="OrderPurchase" msprop:Generator_UserDSName="OrderPurchase">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="PRFMassBalance" msprop:Generator_TableClassName="PRFMassBalanceDataTable" msprop:Generator_TableVarName="tablePRFMassBalance" msprop:Generator_RowChangedName="PRFMassBalanceRowChanged" msprop:Generator_TablePropName="PRFMassBalance" msprop:Generator_RowDeletingName="PRFMassBalanceRowDeleting" msprop:Generator_RowChangingName="PRFMassBalanceRowChanging" msprop:Generator_RowEvHandlerName="PRFMassBalanceRowChangeEventHandler" msprop:Generator_RowDeletedName="PRFMassBalanceRowDeleted" msprop:Generator_RowClassName="PRFMassBalanceRow" msprop:Generator_UserTableName="PRFMassBalance" msprop:Generator_RowEvArgName="PRFMassBalanceRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PrdCarName" msprop:Generator_ColumnVarNameInTable="columnPrdCarName" msprop:Generator_ColumnPropNameInRow="PrdCarName" msprop:Generator_ColumnPropNameInTable="PrdCarNameColumn" msprop:Generator_UserColumnName="PrdCarName" type="xs:string" minOccurs="0" />
+              <xs:element name="VrtDescription" msprop:Generator_ColumnVarNameInTable="columnVrtDescription" msprop:Generator_ColumnPropNameInRow="VrtDescription" msprop:Generator_ColumnPropNameInTable="VrtDescriptionColumn" msprop:Generator_UserColumnName="VrtDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="RcfID" msprop:Generator_ColumnVarNameInTable="columnRcfID" msprop:Generator_ColumnPropNameInRow="RcfID" msprop:Generator_ColumnPropNameInTable="RcfIDColumn" msprop:Generator_UserColumnName="RcfID" type="xs:string" minOccurs="0" />
+              <xs:element name="RcfNumberHarvestGuide" msprop:Generator_ColumnVarNameInTable="columnRcfNumberHarvestGuide" msprop:Generator_ColumnPropNameInRow="RcfNumberHarvestGuide" msprop:Generator_ColumnPropNameInTable="RcfNumberHarvestGuideColumn" msprop:Generator_UserColumnName="RcfNumberHarvestGuide" type="xs:string" minOccurs="0" />
+              <xs:element name="AmountJabasWeigh" msprop:Generator_ColumnVarNameInTable="columnAmountJabasWeigh" msprop:Generator_ColumnPropNameInRow="AmountJabasWeigh" msprop:Generator_ColumnPropNameInTable="AmountJabasWeighColumn" msprop:Generator_UserColumnName="AmountJabasWeigh" type="xs:string" minOccurs="0" />
+              <xs:element name="WpbWeightNet" msprop:Generator_ColumnVarNameInTable="columnWpbWeightNet" msprop:Generator_ColumnPropNameInRow="WpbWeightNet" msprop:Generator_ColumnPropNameInTable="WpbWeightNetColumn" msprop:Generator_UserColumnName="WpbWeightNet" type="xs:string" minOccurs="0" />
+              <xs:element name="LppWeightAverageLot" msprop:Generator_ColumnVarNameInTable="columnLppWeightAverageLot" msprop:Generator_ColumnPropNameInRow="LppWeightAverageLot" msprop:Generator_ColumnPropNameInTable="LppWeightAverageLotColumn" msprop:Generator_UserColumnName="LppWeightAverageLot" type="xs:string" minOccurs="0" />
+              <xs:element name="LdhDiscartTotal" msprop:Generator_ColumnVarNameInTable="columnLdhDiscartTotal" msprop:Generator_ColumnPropNameInRow="LdhDiscartTotal" msprop:Generator_ColumnPropNameInTable="LdhDiscartTotalColumn" msprop:Generator_UserColumnName="LdhDiscartTotal" type="xs:string" minOccurs="0" />
+              <xs:element name="PtWeightEur" msprop:Generator_ColumnVarNameInTable="columnPtWeightEur" msprop:Generator_ColumnPropNameInRow="PtWeightEur" msprop:Generator_ColumnPropNameInTable="PtWeightEurColumn" msprop:Generator_UserColumnName="PtWeightEur" type="xs:string" minOccurs="0" />
+              <xs:element name="PtWeightUsa" msprop:Generator_ColumnVarNameInTable="columnPtWeightUsa" msprop:Generator_ColumnPropNameInRow="PtWeightUsa" msprop:Generator_ColumnPropNameInTable="PtWeightUsaColumn" msprop:Generator_UserColumnName="PtWeightUsa" type="xs:string" minOccurs="0" />
+              <xs:element name="DecreaseEur" msprop:Generator_ColumnVarNameInTable="columnDecreaseEur" msprop:Generator_ColumnPropNameInRow="DecreaseEur" msprop:Generator_ColumnPropNameInTable="DecreaseEurColumn" msprop:Generator_UserColumnName="DecreaseEur" type="xs:string" minOccurs="0" />
+              <xs:element name="DecreaseLotUsa" msprop:Generator_ColumnVarNameInTable="columnDecreaseLotUsa" msprop:Generator_ColumnPropNameInRow="DecreaseLotUsa" msprop:Generator_ColumnPropNameInTable="DecreaseLotUsaColumn" msprop:Generator_UserColumnName="DecreaseLotUsa" type="xs:string" minOccurs="0" />
+              <xs:element name="PercPerformance" msprop:Generator_ColumnVarNameInTable="columnPercPerformance" msprop:Generator_ColumnPropNameInRow="PercPerformance" msprop:Generator_ColumnPropNameInTable="PercPerformanceColumn" msprop:Generator_UserColumnName="PercPerformance" type="xs:string" minOccurs="0" />
+              <xs:element name="PercTotalDecrease" msprop:Generator_ColumnVarNameInTable="columnPercTotalDecrease" msprop:Generator_ColumnPropNameInRow="PercTotalDecrease" msprop:Generator_ColumnPropNameInTable="PercTotalDecreaseColumn" msprop:Generator_UserColumnName="PercTotalDecrease" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

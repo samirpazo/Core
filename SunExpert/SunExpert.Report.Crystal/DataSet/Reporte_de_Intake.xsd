@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Admonition" targetNamespace="http://tempuri.org/Admonition.xsd" xmlns:mstns="http://tempuri.org/Admonition.xsd" xmlns="http://tempuri.org/Admonition.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Admonition" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Admonition" msprop:Generator_UserDSName="Admonition">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Reporte_de_intake" msprop:Generator_TableClassName="Reporte_de_intakeDataTable" msprop:Generator_TableVarName="tableReporte_de_intake" msprop:Generator_TablePropName="Reporte_de_intake" msprop:Generator_RowDeletingName="Reporte_de_intakeRowDeleting" msprop:Generator_RowChangingName="Reporte_de_intakeRowChanging" msprop:Generator_RowEvHandlerName="Reporte_de_intakeRowChangeEventHandler" msprop:Generator_RowDeletedName="Reporte_de_intakeRowDeleted" msprop:Generator_UserTableName="Reporte_de_intake" msprop:Generator_RowChangedName="Reporte_de_intakeRowChanged" msprop:Generator_RowEvArgName="Reporte_de_intakeRowChangeEvent" msprop:Generator_RowClassName="Reporte_de_intakeRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="VARIEDAD" msprop:Generator_ColumnVarNameInTable="columnVARIEDAD" msprop:Generator_ColumnPropNameInRow="VARIEDAD" msprop:Generator_ColumnPropNameInTable="VARIEDADColumn" msprop:Generator_UserColumnName="VARIEDAD" type="xs:int" minOccurs="0" />
+              <xs:element name="TIPO_x0020_DE_x0020_CULTIVO" msprop:Generator_ColumnVarNameInTable="columnTIPO_DE_CULTIVO" msprop:Generator_ColumnPropNameInRow="TIPO_DE_CULTIVO" msprop:Generator_ColumnPropNameInTable="TIPO_DE_CULTIVOColumn" msprop:Generator_UserColumnName="TIPO DE CULTIVO" type="xs:string" minOccurs="0" />
+              <xs:element name="GUIA_x0020_COSECHA" msprop:Generator_ColumnVarNameInTable="columnGUIA_COSECHA" msprop:Generator_ColumnPropNameInRow="GUIA_COSECHA" msprop:Generator_ColumnPropNameInTable="GUIA_COSECHAColumn" msprop:Generator_UserColumnName="GUIA COSECHA" type="xs:string" minOccurs="0" />
+              <xs:element name="PRODUCTOR" msprop:Generator_ColumnVarNameInTable="columnPRODUCTOR" msprop:Generator_ColumnPropNameInRow="PRODUCTOR" msprop:Generator_ColumnPropNameInTable="PRODUCTORColumn" msprop:Generator_UserColumnName="PRODUCTOR" type="xs:byte" minOccurs="0" />
+              <xs:element name="LOTE" msprop:Generator_ColumnVarNameInTable="columnLOTE" msprop:Generator_ColumnPropNameInRow="LOTE" msprop:Generator_ColumnPropNameInTable="LOTEColumn" msprop:Generator_UserColumnName="LOTE" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0023_JABAS" msprop:Generator_ColumnVarNameInTable="_column_JABAS" msprop:Generator_ColumnPropNameInRow="__JABAS" msprop:Generator_ColumnPropNameInTable="__JABASColumn" msprop:Generator_UserColumnName="#JABAS" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0023_PRIMERA" msprop:Generator_ColumnVarNameInTable="_column_PRIMERA" msprop:Generator_ColumnPropNameInRow="__PRIMERA" msprop:Generator_ColumnPropNameInTable="__PRIMERAColumn" msprop:Generator_UserColumnName="#PRIMERA" type="xs:string" minOccurs="0" />
+              <xs:element name="_x0023_SEGUNDA" msprop:Generator_ColumnVarNameInTable="_column_SEGUNDA" msprop:Generator_ColumnPropNameInRow="__SEGUNDA" msprop:Generator_ColumnPropNameInTable="__SEGUNDAColumn" msprop:Generator_UserColumnName="#SEGUNDA" type="xs:string" minOccurs="0" />
+              <xs:element name="INTENSIDAD_x0020_DAÑO" msprop:Generator_ColumnVarNameInTable="columnINTENSIDAD_DAÑO" msprop:Generator_ColumnPropNameInRow="INTENSIDAD_DAÑO" msprop:Generator_ColumnPropNameInTable="INTENSIDAD_DAÑOColumn" msprop:Generator_UserColumnName="INTENSIDAD DAÑO" type="xs:string" minOccurs="0" />
+              <xs:element name="TIPO_x0020_DE_x0020_DAÑO" msprop:Generator_ColumnVarNameInTable="columnTIPO_DE_DAÑO" msprop:Generator_ColumnPropNameInRow="TIPO_DE_DAÑO" msprop:Generator_ColumnPropNameInTable="TIPO_DE_DAÑOColumn" msprop:Generator_UserColumnName="TIPO DE DAÑO" type="xs:string" minOccurs="0" />
+              <xs:element name="QUEREZA" msprop:Generator_ColumnVarNameInTable="columnQUEREZA" msprop:Generator_ColumnPropNameInRow="QUEREZA" msprop:Generator_ColumnPropNameInTable="QUEREZAColumn" msprop:Generator_UserColumnName="QUEREZA" type="xs:string" minOccurs="0" />
+              <xs:element name="TRIPS" msprop:Generator_ColumnVarNameInTable="columnTRIPS" msprop:Generator_ColumnPropNameInRow="TRIPS" msprop:Generator_ColumnPropNameInTable="TRIPSColumn" msprop:Generator_UserColumnName="TRIPS" type="xs:int" minOccurs="0" />
+              <xs:element name="OIDIUM" msprop:Generator_ColumnVarNameInTable="columnOIDIUM" msprop:Generator_ColumnPropNameInRow="OIDIUM" msprop:Generator_ColumnPropNameInTable="OIDIUMColumn" msprop:Generator_UserColumnName="OIDIUM" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="MINADOR" msprop:Generator_ColumnVarNameInTable="columnMINADOR" msprop:Generator_ColumnPropNameInRow="MINADOR" msprop:Generator_ColumnPropNameInTable="MINADORColumn" msprop:Generator_UserColumnName="MINADOR" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="PUNTO_NEGRO" msprop:Generator_ColumnVarNameInTable="columnPUNTO_NEGRO" msprop:Generator_ColumnPropNameInRow="PUNTO_NEGRO" msprop:Generator_ColumnPropNameInTable="PUNTO_NEGROColumn" msprop:Generator_UserColumnName="PUNTO_NEGRO" type="xs:string" minOccurs="0" />
+              <xs:element name="LENTICELA" msprop:Generator_ColumnVarNameInTable="columnLENTICELA" msprop:Generator_ColumnPropNameInRow="LENTICELA" msprop:Generator_ColumnPropNameInTable="LENTICELAColumn" msprop:Generator_UserColumnName="LENTICELA" type="xs:string" minOccurs="0" />
+              <xs:element name="INSOLACION" msprop:Generator_ColumnVarNameInTable="columnINSOLACION" msprop:Generator_ColumnPropNameInRow="INSOLACION" msprop:Generator_ColumnPropNameInTable="INSOLACIONColumn" msprop:Generator_UserColumnName="INSOLACION" type="xs:string" minOccurs="0" />
+              <xs:element name="MANCHA_MARRON" msprop:Generator_ColumnVarNameInTable="columnMANCHA_MARRON" msprop:Generator_ColumnPropNameInRow="MANCHA_MARRON" msprop:Generator_ColumnPropNameInTable="MANCHA_MARRONColumn" msprop:Generator_UserColumnName="MANCHA_MARRON" type="xs:string" minOccurs="0" />
+              <xs:element name="RAJADO" msprop:Generator_ColumnVarNameInTable="columnRAJADO" msprop:Generator_ColumnPropNameInRow="RAJADO" msprop:Generator_ColumnPropNameInTable="RAJADOColumn" msprop:Generator_UserColumnName="RAJADO" type="xs:string" minOccurs="0" />
+              <xs:element name="PORO" msprop:Generator_ColumnVarNameInTable="columnPORO" msprop:Generator_ColumnPropNameInRow="PORO" msprop:Generator_ColumnPropNameInTable="POROColumn" msprop:Generator_UserColumnName="PORO" type="xs:string" minOccurs="0" />
+              <xs:element name="GOLPE" msprop:Generator_ColumnVarNameInTable="columnGOLPE" msprop:Generator_ColumnPropNameInRow="GOLPE" msprop:Generator_ColumnPropNameInTable="GOLPEColumn" msprop:Generator_UserColumnName="GOLPE" type="xs:string" minOccurs="0" />
+              <xs:element name="GOLPE_POR_JABA" msprop:Generator_ColumnVarNameInTable="columnGOLPE_POR_JABA" msprop:Generator_ColumnPropNameInRow="GOLPE_POR_JABA" msprop:Generator_ColumnPropNameInTable="GOLPE_POR_JABAColumn" msprop:Generator_UserColumnName="GOLPE_POR_JABA" type="xs:string" minOccurs="0" />
+              <xs:element name="UÑAS" msprop:Generator_ColumnVarNameInTable="columnUÑAS" msprop:Generator_ColumnPropNameInRow="UÑAS" msprop:Generator_ColumnPropNameInTable="UÑASColumn" msprop:Generator_UserColumnName="UÑAS" type="xs:string" minOccurs="0" />
+              <xs:element name="LATEX" msprop:Generator_ColumnVarNameInTable="columnLATEX" msprop:Generator_ColumnPropNameInRow="LATEX" msprop:Generator_ColumnPropNameInTable="LATEXColumn" msprop:Generator_UserColumnName="LATEX" type="xs:string" minOccurs="0" />
+              <xs:element name="COSTRAS" msprop:Generator_ColumnVarNameInTable="columnCOSTRAS" msprop:Generator_ColumnPropNameInRow="COSTRAS" msprop:Generator_ColumnPropNameInTable="COSTRASColumn" msprop:Generator_UserColumnName="COSTRAS" type="xs:string" minOccurs="0" />
+              <xs:element name="M_PERIDOICO" msprop:Generator_ColumnVarNameInTable="columnM_PERIDOICO" msprop:Generator_ColumnPropNameInRow="M_PERIDOICO" msprop:Generator_ColumnPropNameInTable="M_PERIDOICOColumn" msprop:Generator_UserColumnName="M_PERIDOICO" type="xs:string" minOccurs="0" />
+              <xs:element name="LASTIMADO" msprop:Generator_ColumnVarNameInTable="columnLASTIMADO" msprop:Generator_ColumnPropNameInRow="LASTIMADO" msprop:Generator_ColumnPropNameInTable="LASTIMADOColumn" msprop:Generator_UserColumnName="LASTIMADO" type="xs:string" minOccurs="0" />
+              <xs:element name="MATERIA_SECA" msprop:Generator_ColumnVarNameInTable="columnMATERIA_SECA" msprop:Generator_ColumnPropNameInRow="MATERIA_SECA" msprop:Generator_ColumnPropNameInTable="MATERIA_SECAColumn" msprop:Generator_UserColumnName="MATERIA_SECA" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

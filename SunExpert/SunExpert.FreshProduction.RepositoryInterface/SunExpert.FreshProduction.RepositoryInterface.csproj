@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FACDB502-F811-4C21-A8E1-4AC0AF359D16}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.FreshProduction.RepositoryInterface</RootNamespace>
+    <AssemblyName>SunExpert.FreshProduction.RepositoryInterface</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Repository\CreateLayette\IComponentCaliberRepository.cs" />
+    <Compile Include="Repository\CreateLayette\IComponentPalletRepository.cs" />
+    <Compile Include="Repository\CreateLayette\IPrfCreateLayetteRepository.cs" />
+    <Compile Include="Repository\CreateLayette\IPrfLayetteRepository.cs" />
+    <Compile Include="Repository\IAlertHistoryRepository.cs" />
+    <Compile Include="Repository\IComponentsTurnRepository.cs" />
+    <Compile Include="Repository\IFreshProductionRepository.cs" />
+    <Compile Include="Repository\IMaintenanceZonLocationRepository.cs" />
+    <Compile Include="Repository\IMaterialReceptionRepository.cs" />
+    <Compile Include="Repository\IPrfActivityAreaRepository.cs" />
+    <Compile Include="Repository\IPrfAlbaranRepository.cs" />
+    <Compile Include="Repository\IPrfAlbaranSapRepository.cs" />
+    <Compile Include="Repository\IPrfArmedFinishedProductHydrationRepository.cs" />
+    <Compile Include="Repository\IPrfAssignCaliberPersonRepository.cs" />
+    <Compile Include="Repository\IPrfAssignTurnWorKerDetailRepository.cs" />
+    <Compile Include="Repository\IPrfBrixColorCultiveRepository.cs" />
+    <Compile Include="Repository\IPrfBrixRespository.cs" />
+    <Compile Include="Repository\IPrfChamberColumnRepository.cs" />
+    <Compile Include="Repository\IPrfChamberRepository.cs" />
+    <Compile Include="Repository\IPrfChamberRowsRepository.cs" />
+    <Compile Include="Repository\IPrfChamberWarehouseRepository.cs" />
+    <Compile Include="Repository\IPrfClosePalletRepository.cs" />
+    <Compile Include="Repository\IPrfCompanyRepository.cs" />
+    <Compile Include="Repository\IPrfCoolingChamberRepository.cs" />
+    <Compile Include="Repository\IPrfCountingBoxesPresentationRepository.cs" />
+    <Compile Include="Repository\IPrfCreatePalletRepository.cs" />
+    <Compile Include="Repository\IPrfCreatePalletTempMirrorRepository.cs" />
+    <Compile Include="Repository\IPrfCreatePalletTempRepository.cs" />
+    <Compile Include="Repository\IPrfDetailWeighedByBatchRepository.cs" />
+    <Compile Include="Repository\IPrfDiscartDamageCultiveRepository.cs" />
+    <Compile Include="Repository\IPrfEntryMaterialRawRepository.cs" />
+    <Compile Include="Repository\IPrfHydrothermalTreatmentReportRepository.cs" />
+    <Compile Include="Repository\IPrfIncidenceContainerRepository.cs" />
+    <Compile Include="Repository\IPrfIncidenceLiquidationRepository.cs" />
+    <Compile Include="Repository\IPrfLayetteIncidenceRepository.cs" />
+    <Compile Include="Repository\IPrfListTreatmentRepository.cs" />
+    <Compile Include="Repository\IPrfLotDiscartBrixRepository.cs" />
+    <Compile Include="Repository\IPrfLotDiscartDamageRepository.cs" />
+    <Compile Include="Repository\IPrfLotProdCalibratedRepository.cs" />
+    <Compile Include="Repository\IPrfLotProductionDiscartRepository.cs" />
+    <Compile Include="Repository\IPrfLotProductionRepository.cs" />
+    <Compile Include="Repository\IPrfLotRejectedByMatureRepository.cs" />
+    <Compile Include="Repository\IPrfMaintenanceGeneralRepository.cs" />
+    <Compile Include="Repository\IPrfMaterialReceptionGangRepository.cs" />
+    <Compile Include="Repository\IPrfMaterialReceptionTransportRepository.cs" />
+    <Compile Include="Repository\IPrfOrderRequestCalibratedRepository.cs" />
+    <Compile Include="Repository\IPrfOrdersProjectionRepository.cs" />
+    <Compile Include="Repository\IPrfPackingRepository.cs" />
+    <Compile Include="Repository\IPrfPackingShipmentRepository.cs" />
+    <Compile Include="Repository\IPrfProcessLayetteRepository.cs" />
+    <Compile Include="Repository\IPrfReasonableExpectationsRepository.cs" />
+    <Compile Include="Repository\IPrfReceptionFreshRepository.cs" />
+    <Compile Include="Repository\IPrfScaffoldRepository.cs" />
+    <Compile Include="Repository\IPrfSupplingFruitRepository.cs" />
+    <Compile Include="Repository\IPrfSupplyingDetailRepository.cs" />
+    <Compile Include="Repository\IPrfSupplyingOfLotsRepository.cs" />
+    <Compile Include="Repository\IPrfSupplyingRepository.cs" />
+    <Compile Include="Repository\IPrfTagBalerRepository.cs" />
+    <Compile Include="Repository\IPrfTagPresentationSupervisorRepository.cs" />
+    <Compile Include="Repository\IPrfTagSupervisorRepository.cs" />
+    <Compile Include="Repository\IPrfTankRepository.cs" />
+    <Compile Include="Repository\IPrfTemperaturePalletRepository.cs" />
+    <Compile Include="Repository\IPrfTimeCaliberRepository.cs" />
+    <Compile Include="Repository\IPrfWeighedByBatchRepository.cs" />
+    <Compile Include="Repository\IPrfWeighedParamConfigRepository.cs" />
+    <Compile Include="Repository\IPrintLabelRepository.cs" />
+    <Compile Include="Repository\ISlsBoardingScheduleRepository.cs" />
+    <Compile Include="Repository\ISlsBoarningScheduleDetailRepository.cs" />
+    <Compile Include="Repository\PackagingProduction\IPrfShippingProductionReportRepository.cs" />
+    <Compile Include="Repository\PrfSampleDamage\IPrfSampleDamageCultiveRepository.cs" />
+    <Compile Include="Repository\PrfSampleDamage\IPrfSampleQualityDamageDetailRepository.cs" />
+    <Compile Include="Repository\PrfSampleDamage\IPrfSampleQualityDamageHeadRepository.cs" />
+    <Compile Include="Repository\PrfSampleDamage\IPrfSampleQualityRepository.cs" />
+    <Compile Include="Repository\PrfTraceability\IPrfTraceabilityRepository.cs" />
+    <Compile Include="Repository\PrfTurn\IPrfPresentationConfigRepository.cs" />
+    <Compile Include="Repository\PrfTurn\IPrfReceptionFreshUnloadRepository.cs" />
+    <Compile Include="Repository\PrfTurn\IPrfTurnConfigRepository.cs" />
+    <Compile Include="Repository\PrfTurn\IPrfTurnPresentationRepository.cs" />
+    <Compile Include="Repository\PrfTurn\IPrfTurnReasonStopRepository.cs" />
+    <Compile Include="Repository\PrfTurn\IPrfTurnRepository.cs" />
+    <Compile Include="Repository\PrfTurn\IPrfTurnStopRepository.cs" />
+    <Compile Include="Repository\Report\IHydrothermalReportRepository.cs" />
+    <Compile Include="Repository\Report\IPrfMachineCalibrateReportRepository.cs" />
+    <Compile Include="Repository\Report\IReportFreshRepository.cs" />
+    <Compile Include="Repository\Report\IReportReceptionFreshRepository.cs" />
+    <Compile Include="Repository\IPrfReworkRepository.cs" />
+    <Compile Include="UoW\IFreshProductionUoW.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Sunexpert.FreshProduction.Domain\SunExpert.FreshProduction.Domain.csproj">
+      <Project>{DD1C8FEB-3671-4AA2-8217-B364C5691B5D}</Project>
+      <Name>SunExpert.FreshProduction.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9DB54817-0CE7-4799-AA7F-1C6A321A6DE5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.TechnicalAssistance.Domain\SunExpert.TechnicalAssistance.Domain.csproj">
+      <Project>{4BDEB192-702F-4B73-9748-609EEC8195FA}</Project>
+      <Name>SunExpert.TechnicalAssistance.Domain</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

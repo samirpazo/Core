@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Resultado del Proceso</title>
+
+    <style>
+      @font-face {
+        font-family: "Galaxie Polaris";
+        src: url("/static/fonts/Galaxie Polaris Medium.otf") format("opentype");
+        font-weight: 500;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "Galaxie Polaris";
+        src: url("/static/fonts/Galaxie Polaris Bold.otf") format("opentype");
+        font-weight: 700;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "Galaxie Polaris";
+        src: url("/static/fonts/Galaxie Polaris Heavy.otf") format("opentype");
+        font-weight: 900;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "PT Sans";
+        src: url("/static/fonts/PTS55F.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      @font-face {
+        font-family: "PT Sans";
+        src: url("/static/fonts/PTS75F.ttf") format("truetype");
+        font-weight: 700;
+        font-style: normal;
+      }
+
+      body {
+        font-family: "PT Sans", Arial, Helvetica, sans-serif;
+        background: #ffffff;
+        background-image: url("{{backgroundImageUrl}}");
+        background-size: cover;
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        width: 600px;
+        margin: 0 auto;
+        padding: 28px 50px 40px 50px;
+        min-height: 600px;
+        text-align: center;
+      }
+
+      /* LOGO SUNSHINE */
+      .logo {
+        margin-bottom: 18px;
+      }
+
+      .logo img {
+        height: 54px;
+      }
+
+      /* TITULO */
+      .title {
+        /* Usamos la variante Heavy directamente */
+        font-family: "Galaxie Polaris Heavy", "PT Sans", Arial, Helvetica,
+          sans-serif !important;
+        color: #6e9628 !important;
+
+        /* Si el archivo 'Heavy' ya es grueso, pon weight 900 o normal */
+        font-weight: 900 !important;
+
+        font-size: 26px !important;
+        letter-spacing: 0px; /* Un poquito menos de espacio hace que se vea más 'bold' */
+        line-height: 0.92;
+
+        margin: 25px 0 16px 0;
+        padding: 0 10px;
+        text-align: center;
+        with: 100%;
+
+        /* EL TRUCO: Reducir el stroke. 1.5px es mucho y oculta el verde. */
+        /*-webkit-text-stroke: 1.5px #ffffff !important;*/
+
+        /* Agregamos un ligero drop shadow para que resalte sin necesidad de tanto borde */
+        text-shadow: -2px -2px 0 #ffffff, 0 -2px 0 #ffffff, 2px -2px 0 #ffffff,
+          -2px 0 0 #ffffff, 2px 0 0 #ffffff, -2px 2px 0 #ffffff, 0 2px 0 #ffffff,
+          2px 2px 0 #ffffff, 10px 8px 20px rgba(0, 0, 0, 0.15);
+      }
+      .title {
+        paint-order: stroke fill; /* Esto hace que el borde se dibuje detrás del relleno */
+        -webkit-text-stroke: 2px #ffffff; /* Aquí sí podrías subirle el valor porque no tapará lo verde */
+      }
+
+      /* SUBTITULO */
+      .subtitle {
+        color: #193062;
+        font-size: 15px;
+        font-weight: 700;
+        margin-bottom: 20px;
+      }
+
+      /* ETIQUETA NOMBRE */
+      .name-tag {
+        display: inline-block;
+        background-color: #6e9628;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 14px;
+        padding: 6px 16px;
+        border-radius: 6px;
+        margin-bottom: 16px;
+        text-align: left;
+      }
+
+      /* PARRAFOS */
+      .text {
+        text-align: justify;
+        font-size: 13.5px;
+        line-height: 1.7;
+        margin: 0 0 10px 0;
+        color: #193062;
+      }
+
+      /* BOLD TEXT FINAL */
+      .text-bold {
+        text-align: justify;
+        font-size: 13.5px;
+        line-height: 1.7;
+        margin: 10px 0 0 0;
+        color: #193062;
+        font-weight: 800;
+      }
+
+      /* FOOTER SOCIAL */
+      .social-icons {
+        margin-top: 30px;
+        text-align: left;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+
+      .social-icons a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 30px;
+        height: 30px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: bold;
+        color: white;
+      }
+
+      .icon-linkedin {
+        background-color: #0a66c2;
+      }
+      .icon-web {
+        background-color: #5a9e32;
+      }
+      .icon-computrab {
+        background-color: #e05c1a;
+        font-size: 13px;
+        font-weight: 900;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- LOGO -->
+      <div class="logo">
+        <img src="{{logoUrl}}" alt="Sunshine" />
+      </div>
+
+      <!-- TITULO -->
+      <div class="title">¡Gracias por ser parte<br />de nuestro proceso!</div>
+
+      <!-- SUBTITULO -->
+      <div class="subtitle">Valoramos tu talento y tu tiempo</div>
+
+      <!-- ETIQUETA NOMBRE -->
+      <div style="text-align: left">
+        <span class="name-tag">Hola {{fullName}},</span>
+      </div>
+
+      <!-- TEXTO PRINCIPAL -->
+      <div class="text">
+        Gracias por confiar en Sunshine y ser parte de nuestro proceso de
+        selección. Valoramos el tiempo y la disposición que compartiste al
+        permitirnos conocer tu experiencia y perfil profesional.
+      </div>
+
+      <div class="text">
+        En esta etapa, el proceso avanzará con otro perfil según las necesidades
+        actuales de la posición. Queremos que sepas que mantendremos tu
+        información en nuestra base de datos para considerarte en futuras
+        oportunidades que se alineen con tu experiencia.
+      </div>
+
+      <div class="text">
+        Te deseamos muchos éxitos en los próximos retos profesionales que
+        decidas emprender.
+      </div>
+
+      <div class="text-bold">
+        Estamos seguros que tu talento seguirá brillando.
+      </div>
+    </div>
+  </body>
+</html>

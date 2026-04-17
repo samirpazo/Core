@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6900B178-6ADA-4556-98D7-47C47CD7968D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.Sale.Domain</RootNamespace>
+    <AssemblyName>SunExpert.Sale.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customize\SleStatementRegisterCE.cs" />
+    <Compile Include="Customize\SleStatementCE.cs" />
+    <Compile Include="Customize\SleSalesOrdersCe.cs" />
+    <Compile Include="Customize\SleCampaignSalesOrderCe.cs" />
+    <Compile Include="Customize\SleDaysWeekCE.cs" />
+    <Compile Include="Customize\PrfPackingCustomerCE.cs" />
+    <Compile Include="Customize\SleBillingCE.cs" />
+    <Compile Include="Customize\SleConfigrationCostCE.cs" />
+    <Compile Include="Customize\SleCriteriaAdvanceCE.cs" />
+    <Compile Include="Customize\SleCriteriaCollectionCE.cs" />
+    <Compile Include="Customize\SleDriverCommitmentCE.cs" />
+    <Compile Include="Customize\SlePackingBoatCE.cs" />
+    <Compile Include="Customize\SlePreCampaignPaymentCE.cs" />
+    <Compile Include="Customize\SleProjectionWeekCE.cs" />
+    <Compile Include="Customize\SleProjectionWeekDetailCE.cs" />
+    <Compile Include="Customize\SleSaleProgramCE.cs" />
+    <Compile Include="Customize\SleSaleProgramDetailCE.cs" />
+    <Compile Include="Customize\SUN_CRITERCOBRANZACE.cs" />
+    <Compile Include="Entity\SleStatementRegister.cs" />
+    <Compile Include="Entity\SleStatement.cs" />
+    <Compile Include="Entity\SleBilling.cs" />
+    <Compile Include="Entity\SleSalesOrders.cs" />
+    <Compile Include="Entity\SleCampaignSalesOrder.cs" />
+    <Compile Include="Entity\SleConfigurationCost.cs" />
+    <Compile Include="Entity\SleCriteriaAdvance.cs" />
+    <Compile Include="Entity\SleCriteriaCollection.cs" />
+    <Compile Include="Entity\SleDriverCommitment.cs" />
+    <Compile Include="Entity\SlePreCampaignPayment.cs" />
+    <Compile Include="Entity\SleProjectionWeek.cs" />
+    <Compile Include="Entity\SleProjectionWeekDetail.cs" />
+    <Compile Include="Entity\SleSaleProgram.cs" />
+    <Compile Include="Entity\SleSaleProgramDetail.cs" />
+    <Compile Include="Filter\SleStatementRegisterFilter.cs" />
+    <Compile Include="Filter\SleStatementFilter.cs" />
+    <Compile Include="Filter\SleSalesOrdersFilter.cs" />
+    <Compile Include="Filter\SleCampaignSalesOrderFilter.cs" />
+    <Compile Include="Filter\AccSireFilter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9DB54817-0CE7-4799-AA7F-1C6A321A6DE5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

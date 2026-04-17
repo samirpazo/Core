@@ -1,0 +1,36 @@
+[
+  {
+    "Diccionario": [
+      {
+        "title": "Terminos Horarios",
+        "description": "Documentación de los términos usados para Recursos Humanos",
+        "url": "RecursosHumanos/TerminosRRHH.md"
+      },
+      {
+        "title": "Áreas y cargos",
+        "description": "Documentación de Áreas",
+        "url": "RecursosHumanos/Areas.md"
+      },
+      {
+        "title": "Cumpleaños",
+        "description": "Documentación de Job que envía un correo a los empleados que cumplen años",
+        "url": "RecursosHumanos/Birthday.md"
+      },
+      {
+        "title": "Horarios",
+        "description": "Documentación de Horarios",
+        "url": "RecursosHumanos/Horarios.md"
+      },
+      {
+        "title": "Distribucion",
+        "description": "Documentación de Distribución semanal de trabajadores",
+        "url": "RecursosHumanos/Distribution.md"
+      },
+      {
+        "title": "Recalculo de Marcaciones",
+        "description": "Documentación de recalculo de marcaciones por dia",
+        "url": "RecursosHumanos/RecalculateMarking.md"
+      }
+    ]
+  }
+]

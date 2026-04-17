@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Admonition" targetNamespace="http://tempuri.org/Admonition.xsd" xmlns:mstns="http://tempuri.org/Admonition.xsd" xmlns="http://tempuri.org/Admonition.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Admonition" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Admonition" msprop:Generator_UserDSName="Admonition">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Admonition" msprop:Generator_TableClassName="AdmonitionDataTable" msprop:Generator_TableVarName="tableAdmonition" msprop:Generator_TablePropName="_Admonition" msprop:Generator_RowDeletingName="AdmonitionRowDeleting" msprop:Generator_RowChangingName="AdmonitionRowChanging" msprop:Generator_RowEvHandlerName="AdmonitionRowChangeEventHandler" msprop:Generator_RowDeletedName="AdmonitionRowDeleted" msprop:Generator_UserTableName="Admonition" msprop:Generator_RowChangedName="AdmonitionRowChanged" msprop:Generator_RowEvArgName="AdmonitionRowChangeEvent" msprop:Generator_RowClassName="AdmonitionRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="AdmID" msprop:Generator_ColumnVarNameInTable="columnAdmID" msprop:Generator_ColumnPropNameInRow="AdmID" msprop:Generator_ColumnPropNameInTable="AdmIDColumn" msprop:Generator_UserColumnName="AdmID" type="xs:int" minOccurs="0" />
+              <xs:element name="AdmDate" msprop:Generator_ColumnVarNameInTable="columnAdmDate" msprop:Generator_ColumnPropNameInRow="AdmDate" msprop:Generator_ColumnPropNameInTable="AdmDateColumn" msprop:Generator_UserColumnName="AdmDate" type="xs:string" minOccurs="0" />
+              <xs:element name="AdmDocumentNumber" msprop:Generator_ColumnVarNameInTable="columnAdmDocumentNumber" msprop:Generator_ColumnPropNameInRow="AdmDocumentNumber" msprop:Generator_ColumnPropNameInTable="AdmDocumentNumberColumn" msprop:Generator_UserColumnName="AdmDocumentNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeAdmonition" msprop:Generator_ColumnVarNameInTable="columnTypeAdmonition" msprop:Generator_ColumnPropNameInRow="TypeAdmonition" msprop:Generator_ColumnPropNameInTable="TypeAdmonitionColumn" msprop:Generator_UserColumnName="TypeAdmonition" type="xs:byte" minOccurs="0" />
+              <xs:element name="TypeAdmonitionText" msprop:Generator_ColumnVarNameInTable="columnTypeAdmonitionText" msprop:Generator_ColumnPropNameInRow="TypeAdmonitionText" msprop:Generator_ColumnPropNameInTable="TypeAdmonitionTextColumn" msprop:Generator_UserColumnName="TypeAdmonitionText" type="xs:string" minOccurs="0" />
+              <xs:element name="AreName" msprop:Generator_ColumnVarNameInTable="columnAreName" msprop:Generator_ColumnPropNameInRow="AreName" msprop:Generator_ColumnPropNameInTable="AreNameColumn" msprop:Generator_UserColumnName="AreName" type="xs:string" minOccurs="0" />
+              <xs:element name="PrsDocumentNumber" msprop:Generator_ColumnVarNameInTable="columnPrsDocumentNumber" msprop:Generator_ColumnPropNameInRow="PrsDocumentNumber" msprop:Generator_ColumnPropNameInTable="PrsDocumentNumberColumn" msprop:Generator_UserColumnName="PrsDocumentNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="WkrName" msprop:Generator_ColumnVarNameInTable="columnWkrName" msprop:Generator_ColumnPropNameInRow="WkrName" msprop:Generator_ColumnPropNameInTable="WkrNameColumn" msprop:Generator_UserColumnName="WkrName" type="xs:string" minOccurs="0" />
+              <xs:element name="PstName" msprop:Generator_ColumnVarNameInTable="columnPstName" msprop:Generator_ColumnPropNameInRow="PstName" msprop:Generator_ColumnPropNameInTable="PstNameColumn" msprop:Generator_UserColumnName="PstName" type="xs:string" minOccurs="0" />
+              <xs:element name="CmpName" msprop:Generator_ColumnVarNameInTable="columnCmpName" msprop:Generator_ColumnPropNameInRow="CmpName" msprop:Generator_ColumnPropNameInTable="CmpNameColumn" msprop:Generator_UserColumnName="CmpName" type="xs:string" minOccurs="0" />
+              <xs:element name="UsrName" msprop:Generator_ColumnVarNameInTable="columnUsrName" msprop:Generator_ColumnPropNameInRow="UsrName" msprop:Generator_ColumnPropNameInTable="UsrNameColumn" msprop:Generator_UserColumnName="UsrName" type="xs:string" minOccurs="0" />
+              <xs:element name="UsrID" msprop:Generator_ColumnVarNameInTable="columnUsrID" msprop:Generator_ColumnPropNameInRow="UsrID" msprop:Generator_ColumnPropNameInTable="UsrIDColumn" msprop:Generator_UserColumnName="UsrID" type="xs:int" minOccurs="0" />
+              <xs:element name="AdmDateStart" msprop:Generator_ColumnVarNameInTable="columnAdmDateStart" msprop:Generator_ColumnPropNameInRow="AdmDateStart" msprop:Generator_ColumnPropNameInTable="AdmDateStartColumn" msprop:Generator_UserColumnName="AdmDateStart" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="AdmDateFinish" msprop:Generator_ColumnVarNameInTable="columnAdmDateFinish" msprop:Generator_ColumnPropNameInRow="AdmDateFinish" msprop:Generator_ColumnPropNameInTable="AdmDateFinishColumn" msprop:Generator_UserColumnName="AdmDateFinish" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Boss" msprop:Generator_ColumnVarNameInTable="columnBoss" msprop:Generator_ColumnPropNameInRow="Boss" msprop:Generator_ColumnPropNameInTable="BossColumn" msprop:Generator_UserColumnName="Boss" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeDocumentText" msprop:Generator_ColumnVarNameInTable="columnTypeDocumentText" msprop:Generator_ColumnPropNameInRow="TypeDocumentText" msprop:Generator_ColumnPropNameInTable="TypeDocumentTextColumn" msprop:Generator_UserColumnName="TypeDocumentText" type="xs:string" minOccurs="0" />
+              <xs:element name="AdmObservation" msprop:Generator_ColumnVarNameInTable="columnAdmObservation" msprop:Generator_ColumnPropNameInRow="AdmObservation" msprop:Generator_ColumnPropNameInTable="AdmObservationColumn" msprop:Generator_UserColumnName="AdmObservation" type="xs:string" minOccurs="0" />
+              <xs:element name="AdmReason" msprop:Generator_ColumnVarNameInTable="columnAdmReason" msprop:Generator_ColumnPropNameInRow="AdmReason" msprop:Generator_ColumnPropNameInTable="AdmReasonColumn" msprop:Generator_UserColumnName="AdmReason" type="xs:string" minOccurs="0" />
+              <xs:element name="PstPositionBoss" msprop:Generator_ColumnVarNameInTable="columnPstPositionBoss" msprop:Generator_ColumnPropNameInRow="PstPositionBoss" msprop:Generator_ColumnPropNameInTable="PstPositionBossColumn" msprop:Generator_UserColumnName="PstPositionBoss" type="xs:string" minOccurs="0" />
+              <xs:element name="CountDays" msprop:Generator_ColumnVarNameInTable="columnCountDays" msprop:Generator_ColumnPropNameInRow="CountDays" msprop:Generator_ColumnPropNameInTable="CountDaysColumn" msprop:Generator_UserColumnName="CountDays" type="xs:string" minOccurs="0" />
+              <xs:element name="ConsultationDate" msprop:Generator_ColumnVarNameInTable="columnConsultationDate" msprop:Generator_ColumnPropNameInRow="ConsultationDate" msprop:Generator_ColumnPropNameInTable="ConsultationDateColumn" msprop:Generator_UserColumnName="ConsultationDate" type="xs:string" minOccurs="0" />
+              <xs:element name="Comentary" msprop:Generator_ColumnVarNameInTable="columnComentary" msprop:Generator_ColumnPropNameInRow="Comentary" msprop:Generator_ColumnPropNameInTable="ComentaryColumn" msprop:Generator_UserColumnName="Comentary" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

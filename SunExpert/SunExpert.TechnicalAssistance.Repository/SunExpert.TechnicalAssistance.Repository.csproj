@@ -1,0 +1,389 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{85D797C6-E196-4E53-8286-3B47EE680981}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.TechnicalAssistance.Repository</RootNamespace>
+    <AssemblyName>SunExpert.TechnicalAssistance.Repository</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Configuration\TasAdvanceProducerAttachmentConfiguration.cs" />
+    <Compile Include="Configuration\TasAdvanceProducerConfiguration.cs" />
+    <Compile Include="Configuration\TasAdvanceProducerDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasAdvanceProducerFarmLotConfiguration.cs" />
+    <Compile Include="Configuration\TasAgriculturalFarmResponsibleSupervisorConfiguration.cs" />
+    <Compile Include="Configuration\PrfLayetteIncidenceConfiguration.cs" />
+    <Compile Include="Configuration\TasArticleTypeVisitaConfiguration.cs" />
+    <Compile Include="Configuration\TasAsignmentCultiveMaterialConfiguration.cs" />
+    <Compile Include="Configuration\TasAsignmentSuperviceForemaConfiguration.cs" />
+    <Compile Include="Configuration\TasAsignmentSuperviceForemanDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasAssignLicenseVehicleConfiguration.cs" />
+    <Compile Include="Configuration\TasAssistementDriverVehicleConfiguration.cs" />
+    <Compile Include="Configuration\TasConfigurationPriceTransport\TasConfigurationPriceTransportConfiguration.cs" />
+    <Compile Include="Configuration\TasConfigurationPriceTransport\TasTransportPriceRateConfiguration.cs" />
+    <Compile Include="Configuration\TasDocumentSignatureConfiguration.cs" />
+    <Compile Include="Configuration\TasParamTypeMaterialConfiguration.cs" />
+    <Compile Include="Configuration\TasProducerContractConfiguration.cs" />
+    <Compile Include="Configuration\TasCertificationProducerConfiguration.cs" />
+    <Compile Include="Configuration\TasCertificationProducerRequirementConfiguration.cs" />
+    <Compile Include="Configuration\TasCertificationScheduleConfiguration.cs" />
+    <Compile Include="Configuration\TasCommitmentCarrierMaterialConfiguration.cs" />
+    <Compile Include="Configuration\TasConfigurationPriceGroupConfiguration.cs" />
+    <Compile Include="Configuration\TasConfigurationPriceGroupDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasConfigurationVehicleConfiguration.cs" />
+    <Compile Include="Configuration\TasConfigurationPriseConfiguration.cs" />
+    <Compile Include="Configuration\TasFarmLotPlantsConfiguration.cs" />
+    <Compile Include="Configuration\TasReceptionTransferConfiguration.cs" />
+    <Compile Include="Configuration\TasTransportPayment\TasTransportPaymentRecordConfiguration.cs" />
+    <Compile Include="Configuration\TasWeeklyProjectionConfiguration.cs" />
+    <Compile Include="Configuration\TasFarmLotPhoneConfiguration.cs" />
+    <Compile Include="Configuration\TasFarmLotConfiguration.cs" />
+    <Compile Include="Configuration\TasGroupZonConfiguration.cs" />
+    <Compile Include="Configuration\TasHarvestScheduleForemanConfiguration.cs" />
+    <Compile Include="Configuration\TasHarvestMaterialConfiguration.cs" />
+    <Compile Include="Configuration\TasHarvestScheduleConfiguration.cs" />
+    <Compile Include="Configuration\TasInputOutputMaterialDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasListSupplieDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasListSuppliesConfiguration.cs" />
+    <Compile Include="Configuration\TasInputOutputMaterialConfiguration.cs" />
+    <Compile Include="Configuration\TasMarginPriceConfiguration.cs" />
+    <Compile Include="Configuration\TasHarvestScheduleMaterialConfiguration.cs" />
+    <Compile Include="Configuration\TasPaymentCategoryConfiguration.cs" />
+    <Compile Include="Configuration\TasPaymentCategoryDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasPlagueConfiguration.cs" />
+    <Compile Include="Configuration\TasPlagueCultiveConfiguration.cs" />
+    <Compile Include="Configuration\TasProducerBankConfiguration.cs" />
+    <Compile Include="Configuration\TasProgrammingStorage\TasProgrammingStorageMaquilaDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasProgrammingStorage\TasProgrammingStorageMaquilaConfiguration.cs" />
+    <Compile Include="Configuration\TasProgrammingStorage\TasProgrammingStorageMaquila_SaveDirectConfiguration.cs" />
+    <Compile Include="Configuration\TasProgrammingStorage\TasReceptionStorageDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasProjectionsConfiguration.cs" />
+    <Compile Include="Configuration\TasRawMaterialAnalysisConfiguration.cs" />
+    <Compile Include="Configuration\TasRawMaterialAnalysisDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasScheduledPaymentsDataConfiguration.cs" />
+    <Compile Include="Configuration\TasTransferTruckConfiguration.cs" />
+    <Compile Include="Configuration\TasTransportPayment\TasTransportParametersConfiguration.cs" />
+    <Compile Include="Configuration\TasTransportPayment\TasTransportPaymentAditionalConfiguration.cs" />
+    <Compile Include="Configuration\TasTransportPayment\TasTransportPaymentDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasTransportPayment\TasTransportPriceDetailConfiguration_____.cs" />
+    <Compile Include="Configuration\TasTruckTransportCostConfiguration.cs" />
+    <Compile Include="Configuration\TasTypeCertificationConfiguration.cs" />
+    <Compile Include="Configuration\TasTypeCertificationDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasScheduledPaymentsConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasAlertDefinitionConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasSunshineAdvantagesConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitActivityCulturalConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasNegotiationCompaniesConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasOpportunitiesForImprovementConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitsToProducersConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitConfiguration.cs" />
+    <Compile Include="Configuration\TasAgriculturalFarmResponsibleCollectingConfiguration.cs" />
+    <Compile Include="Configuration\TasReceptionSurveillance\TasReceptionSurveillanceTransportConfiguration.cs" />
+    <Compile Include="Configuration\TasWarehouseConfiguration.cs" />
+    <Compile Include="Configuration\TasWarehouseEntranceConfiguration.cs" />
+    <Compile Include="Configuration\TasWarehouseEntranceDetailConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitInstallationEvaluationConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitPerformedActivitiesConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitPerformedApplicationConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitPhytosanitaryEvaluationConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitProductApplicationConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitRecomendationConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitRecomendationHeadConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitRecomendationObsConfiguration.cs" />
+    <Compile Include="Configuration\Visit\TasVisitStagePhenologicalConfiguration.cs" />
+    <Compile Include="Context\ReceptionPlantContext.cs" />
+    <Compile Include="Context\TasAdvanceProducerApprovalContext.cs" />
+    <Compile Include="Context\TasAdvanceProducerContext.cs" />
+    <Compile Include="Context\TasAdvanceProducerDetailContext.cs" />
+    <Compile Include="Context\TasAgriculturalFarmResponsibleSupervisorContext.cs" />
+    <Compile Include="Context\PrfLayetteIncidenceContext.cs" />
+    <Compile Include="Context\TasAlertDefinitionContext.cs" />
+    <Compile Include="Context\TasApprovedProvidersContext.cs" />
+    <Compile Include="Context\TasAssignLicenseVehicleContext.cs" />
+    <Compile Include="Context\TasConfigurationPriceTransportContext.cs" />
+    <Compile Include="Context\TasDocumentSignatureContext.cs" />
+    <Compile Include="Context\TasParamTypeMaterialContext.cs" />
+    <Compile Include="Context\TasProducerContractContext.cs" />
+    <Compile Include="Context\TasFarmLotPlantsContext.cs" />
+    <Compile Include="Context\TasReceptionTransferContext.cs" />
+    <Compile Include="Context\TasReports\TasReportChartContext.cs" />
+    <Compile Include="Context\TasTransportPaymentRecordContext.cs" />
+    <Compile Include="Context\TasTransportPriceRateContext.cs" />
+    <Compile Include="Context\TasWeeklyProjectionContext.cs" />
+    <Compile Include="Context\TasFarmLotPhoneContext.cs" />
+    <Compile Include="Context\TasPaymentSchedulingContext.cs" />
+    <Compile Include="Context\TasCertificationProducerRequirementContext.cs" />
+    <Compile Include="Context\TasCertificationRequirementContext.cs" />
+    <Compile Include="Context\TasConfigurationPriceGroupContext.cs" />
+    <Compile Include="Context\TasDriverEngagementContext.cs" />
+    <Compile Include="Configuration\TasVisitArticleConfiguration.cs" />
+    <Compile Include="Context\TasGroupZonContext.cs" />
+    <Compile Include="Context\TasHarvestScheduleGuideContext.cs" />
+    <Compile Include="Context\TasMarginPriceContext.cs" />
+    <Compile Include="Context\TasPlagueCultiveContext.cs" />
+    <Compile Include="Configuration\TasProducerConfiguration.cs" />
+    <Compile Include="Configuration\TasAgriculturalFarmConfiguration.cs" />
+    <Compile Include="Configuration\TasCertificationsConfiguration.cs" />
+    <Compile Include="Configuration\TasProgrammingStorage\TasProgrammingStorageConfiguration.cs" />
+    <Compile Include="Configuration\TasProgrammingStorage\TasProgrammingStorageDetailConfiguration.cs" />
+    <Compile Include="Configuration\TasProgrammingStorage\TasReceptionStorageConfiguration.cs" />
+    <Compile Include="Configuration\TasReceptionSurveillance\TasReceptionSurveillanceConfiguration.cs" />
+    <Compile Include="Configuration\TasReceptionSurveillance\TasReceptionSurveillanceGangConfiguration.cs" />
+    <Compile Include="Configuration\TasSectorConfiguration.cs" />
+    <Compile Include="Configuration\TasSubSectorConfiguration.cs" />
+    <Compile Include="Configuration\TasSubZoneConfiguration.cs" />
+    <Compile Include="Configuration\TasTechnicalVisitConfiguration.cs" />
+    <Compile Include="Configuration\TasTransportPayment\TasTransportCosteConfiguration.cs" />
+    <Compile Include="Configuration\TasTransportConfiguration.cs" />
+    <Compile Include="Configuration\TasTransportPayment\TasTransportPaymentConfiguration.cs" />
+    <Compile Include="Configuration\TasTransportPayment\TasTransportPriceConfiguration.cs" />
+    <Compile Include="Configuration\TasTransportPayment\TasTransportZonKmConfiguration.cs" />
+    <Compile Include="Configuration\TasVarietyConfiguration.cs" />
+    <Compile Include="Context\ConfigurationPriceContext.cs" />
+    <Compile Include="Context\TasConfigurationVehicleContext.cs" />
+    <Compile Include="Configuration\TasZonConfiguration.cs" />
+    <Compile Include="Context\TasAgriculturalFarmContext.cs" />
+    <Compile Include="Context\TasArticleTypeVisitaContext.cs" />
+    <Compile Include="Context\TasAsignmentCultiveMaterialContext.cs" />
+    <Compile Include="Context\TasAssistementDriverVehicleContext.cs" />
+    <Compile Include="Context\TasCertificationProducerContext.cs" />
+    <Compile Include="Context\TasCertificationScheduleContext.cs" />
+    <Compile Include="Context\TasCertificationsContext.cs" />
+    <Compile Include="Context\TasCrewsAssistanceContext.cs" />
+    <Compile Include="Context\TasHarvestMaterialContext.cs" />
+    <Compile Include="Context\TasGenUbigeeContext.cs" />
+    <Compile Include="Context\TasHarvestScheduleContext.cs" />
+    <Compile Include="Context\TasInputOutputMaterialContext.cs" />
+    <Compile Include="Context\TasInputOutputMaterialDetail.cs" />
+    <Compile Include="Context\TasListSuppliesContext.cs" />
+    <Compile Include="Context\TasPaymentCategoryContext.cs" />
+    <Compile Include="Context\TasPaymentCategoryDetailContext.cs" />
+    <Compile Include="Context\TasPlagueContext.cs" />
+    <Compile Include="Context\TasProducerContext.cs" />
+    <Compile Include="Context\TasProgrammingStorageMaquilaContext.cs" />
+    <Compile Include="Context\TasProgrammingStorageContext.cs" />
+    <Compile Include="Context\TasProjectionsContext.cs" />
+    <Compile Include="Context\TasRawMaterialAnalysisContext.cs" />
+    <Compile Include="Context\TasRawMaterialAnalysisDetailContext.cs" />
+    <Compile Include="Context\TasReceptionSurveillanceContext.cs" />
+    <Compile Include="Context\TasAgriculturalFarmResponsibleCollectingContext.cs" />
+    <Compile Include="Context\TasSecAlertSuppliesNotAllowContext.cs" />
+    <Compile Include="Context\TasSectorContext.cs" />
+    <Compile Include="Context\TasSubSectorContext.cs" />
+    <Compile Include="Context\TasSubZonContext.cs" />
+    <Compile Include="Context\TasTransferTruckContext.cs" />
+    <Compile Include="Context\TasTransportCosteContext.cs" />
+    <Compile Include="Context\TasTransportPriceContext.cs" />
+    <Compile Include="Context\TasTechnicalVisitContext.cs" />
+    <Compile Include="Context\TasTruckTransportCostContext.cs" />
+    <Compile Include="Context\TasTypeCertificationContext.cs" />
+    <Compile Include="Context\TasTypeCertificationDetailContext.cs" />
+    <Compile Include="Context\TasVarietyContext.cs" />
+    <Compile Include="Context\TasWarehouseContext.cs" />
+    <Compile Include="Context\TasWarehouseEntranceContext.cs" />
+    <Compile Include="Context\TasWarehouseEntranceDetailContext.cs" />
+    <Compile Include="Context\TasZonContext.cs" />
+    <Compile Include="Context\TechnicalAssistanceContextFactory.cs" />
+    <Compile Include="Context\TechnicalAssistanceContext.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Repository\PrfLayetteIncidenceRepository.cs" />
+    <Compile Include="Repository\ReceptionPlantRepository.cs" />
+    <Compile Include="Repository\TasAdvanceProducerApprovalRepository.cs" />
+    <Compile Include="Repository\TasAdvanceProducerRepository.cs" />
+    <Compile Include="Repository\TasAgriculturalFarmResponsibleSupervisorRepository.cs" />
+    <Compile Include="Repository\TasAlertDefinitionRepository.cs" />
+    <Compile Include="Repository\TasApprovedProvidersRepository.cs" />
+    <Compile Include="Repository\TasAssignLicenseVehicleRepository.cs" />
+    <Compile Include="Repository\TasAssistementDriverVehicleRepository.cs" />
+    <Compile Include="Repository\TasCertificationProducerRepository.cs" />
+    <Compile Include="Repository\TasConfiguratioPriceTransportRepository.cs" />
+    <Compile Include="Repository\TasDocumentSignatureRepository.cs" />
+    <Compile Include="Repository\TasReceptionTransferRepository.cs" />
+    <Compile Include="Repository\TasReports\TasReportChartRepository.cs" />
+    <Compile Include="Repository\TasParamTypeMaterialRepository.cs" />
+    <Compile Include="Repository\TasTransportPaymentRecordRepository.cs" />
+    <Compile Include="Repository\TasTransportPriceRateRepository.cs" />
+    <Compile Include="Repository\TasWeeklyProjectionRepository.cs" />
+    <Compile Include="Repository\TasPaymentSchedulingRepository.cs" />
+    <Compile Include="Repository\TasCertificationProducerRequirementRepository.cs" />
+    <Compile Include="Repository\TasCertificationRequirement.cs" />
+    <Compile Include="Repository\TasCertificationScheduleRepository.cs" />
+    <Compile Include="Repository\TasConfigurationPriceGroupRepository.cs" />
+    <Compile Include="Repository\TasConfigurationVehicleRepository.cs" />
+    <Compile Include="Repository\TasDriverEngagementRepository.cs" />
+    <Compile Include="Repository\TasFarmLotRepository.cs" />
+    <Compile Include="Repository\TasArticleTypeVisitaRepository.cs" />
+    <Compile Include="Repository\TasCrewsAssistanceRepository.cs" />
+    <Compile Include="Repository\TasGroupZonRepository.cs" />
+    <Compile Include="Repository\TasHarvestMaterialRepository.cs" />
+    <Compile Include="Repository\TasHarvestScheduleGuideRepository.cs" />
+    <Compile Include="Repository\TasInputOutputMaterialDetailRepository.cs" />
+    <Compile Include="Repository\TasInputOutputMaterialRepository.cs" />
+    <Compile Include="Repository\TasListSuppliesRepository.cs" />
+    <Compile Include="Repository\TasPlagueRepository.cs" />
+    <Compile Include="Repository\TasProgrammingStorageMaquilaRepository.cs" />
+    <Compile Include="Repository\TasProgrammingStorageRepository.cs" />
+    <Compile Include="Repository\TasProjectionsRepository.cs" />
+    <Compile Include="Repository\TasRawMaterialAnalysisDetailRepository.cs" />
+    <Compile Include="Repository\TasRawMaterialAnalysisRepository.cs" />
+    <Compile Include="Repository\TasReceptionSurveillanceRepository.cs" />
+    <Compile Include="Repository\TasAgriculturalFarmResponsibleCollectingRepository.cs" />
+    <Compile Include="Repository\TasTransferTruckRepository.cs" />
+    <Compile Include="Repository\TasTransportCosteRepository.cs" />
+    <Compile Include="Repository\TasTransportPriceRepository.cs" />
+    <Compile Include="Repository\TasSectorRepository.cs" />
+    <Compile Include="Repository\TasSubSectorRepository.cs" />
+    <Compile Include="Repository\TasTechinalVisitRepository.cs" />
+    <Compile Include="Repository\TasTruckTransportCostRepository.cs" />
+    <Compile Include="Repository\TasTypeCertificationDetailRepository.cs" />
+    <Compile Include="Repository\TasTypeCertificationRepository.cs" />
+    <Compile Include="Repository\TasWarehouseEntranceDetailRepository.cs" />
+    <Compile Include="Repository\TasWarehouseEntranceRepository.cs" />
+    <Compile Include="Repository\TasWarehouseRepository.cs" />
+    <Compile Include="Repository\TechnicalAssistanceRepository.cs" />
+    <Compile Include="Repository\TechnicalAssistanceRepositoryFactory.cs" />
+    <Compile Include="Context\TasFarmLotContext.cs" />
+    <Compile Include="Context\TasCommitmentCarrierMaterialContext.cs" />
+    <Compile Include="Uow\TechnicalAssistanceUow.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.ConnectionSecurity\SunExpert.Framework.ConnectionSecurity.csproj">
+      <Project>{df938ff8-6014-4fd0-a448-3eff1a746d83}</Project>
+      <Name>SunExpert.Framework.ConnectionSecurity</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataContextInterface\SunExpert.Framework.DataContextInterface.csproj">
+      <Project>{eb47dfef-f3d2-45f4-aa67-81e02a8e6371}</Project>
+      <Name>SunExpert.Framework.DataContextInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataContext\SunExpert.Framework.DataContext.csproj">
+      <Project>{d6dc85d8-8863-4669-8bf9-2861c00cb5e3}</Project>
+      <Name>SunExpert.Framework.DataContext</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{e9f95ca0-c0e2-4471-a0e5-f96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepository\SunExpert.Framework.DataRepository.csproj">
+      <Project>{33f6c536-00b1-4e71-8275-060c22b54b47}</Project>
+      <Name>SunExpert.Framework.DataRepository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6bdf7c41-4cca-43f0-802a-e16caffe56b5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoW\SunExpert.Framework.DataUoW.csproj">
+      <Project>{367e16cd-85bb-49ff-91ad-42aab57a1916}</Project>
+      <Name>SunExpert.Framework.DataUoW</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Enum\SunExpert.Framework.Enum.csproj">
+      <Project>{9bf82477-556b-4704-b6e8-a6fa57d9c788}</Project>
+      <Name>SunExpert.Framework.Enum</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Sql\SunExpert.Framework.Sql.csproj">
+      <Project>{8da27dfe-230c-44c6-8d6f-947614cbce06}</Project>
+      <Name>SunExpert.Framework.Sql</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232C9-7FA8-4452-BEB2-306563EA046D}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9db54817-0ce7-4799-aa7f-1c6a321a6de5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83AE44F1-9ECF-4D75-93FD-A6563CA82E36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.TechnicalAssistance.Domain\SunExpert.TechnicalAssistance.Domain.csproj">
+      <Project>{4bdeb192-702f-4b73-9748-609eec8195fa}</Project>
+      <Name>SunExpert.TechnicalAssistance.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.TechnicalAssistance.RepositoryInterface\SunExpert.TechnicalAssistance.RepositoryInterface.csproj">
+      <Project>{7a5f3851-835e-4ac7-95f0-2d7ddec45d3a}</Project>
+      <Name>SunExpert.TechnicalAssistance.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.TechnicalAssistance.ServiceInterface\SunExpert.TechnicalAssistance.ServiceInterface.csproj">
+      <Project>{4EC046BC-6341-4360-A3CE-45EB4171CCF9}</Project>
+      <Name>SunExpert.TechnicalAssistance.ServiceInterface</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="EntityFramework">
+      <Version>$(EntityFramework)</Version>
+    </PackageReference>
+    <PackageReference Include="EntityFramework.CodeFirstStoreFunctions">
+      <Version>$(CodeFirstStoreFunctions)</Version>
+    </PackageReference>
+    <PackageReference Include="System.Text.Json">
+      <Version>9.0.2</Version>
+    </PackageReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

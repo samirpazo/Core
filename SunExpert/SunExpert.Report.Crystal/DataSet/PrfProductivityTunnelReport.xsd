@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Admonition" targetNamespace="http://tempuri.org/Admonition.xsd" xmlns:mstns="http://tempuri.org/Admonition.xsd" xmlns="http://tempuri.org/Admonition.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Admonition" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Admonition" msprop:Generator_UserDSName="Admonition">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="PrfProductivityTunnelReport" msprop:Generator_TableClassName="PrfProductivityTunnelReportDataTable" msprop:Generator_TableVarName="tablePrfProductivityTunnelReport" msprop:Generator_RowChangedName="PrfProductivityTunnelReportRowChanged" msprop:Generator_TablePropName="PrfProductivityTunnelReport" msprop:Generator_RowDeletingName="PrfProductivityTunnelReportRowDeleting" msprop:Generator_RowChangingName="PrfProductivityTunnelReportRowChanging" msprop:Generator_RowEvHandlerName="PrfProductivityTunnelReportRowChangeEventHandler" msprop:Generator_RowDeletedName="PrfProductivityTunnelReportRowDeleted" msprop:Generator_RowClassName="PrfProductivityTunnelReportRow" msprop:Generator_UserTableName="PrfProductivityTunnelReport" msprop:Generator_RowEvArgName="PrfProductivityTunnelReportRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Fecha_Inicio" msprop:Generator_ColumnVarNameInTable="columnFecha_Inicio" msprop:Generator_ColumnPropNameInRow="Fecha_Inicio" msprop:Generator_ColumnPropNameInTable="Fecha_InicioColumn" msprop:Generator_UserColumnName="Fecha_Inicio" type="xs:int" minOccurs="0" />
+              <xs:element name="Fecha_Fin" msprop:Generator_ColumnVarNameInTable="columnFecha_Fin" msprop:Generator_ColumnPropNameInRow="Fecha_Fin" msprop:Generator_ColumnPropNameInTable="Fecha_FinColumn" msprop:Generator_UserColumnName="Fecha_Fin" type="xs:string" minOccurs="0" />
+              <xs:element name="Tunnel" msprop:Generator_ColumnVarNameInTable="columnTunnel" msprop:Generator_ColumnPropNameInRow="Tunnel" msprop:Generator_ColumnPropNameInTable="TunnelColumn" msprop:Generator_UserColumnName="Tunnel" type="xs:string" minOccurs="0" />
+              <xs:element name="Cantidad_Pallets" msprop:Generator_ColumnVarNameInTable="columnCantidad_Pallets" msprop:Generator_ColumnPropNameInRow="Cantidad_Pallets" msprop:Generator_ColumnPropNameInTable="Cantidad_PalletsColumn" msprop:Generator_UserColumnName="Cantidad_Pallets" type="xs:byte" minOccurs="0" />
+              <xs:element name="Pallets" msprop:Generator_ColumnVarNameInTable="columnPallets" msprop:Generator_ColumnPropNameInRow="Pallets" msprop:Generator_ColumnPropNameInTable="PalletsColumn" msprop:Generator_UserColumnName="Pallets" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

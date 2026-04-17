@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D7EC5B61-2EEF-4DCB-A942-90122925BE5B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.Security.Repository</RootNamespace>
+    <AssemblyName>SunExpert.Security.Repository</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Configuration\HmnAgreementCriticalityConfiguration.cs" />
+    <Compile Include="Configuration\SecApprovalCircuitConfiguration.cs" />
+    <Compile Include="Configuration\SecApprovalLevelsConfiguration.cs" />
+    <Compile Include="Configuration\SecApprovalTermsConfiguration.cs" />
+    <Compile Include="Configuration\SecApprovalTransactionConfiguration.cs" />
+    <Compile Include="Configuration\SecApprovalTriggerConfiguration.cs" />
+    <Compile Include="Configuration\SecDesktopNotificationConfiguration.cs" />
+    <Compile Include="Configuration\SecOptionConfiguration.cs" />
+    <Compile Include="Configuration\SecOptionLevelConfiguration.cs" />
+    <Compile Include="Configuration\SecOptionSpecialPermissionConfiguration.cs" />
+    <Compile Include="Configuration\SecOptionTransactionConfiguration.cs" />
+    <Compile Include="Configuration\SecServiceControlConfiguration.cs" />
+    <Compile Include="Configuration\SecConfigUserConfiguration.cs" />
+    <Compile Include="Configuration\SecSignatureCircuitConfiguration.cs" />
+    <Compile Include="Configuration\SecSignatureCircuitDocumentConfiguration.cs" />
+    <Compile Include="Configuration\SecSignatureCircuitSignerConfiguration.cs" />
+    <Compile Include="Configuration\SecUserSAPConfiguration.cs" />
+    <Compile Include="Configuration\SecUserAuditConfiguration.cs" />
+    <Compile Include="Configuration\SecSAPConfiguration.cs" />
+    <Compile Include="Configuration\SecUserConfiguration.cs" />
+    <Compile Include="Configuration\SecUserOptionAreaConfiguration.cs" />
+    <Compile Include="Configuration\SecUserOptionConfiguration.cs" />
+    <Compile Include="Configuration\SecUserOptionLevelConfiguration.cs" />
+    <Compile Include="Configuration\SecUserOptionPayrollConfiguration.cs" />
+    <Compile Include="Configuration\SecUserOptionSpecialPermissionConfiguration.cs" />
+    <Compile Include="Configuration\SecUserOptionTransactionConfiguration.cs" />
+    <Compile Include="Configuration\SecUtilitiesRegistrationConfiguration.cs" />
+    <Compile Include="Context\SecSignatureCircuitContext.cs" />
+    <Compile Include="Context\GenPersonContext.cs" />
+    <Compile Include="Context\SecApplicationContext.cs" />
+    <Compile Include="Context\SecApprovalCircuitContext.cs" />
+    <Compile Include="Context\SecApprovalLevelsContext.cs" />
+    <Compile Include="Context\SecApprovalTermsContext.cs" />
+    <Compile Include="Context\SecApprovalTransactionContext.cs" />
+    <Compile Include="Context\SecApprovalTriggerContext.cs" />
+    <Compile Include="Context\SecConfigurationUserContext.cs" />
+    <Compile Include="Context\SecDesktopNotificationContext.cs" />
+    <Compile Include="Context\SecOptionContext.cs" />
+    <Compile Include="Context\SecOtherSupportContext.cs" />
+    <Compile Include="Context\SecServiceControlContext.cs" />
+    <Compile Include="Context\SecAlertContext.cs" />
+    <Compile Include="Context\SecurityContext.cs" />
+    <Compile Include="Context\SecurityContextFactory.cs" />
+    <Compile Include="Context\SecSAPContext.cs" />
+    <Compile Include="Context\FacialReconognitionContext.cs" />
+    <Compile Include="Context\SecUserContext.cs" />
+    <Compile Include="Context\SecUserOptionContext.cs" />
+    <Compile Include="Context\UserCriticalContext.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Repository\SecurityRepository.cs" />
+    <Compile Include="Repository\SecurityRepositoryFactory.cs" />
+    <Compile Include="Repository\SecSignatureCircuitRepository.cs" />
+    <Compile Include="UoW\SecurityUoW.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.ConnectionSecurity\SunExpert.Framework.ConnectionSecurity.csproj">
+      <Project>{DF938FF8-6014-4FD0-A448-3EFF1A746D83}</Project>
+      <Name>SunExpert.Framework.ConnectionSecurity</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataContextInterface\SunExpert.Framework.DataContextInterface.csproj">
+      <Project>{EB47DFEF-F3D2-45F4-AA67-81E02A8E6371}</Project>
+      <Name>SunExpert.Framework.DataContextInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataContext\SunExpert.Framework.DataContext.csproj">
+      <Project>{D6DC85D8-8863-4669-8BF9-2861C00CB5E3}</Project>
+      <Name>SunExpert.Framework.DataContext</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepository\SunExpert.Framework.DataRepository.csproj">
+      <Project>{33F6C536-00B1-4E71-8275-060C22B54B47}</Project>
+      <Name>SunExpert.Framework.DataRepository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoW\SunExpert.Framework.DataUoW.csproj">
+      <Project>{367E16CD-85BB-49FF-91AD-42AAB57A1916}</Project>
+      <Name>SunExpert.Framework.DataUoW</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Enum\SunExpert.Framework.Enum.csproj">
+      <Project>{9BF82477-556B-4704-B6E8-A6FA57D9C788}</Project>
+      <Name>SunExpert.Framework.Enum</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Sql\SunExpert.Framework.Sql.csproj">
+      <Project>{8da27dfe-230c-44c6-8d6f-947614cbce06}</Project>
+      <Name>SunExpert.Framework.Sql</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9DB54817-0CE7-4799-AA7F-1C6A321A6DE5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83AE44F1-9ECF-4D75-93FD-A6563CA82E36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.RepositoryInterface\SunExpert.Security.RepositoryInterface.csproj">
+      <Project>{56E0389A-B37E-481C-8FF0-B0B0D76B7F39}</Project>
+      <Name>SunExpert.Security.RepositoryInterface</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="EntityFramework">
+      <Version>$(EntityFramework)</Version>
+    </PackageReference>
+    <PackageReference Include="EntityFramework.CodeFirstStoreFunctions">
+      <Version>$(CodeFirstStoreFunctions)</Version>
+    </PackageReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

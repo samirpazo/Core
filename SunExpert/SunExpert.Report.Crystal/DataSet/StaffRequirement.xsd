@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="StaffRequirement" targetNamespace="http://tempuri.org/StaffRequeriment.xsd" xmlns:mstns="http://tempuri.org/StaffRequeriment.xsd" xmlns="http://tempuri.org/StaffRequeriment.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="StaffRequirement" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="_StaffRequirement" msprop:Generator_UserDSName="StaffRequirement">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="StaffRequirement" msprop:Generator_TableClassName="StaffRequirementDataTable" msprop:Generator_TableVarName="tableStaffRequirement" msprop:Generator_TablePropName="StaffRequirement" msprop:Generator_RowDeletingName="StaffRequirementRowDeleting" msprop:Generator_RowChangingName="StaffRequirementRowChanging" msprop:Generator_RowEvHandlerName="StaffRequirementRowChangeEventHandler" msprop:Generator_RowDeletedName="StaffRequirementRowDeleted" msprop:Generator_UserTableName="StaffRequirement" msprop:Generator_RowChangedName="StaffRequirementRowChanged" msprop:Generator_RowEvArgName="StaffRequirementRowChangeEvent" msprop:Generator_RowClassName="StaffRequirementRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SreID" msprop:Generator_ColumnVarNameInTable="columnSreID" msprop:Generator_ColumnPropNameInRow="SreID" msprop:Generator_ColumnPropNameInTable="SreIDColumn" msprop:Generator_UserColumnName="SreID" type="xs:string" minOccurs="0" />
+              <xs:element name="SreDocumentDate" msprop:Generator_ColumnVarNameInTable="columnSreDocumentDate" msprop:Generator_ColumnPropNameInRow="SreDocumentDate" msprop:Generator_ColumnPropNameInTable="SreDocumentDateColumn" msprop:Generator_UserColumnName="SreDocumentDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="SreRequiredQuantity" msprop:Generator_ColumnVarNameInTable="columnSreRequiredQuantity" msprop:Generator_ColumnPropNameInRow="SreRequiredQuantity" msprop:Generator_ColumnPropNameInTable="SreRequiredQuantityColumn" msprop:Generator_UserColumnName="SreRequiredQuantity" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AreName" msprop:Generator_ColumnVarNameInTable="columnAreName" msprop:Generator_ColumnPropNameInRow="AreName" msprop:Generator_ColumnPropNameInTable="AreNameColumn" msprop:Generator_UserColumnName="AreName" type="xs:string" minOccurs="0" />
+              <xs:element name="CceName" msprop:Generator_ColumnVarNameInTable="columnCceName" msprop:Generator_ColumnPropNameInRow="CceName" msprop:Generator_ColumnPropNameInTable="CceNameColumn" msprop:Generator_UserColumnName="CceName" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeStaffRequirementText" msprop:Generator_ColumnVarNameInTable="columnTypeStaffRequirementText" msprop:Generator_ColumnPropNameInRow="TypeStaffRequirementText" msprop:Generator_ColumnPropNameInTable="TypeStaffRequirementTextColumn" msprop:Generator_UserColumnName="TypeStaffRequirementText" type="xs:string" minOccurs="0" />
+              <xs:element name="SreObservation" msprop:Generator_ColumnVarNameInTable="columnSreObservation" msprop:Generator_ColumnPropNameInRow="SreObservation" msprop:Generator_ColumnPropNameInTable="SreObservationColumn" msprop:Generator_UserColumnName="SreObservation" type="xs:string" minOccurs="0" />
+              <xs:element name="SreDocumentNumber" msprop:Generator_ColumnVarNameInTable="columnSreDocumentNumber" msprop:Generator_ColumnPropNameInRow="SreDocumentNumber" msprop:Generator_ColumnPropNameInTable="SreDocumentNumberColumn" msprop:Generator_UserColumnName="SreDocumentNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeDocumentText" msprop:Generator_ColumnVarNameInTable="columnTypeDocumentText" msprop:Generator_ColumnPropNameInRow="TypeDocumentText" msprop:Generator_ColumnPropNameInTable="TypeDocumentTextColumn" msprop:Generator_UserColumnName="TypeDocumentText" type="xs:string" minOccurs="0" />
+              <xs:element name="PstName" msprop:Generator_ColumnVarNameInTable="columnPstName" msprop:Generator_ColumnPropNameInRow="PstName" msprop:Generator_ColumnPropNameInTable="PstNameColumn" msprop:Generator_UserColumnName="PstName" type="xs:string" minOccurs="0" />
+              <xs:element name="PstSuperiorName" msprop:Generator_ColumnVarNameInTable="columnPstSuperiorName" msprop:Generator_ColumnPropNameInRow="PstSuperiorName" msprop:Generator_ColumnPropNameInTable="PstSuperiorNameColumn" msprop:Generator_UserColumnName="PstSuperiorName" type="xs:string" minOccurs="0" />
+              <xs:element name="SreContractBegin" msprop:Generator_ColumnVarNameInTable="columnSreContractBegin" msprop:Generator_ColumnPropNameInRow="SreContractBegin" msprop:Generator_ColumnPropNameInTable="SreContractBeginColumn" msprop:Generator_UserColumnName="SreContractBegin" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="SreContractEnd" msprop:Generator_ColumnVarNameInTable="columnSreContractEnd" msprop:Generator_ColumnPropNameInRow="SreContractEnd" msprop:Generator_ColumnPropNameInTable="SreContractEndColumn" msprop:Generator_UserColumnName="SreContractEnd" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="SreStatusText" msprop:Generator_ColumnVarNameInTable="columnSreStatusText" msprop:Generator_ColumnPropNameInRow="SreStatusText" msprop:Generator_ColumnPropNameInTable="SreStatusTextColumn" msprop:Generator_UserColumnName="SreStatusText" type="xs:string" minOccurs="0" />
+              <xs:element name="SreToSelectionDate" msprop:Generator_ColumnVarNameInTable="columnSreToSelectionDate" msprop:Generator_ColumnPropNameInRow="SreToSelectionDate" msprop:Generator_ColumnPropNameInTable="SreToSelectionDateColumn" msprop:Generator_UserColumnName="SreToSelectionDate" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PositionFunction" msprop:Generator_TableClassName="PositionFunctionDataTable" msprop:Generator_TableVarName="tablePositionFunction" msprop:Generator_TablePropName="PositionFunction" msprop:Generator_RowDeletingName="PositionFunctionRowDeleting" msprop:Generator_RowChangingName="PositionFunctionRowChanging" msprop:Generator_RowEvHandlerName="PositionFunctionRowChangeEventHandler" msprop:Generator_RowDeletedName="PositionFunctionRowDeleted" msprop:Generator_UserTableName="PositionFunction" msprop:Generator_RowChangedName="PositionFunctionRowChanged" msprop:Generator_RowEvArgName="PositionFunctionRowChangeEvent" msprop:Generator_RowClassName="PositionFunctionRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PfnID" msdata:Caption="IdFuncion" msprop:Generator_ColumnVarNameInTable="columnPfnID" msprop:Generator_ColumnPropNameInRow="PfnID" msprop:Generator_ColumnPropNameInTable="PfnIDColumn" msprop:Generator_UserColumnName="PfnID" type="xs:int" minOccurs="0" />
+              <xs:element name="PfnDescription" msdata:Caption="Funcion" msprop:Generator_ColumnVarNameInTable="columnPfnDescription" msprop:Generator_ColumnPropNameInRow="PfnDescription" msprop:Generator_ColumnPropNameInTable="PfnDescriptionColumn" msprop:Generator_UserColumnName="PfnDescription" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PositionProfile" msprop:Generator_TableClassName="PositionProfileDataTable" msprop:Generator_TableVarName="tablePositionProfile" msprop:Generator_TablePropName="PositionProfile" msprop:Generator_RowDeletingName="PositionProfileRowDeleting" msprop:Generator_RowChangingName="PositionProfileRowChanging" msprop:Generator_RowEvHandlerName="PositionProfileRowChangeEventHandler" msprop:Generator_RowDeletedName="PositionProfileRowDeleted" msprop:Generator_UserTableName="PositionProfile" msprop:Generator_RowChangedName="PositionProfileRowChanged" msprop:Generator_RowEvArgName="PositionProfileRowChangeEvent" msprop:Generator_RowClassName="PositionProfileRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PprID" msdata:Caption="IdRequisito" msprop:Generator_ColumnVarNameInTable="columnPprID" msprop:Generator_ColumnPropNameInRow="PprID" msprop:Generator_ColumnPropNameInTable="PprIDColumn" msprop:Generator_UserColumnName="PprID" type="xs:int" minOccurs="0" />
+              <xs:element name="TypeProfileText" msdata:Caption="RequisitoMinimoTexto" msprop:Generator_ColumnVarNameInTable="columnTypeProfileText" msprop:Generator_ColumnPropNameInRow="TypeProfileText" msprop:Generator_ColumnPropNameInTable="TypeProfileTextColumn" msprop:Generator_UserColumnName="TypeProfileText" type="xs:string" minOccurs="0" />
+              <xs:element name="PprDescription" msdata:Caption="Descripcion" msprop:Generator_ColumnVarNameInTable="columnPprDescription" msprop:Generator_ColumnPropNameInRow="PprDescription" msprop:Generator_ColumnPropNameInTable="PprDescriptionColumn" msprop:Generator_UserColumnName="PprDescription" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

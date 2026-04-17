@@ -1,0 +1,147 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{83AE44F1-9ECF-4D75-93FD-A6563CA82E36}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.Security.Domain</RootNamespace>
+    <AssemblyName>SunExpert.Security.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customize\AcceptanceTokenRequestCE.cs" />
+    <Compile Include="Customize\CtrContractCE.cs" />
+    <Compile Include="Customize\HmnAgreementCriticalityCE.cs" />
+    <Compile Include="Customize\SecAlertCE.cs" />
+    <Compile Include="Customize\SecApplicationCustomerCE.cs" />
+    <Compile Include="Customize\SecApplicationValidateVersionCheck.cs" />
+    <Compile Include="Customize\SecApplicationValidateVersionCheckCE.cs" />
+    <Compile Include="Customize\SecApplicationValidateContractCodeCE.cs" />
+    <Compile Include="Customize\SecApplicationValidateContractCode.cs" />
+    <Compile Include="Customize\SecApplicationCollaboratorRegisterCE.cs" />
+    <Compile Include="Customize\SecApplicationCollaboratorRegister.cs" />
+    <Compile Include="Customize\SecApplicationCollaboratorVerified.cs" />
+    <Compile Include="Customize\SecApplicationCollaboratorCE.cs" />
+    <Compile Include="Customize\SecApprovalCircuitCE.cs" />
+    <Compile Include="Customize\SecApprovalLevelsCE.cs" />
+    <Compile Include="Customize\SecApprovalTermsCE.cs" />
+    <Compile Include="Customize\SecApprovalTransactionCE.cs" />
+    <Compile Include="Customize\SecApprovalTriggerCE.cs" />
+    <Compile Include="Customize\SecDesktopNotificationCE.cs" />
+    <Compile Include="Customize\SecExchangeRateCE.cs" />
+    <Compile Include="Customize\GenAreaCE.cs" />
+    <Compile Include="Customize\SecLoginRequestCE.cs" />
+    <Compile Include="Customize\SecOptionSpecialPermissionCE.cs" />
+    <Compile Include="Customize\SecOptionCE.cs" />
+    <Compile Include="Customize\SecConfigurationUserCE.cs" />
+    <Compile Include="Customize\SecSignatureCircuitCE.cs" />
+    <Compile Include="Customize\SecTransactionCE.cs" />
+    <Compile Include="Customize\FacialReconognitionCE.cs" />
+    <Compile Include="Customize\SecUserListSAPCE.cs" />
+    <Compile Include="Customize\SecUserSunExpertCE.cs" />
+    <Compile Include="Customize\SecUserSAPCE.cs" />
+    <Compile Include="Customize\SecUserCE.cs" />
+    <Compile Include="Customize\GenPersonCE.cs" />
+    <Compile Include="Customize\SecApplicationUserPayrollCE.cs" />
+    <Compile Include="Customize\SecApplicationUserOptionAllowCE.cs" />
+    <Compile Include="Customize\SecApplicationUserCE.cs" />
+    <Compile Include="Customize\SecUserOptionAreaCE.cs" />
+    <Compile Include="Customize\SecUserOptionCE.cs" />
+    <Compile Include="Customize\SecUserOptionLevelCE.cs" />
+    <Compile Include="Customize\SecUserOptionPayrollCE.cs" />
+    <Compile Include="Customize\SecUserOptionSpecialPermissionCE.cs" />
+    <Compile Include="Customize\SecUserOptionTransactionCE.cs" />
+    <Compile Include="Entity\HmnAgreementCriticality.cs" />
+    <Compile Include="Customize\SecUtilitiesRegistrationCE.cs" />
+    <Compile Include="Entity\SecUtilitiesRegistration.cs" />
+    <Compile Include="Entity\SecValidateUtilities.cs" />
+    <Compile Include="Entity\SecApprovalCircuit.cs" />
+    <Compile Include="Entity\SecApprovalLevels.cs" />
+    <Compile Include="Entity\SecApprovalTerms.cs" />
+    <Compile Include="Entity\SecApprovalTransaction.cs" />
+    <Compile Include="Entity\SecApprovalTrigger.cs" />
+    <Compile Include="Entity\SecDesktopNotification.cs" />
+    <Compile Include="Entity\SecOption.cs" />
+    <Compile Include="Entity\SecOptionLevel.cs" />
+    <Compile Include="Entity\SecOptionSpecialPermission.cs" />
+    <Compile Include="Entity\SecOptionTransaction.cs" />
+    <Compile Include="Entity\SecSAP.cs" />
+    <Compile Include="Entity\SecServiceControl.cs" />
+    <Compile Include="Entity\SecApplicationValidateMaintenance.cs" />
+    <Compile Include="Entity\SecSignatureCircuit.cs" />
+    <Compile Include="Entity\SecUser.cs" />
+    <Compile Include="Entity\SecUserAudit.cs" />
+    <Compile Include="Entity\SecConfigurationUser.cs" />
+    <Compile Include="Entity\SecUserOption.cs" />
+    <Compile Include="Entity\SecUserOptionArea.cs" />
+    <Compile Include="Entity\SecUserOptionLevel.cs" />
+    <Compile Include="Entity\SecUserOptionPayroll.cs" />
+    <Compile Include="Entity\SecUserOptionSpecialPermission.cs" />
+    <Compile Include="Entity\SecUserOptionTransaction.cs" />
+    <Compile Include="Entity\SecUserSAP.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

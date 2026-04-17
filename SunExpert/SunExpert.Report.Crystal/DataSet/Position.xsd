@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1" msprop:Generator_UserDSName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="AcademicTraining" msprop:Generator_TableClassName="AcademicTrainingDataTable" msprop:Generator_TableVarName="tableAcademicTraining" msprop:Generator_TablePropName="AcademicTraining" msprop:Generator_RowDeletingName="AcademicTrainingRowDeleting" msprop:Generator_RowChangingName="AcademicTrainingRowChanging" msprop:Generator_RowEvHandlerName="AcademicTrainingRowChangeEventHandler" msprop:Generator_RowDeletedName="AcademicTrainingRowDeleted" msprop:Generator_UserTableName="AcademicTraining" msprop:Generator_RowChangedName="AcademicTrainingRowChanged" msprop:Generator_RowEvArgName="AcademicTrainingRowChangeEvent" msprop:Generator_RowClassName="AcademicTrainingRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TypeProfileText" msprop:Generator_ColumnVarNameInTable="columnTypeProfileText" msprop:Generator_ColumnPropNameInRow="TypeProfileText" msprop:Generator_ColumnPropNameInTable="TypeProfileTextColumn" msprop:Generator_UserColumnName="TypeProfileText" type="xs:string" minOccurs="0" />
+              <xs:element name="PprDescription" msprop:Generator_ColumnVarNameInTable="columnPprDescription" msprop:Generator_ColumnPropNameInRow="PprDescription" msprop:Generator_ColumnPropNameInTable="PprDescriptionColumn" msprop:Generator_UserColumnName="PprDescription" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ComplementaryKnowledge" msprop:Generator_TableClassName="ComplementaryKnowledgeDataTable" msprop:Generator_TableVarName="tableComplementaryKnowledge" msprop:Generator_TablePropName="ComplementaryKnowledge" msprop:Generator_RowDeletingName="ComplementaryKnowledgeRowDeleting" msprop:Generator_RowChangingName="ComplementaryKnowledgeRowChanging" msprop:Generator_RowEvHandlerName="ComplementaryKnowledgeRowChangeEventHandler" msprop:Generator_RowDeletedName="ComplementaryKnowledgeRowDeleted" msprop:Generator_UserTableName="ComplementaryKnowledge" msprop:Generator_RowChangedName="ComplementaryKnowledgeRowChanged" msprop:Generator_RowEvArgName="ComplementaryKnowledgeRowChangeEvent" msprop:Generator_RowClassName="ComplementaryKnowledgeRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TypeProfileText" msprop:Generator_ColumnVarNameInTable="columnTypeProfileText" msprop:Generator_ColumnPropNameInRow="TypeProfileText" msprop:Generator_ColumnPropNameInTable="TypeProfileTextColumn" msprop:Generator_UserColumnName="TypeProfileText" type="xs:string" minOccurs="0" />
+              <xs:element name="PprDescription" msprop:Generator_ColumnVarNameInTable="columnPprDescription" msprop:Generator_ColumnPropNameInRow="PprDescription" msprop:Generator_ColumnPropNameInTable="PprDescriptionColumn" msprop:Generator_UserColumnName="PprDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="one" msprop:Generator_ColumnVarNameInTable="columnone" msprop:Generator_ColumnPropNameInRow="one" msprop:Generator_ColumnPropNameInTable="oneColumn" msprop:Generator_UserColumnName="one" type="xs:string" minOccurs="0" />
+              <xs:element name="two" msprop:Generator_ColumnVarNameInTable="columntwo" msprop:Generator_ColumnPropNameInRow="two" msprop:Generator_ColumnPropNameInTable="twoColumn" msprop:Generator_UserColumnName="two" type="xs:string" minOccurs="0" />
+              <xs:element name="three" msprop:Generator_ColumnVarNameInTable="columnthree" msprop:Generator_ColumnPropNameInRow="three" msprop:Generator_ColumnPropNameInTable="threeColumn" msprop:Generator_UserColumnName="three" type="xs:string" minOccurs="0" />
+              <xs:element name="four" msprop:Generator_ColumnVarNameInTable="columnfour" msprop:Generator_ColumnPropNameInRow="four" msprop:Generator_ColumnPropNameInTable="fourColumn" msprop:Generator_UserColumnName="four" type="xs:string" minOccurs="0" />
+              <xs:element name="PprQualificationValue" msprop:Generator_ColumnVarNameInTable="columnPprQualificationValue" msprop:Generator_ColumnPropNameInRow="PprQualificationValue" msprop:Generator_ColumnPropNameInTable="PprQualificationValueColumn" msprop:Generator_UserColumnName="PprQualificationValue" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Competitions" msprop:Generator_TableClassName="CompetitionsDataTable" msprop:Generator_TableVarName="tableCompetitions" msprop:Generator_TablePropName="Competitions" msprop:Generator_RowDeletingName="CompetitionsRowDeleting" msprop:Generator_RowChangingName="CompetitionsRowChanging" msprop:Generator_RowEvHandlerName="CompetitionsRowChangeEventHandler" msprop:Generator_RowDeletedName="CompetitionsRowDeleted" msprop:Generator_UserTableName="Competitions" msprop:Generator_RowChangedName="CompetitionsRowChanged" msprop:Generator_RowEvArgName="CompetitionsRowChangeEvent" msprop:Generator_RowClassName="CompetitionsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TypeProfileText" msprop:Generator_ColumnVarNameInTable="columnTypeProfileText" msprop:Generator_ColumnPropNameInRow="TypeProfileText" msprop:Generator_ColumnPropNameInTable="TypeProfileTextColumn" msprop:Generator_UserColumnName="TypeProfileText" type="xs:string" minOccurs="0" />
+              <xs:element name="PprDescription" msprop:Generator_ColumnVarNameInTable="columnPprDescription" msprop:Generator_ColumnPropNameInRow="PprDescription" msprop:Generator_ColumnPropNameInTable="PprDescriptionColumn" msprop:Generator_UserColumnName="PprDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="one" msprop:Generator_ColumnVarNameInTable="columnone" msprop:Generator_ColumnPropNameInRow="one" msprop:Generator_ColumnPropNameInTable="oneColumn" msprop:Generator_UserColumnName="one" type="xs:string" minOccurs="0" />
+              <xs:element name="two" msprop:Generator_ColumnVarNameInTable="columntwo" msprop:Generator_ColumnPropNameInRow="two" msprop:Generator_ColumnPropNameInTable="twoColumn" msprop:Generator_UserColumnName="two" type="xs:string" minOccurs="0" />
+              <xs:element name="three" msprop:Generator_ColumnVarNameInTable="columnthree" msprop:Generator_ColumnPropNameInRow="three" msprop:Generator_ColumnPropNameInTable="threeColumn" msprop:Generator_UserColumnName="three" type="xs:string" minOccurs="0" />
+              <xs:element name="four" msprop:Generator_ColumnVarNameInTable="columnfour" msprop:Generator_ColumnPropNameInRow="four" msprop:Generator_ColumnPropNameInTable="fourColumn" msprop:Generator_UserColumnName="four" type="xs:string" minOccurs="0" />
+              <xs:element name="PprQualificationValue" msprop:Generator_ColumnVarNameInTable="columnPprQualificationValue" msprop:Generator_ColumnPropNameInRow="PprQualificationValue" msprop:Generator_ColumnPropNameInTable="PprQualificationValueColumn" msprop:Generator_UserColumnName="PprQualificationValue" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Experience" msprop:Generator_TableClassName="ExperienceDataTable" msprop:Generator_TableVarName="tableExperience" msprop:Generator_TablePropName="Experience" msprop:Generator_RowDeletingName="ExperienceRowDeleting" msprop:Generator_RowChangingName="ExperienceRowChanging" msprop:Generator_RowEvHandlerName="ExperienceRowChangeEventHandler" msprop:Generator_RowDeletedName="ExperienceRowDeleted" msprop:Generator_UserTableName="Experience" msprop:Generator_RowChangedName="ExperienceRowChanged" msprop:Generator_RowEvArgName="ExperienceRowChangeEvent" msprop:Generator_RowClassName="ExperienceRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PprDescription" msprop:Generator_ColumnVarNameInTable="columnPprDescription" msprop:Generator_ColumnPropNameInRow="PprDescription" msprop:Generator_ColumnPropNameInTable="PprDescriptionColumn" msprop:Generator_UserColumnName="PprDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="PprQualificationDescription" msprop:Generator_ColumnVarNameInTable="columnPprQualificationDescription" msprop:Generator_ColumnPropNameInRow="PprQualificationDescription" msprop:Generator_ColumnPropNameInTable="PprQualificationDescriptionColumn" msprop:Generator_UserColumnName="PprQualificationDescription" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PositionCE" msprop:Generator_TableClassName="PositionCEDataTable" msprop:Generator_TableVarName="tablePositionCE" msprop:Generator_TablePropName="PositionCE" msprop:Generator_RowDeletingName="PositionCERowDeleting" msprop:Generator_RowChangingName="PositionCERowChanging" msprop:Generator_RowEvHandlerName="PositionCERowChangeEventHandler" msprop:Generator_RowDeletedName="PositionCERowDeleted" msprop:Generator_UserTableName="PositionCE" msprop:Generator_RowChangedName="PositionCERowChanged" msprop:Generator_RowEvArgName="PositionCERowChangeEvent" msprop:Generator_RowClassName="PositionCERow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PstName" msprop:Generator_ColumnVarNameInTable="columnPstName" msprop:Generator_ColumnPropNameInRow="PstName" msprop:Generator_ColumnPropNameInTable="PstNameColumn" msprop:Generator_UserColumnName="PstName" type="xs:string" minOccurs="0" />
+              <xs:element name="DepartmentText" msprop:Generator_ColumnVarNameInTable="columnDepartmentText" msprop:Generator_ColumnPropNameInRow="DepartmentText" msprop:Generator_ColumnPropNameInTable="DepartmentTextColumn" msprop:Generator_UserColumnName="DepartmentText" type="xs:string" minOccurs="0" />
+              <xs:element name="Area" msprop:Generator_ColumnVarNameInTable="columnArea" msprop:Generator_ColumnPropNameInRow="Area" msprop:Generator_ColumnPropNameInTable="AreaColumn" msprop:Generator_UserColumnName="Area" type="xs:string" minOccurs="0" />
+              <xs:element name="UserReport" msprop:Generator_ColumnVarNameInTable="columnUserReport" msprop:Generator_ColumnPropNameInRow="UserReport" msprop:Generator_ColumnPropNameInTable="UserReportColumn" msprop:Generator_UserColumnName="UserReport" type="xs:string" minOccurs="0" />
+              <xs:element name="Supervise" msprop:Generator_ColumnVarNameInTable="columnSupervise" msprop:Generator_ColumnPropNameInRow="Supervise" msprop:Generator_ColumnPropNameInTable="SuperviseColumn" msprop:Generator_UserColumnName="Supervise" type="xs:string" minOccurs="0" />
+              <xs:element name="PstObjective" msprop:Generator_ColumnVarNameInTable="columnPstObjective" msprop:Generator_ColumnPropNameInRow="PstObjective" msprop:Generator_ColumnPropNameInTable="PstObjectiveColumn" msprop:Generator_UserColumnName="PstObjective" type="xs:string" minOccurs="0" />
+              <xs:element name="PstImagen" msprop:Generator_ColumnVarNameInTable="columnPstImagen" msprop:Generator_ColumnPropNameInRow="PstImagen" msprop:Generator_ColumnPropNameInTable="PstImagenColumn" msprop:Generator_UserColumnName="PstImagen" type="xs:base64Binary" minOccurs="0" />
+              <xs:element name="SecUpdate" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="FunctionPosition" msprop:Generator_TableClassName="FunctionPositionDataTable" msprop:Generator_TableVarName="tableFunctionPosition" msprop:Generator_TablePropName="FunctionPosition" msprop:Generator_RowDeletingName="FunctionPositionRowDeleting" msprop:Generator_RowChangingName="FunctionPositionRowChanging" msprop:Generator_RowEvHandlerName="FunctionPositionRowChangeEventHandler" msprop:Generator_RowDeletedName="FunctionPositionRowDeleted" msprop:Generator_UserTableName="FunctionPosition" msprop:Generator_RowChangedName="FunctionPositionRowChanged" msprop:Generator_RowEvArgName="FunctionPositionRowChangeEvent" msprop:Generator_RowClassName="FunctionPositionRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PfnDescription" msprop:Generator_ColumnVarNameInTable="columnPfnDescription" msprop:Generator_ColumnPropNameInRow="PfnDescription" msprop:Generator_ColumnPropNameInTable="PfnDescriptionColumn" msprop:Generator_UserColumnName="PfnDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="order" msprop:Generator_ColumnVarNameInTable="columnorder" msprop:Generator_ColumnPropNameInRow="order" msprop:Generator_ColumnPropNameInTable="orderColumn" msprop:Generator_UserColumnName="order" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ReportPosition" msprop:Generator_TableClassName="ReportPositionDataTable" msprop:Generator_TableVarName="tableReportPosition" msprop:Generator_TablePropName="ReportPosition" msprop:Generator_RowDeletingName="ReportPositionRowDeleting" msprop:Generator_RowChangingName="ReportPositionRowChanging" msprop:Generator_RowEvHandlerName="ReportPositionRowChangeEventHandler" msprop:Generator_RowDeletedName="ReportPositionRowDeleted" msprop:Generator_UserTableName="ReportPosition" msprop:Generator_RowChangedName="ReportPositionRowChanged" msprop:Generator_RowEvArgName="ReportPositionRowChangeEvent" msprop:Generator_RowClassName="ReportPositionRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Number" msprop:Generator_ColumnVarNameInTable="columnorder" msprop:Generator_ColumnPropNameInRow="order" msprop:Generator_ColumnPropNameInTable="orderColumn" msprop:Generator_UserColumnName="order" type="xs:int" minOccurs="0" />
+              <xs:element name="RppDescription" msprop:Generator_ColumnVarNameInTable="columnRppDescription" msprop:Generator_ColumnPropNameInRow="RppDescription" msprop:Generator_ColumnPropNameInTable="RppDescriptionColumn" msprop:Generator_UserColumnName="RppDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="RppUsers" msprop:Generator_ColumnVarNameInTable="columnPstUsers" msprop:Generator_ColumnPropNameInRow="PstUsers" msprop:Generator_ColumnPropNameInTable="PstUsersColumn" msprop:Generator_UserColumnName="PstUsers" type="xs:string" minOccurs="0" />
+              <xs:element name="PstFrequency" msprop:Generator_ColumnVarNameInTable="columnPstFrequency" msprop:Generator_ColumnPropNameInRow="PstFrequency" msprop:Generator_ColumnPropNameInTable="PstFrequencyColumn" msprop:Generator_UserColumnName="PstFrequency" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Indicator">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IndID" type="xs:string" minOccurs="0" />
+              <xs:element name="IndUnitMeasurementText" type="xs:string" minOccurs="0" />
+              <xs:element name="IndOrientationText" type="xs:string" minOccurs="0" />
+              <xs:element name="IndDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="IndPeriodicityText" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

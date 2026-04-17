@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="OrderPurchase" targetNamespace="http://tempuri.org/OrderPurchase.xsd" xmlns:mstns="http://tempuri.org/OrderPurchase.xsd" xmlns="http://tempuri.org/OrderPurchase.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="OrderPurchase" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="OrderPurchase" msprop:Generator_UserDSName="OrderPurchase">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="FrzDisinfectedPalletSelection" msprop:Generator_TableClassName="FrzDisinfectedPalletSelectionDataTable" msprop:Generator_TableVarName="tableFrzDisinfectedPalletSelection" msprop:Generator_TablePropName="FrzDisinfectedPalletSelection" msprop:Generator_RowDeletingName="FrzDisinfectedPalletSelectionRowDeleting" msprop:Generator_RowChangingName="FrzDisinfectedPalletSelectionRowChanging" msprop:Generator_RowEvHandlerName="FrzDisinfectedPalletSelectionRowChangeEventHandler" msprop:Generator_RowDeletedName="FrzDisinfectedPalletSelectionRowDeleted" msprop:Generator_UserTableName="FrzDisinfectedPalletSelection" msprop:Generator_RowChangedName="FrzDisinfectedPalletSelectionRowChanged" msprop:Generator_RowEvArgName="FrzDisinfectedPalletSelectionRowChangeEvent" msprop:Generator_RowClassName="FrzDisinfectedPalletSelectionRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DssHourDate" msprop:Generator_ColumnVarNameInTable="columnDssHourDate" msprop:Generator_ColumnPropNameInRow="DssHourDate" msprop:Generator_ColumnPropNameInTable="DssHourDateColumn" msprop:Generator_UserColumnName="DssHourDate" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeCultiveName" msprop:Generator_ColumnVarNameInTable="columnTypeCultiveName" msprop:Generator_ColumnPropNameInRow="TypeCultiveName" msprop:Generator_ColumnPropNameInTable="TypeCultiveNameColumn" msprop:Generator_UserColumnName="TypeCultiveName" type="xs:string" minOccurs="0" />
+              <xs:element name="SlsName" msprop:Generator_ColumnVarNameInTable="columnSlsName" msprop:Generator_ColumnPropNameInRow="SlsName" msprop:Generator_ColumnPropNameInTable="SlsNameColumn" msprop:Generator_UserColumnName="SlsName" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="FrzDisinfectedPalletSelectionDetail" msprop:Generator_TableClassName="FrzDisinfectedPalletSelectionDetailDataTable" msprop:Generator_TableVarName="tableFrzDisinfectedPalletSelectionDetail" msprop:Generator_TablePropName="FrzDisinfectedPalletSelectionDetail" msprop:Generator_RowDeletingName="FrzDisinfectedPalletSelectionDetailRowDeleting" msprop:Generator_RowChangingName="FrzDisinfectedPalletSelectionDetailRowChanging" msprop:Generator_RowEvHandlerName="FrzDisinfectedPalletSelectionDetailRowChangeEventHandler" msprop:Generator_RowDeletedName="FrzDisinfectedPalletSelectionDetailRowDeleted" msprop:Generator_UserTableName="FrzDisinfectedPalletSelectionDetail" msprop:Generator_RowChangedName="FrzDisinfectedPalletSelectionDetailRowChanged" msprop:Generator_RowEvArgName="FrzDisinfectedPalletSelectionDetailRowChangeEvent" msprop:Generator_RowClassName="FrzDisinfectedPalletSelectionDetailRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DssHourFormat" msprop:Generator_ColumnVarNameInTable="columnDssHourFormat" msprop:Generator_ColumnPropNameInRow="DssHourFormat" msprop:Generator_ColumnPropNameInTable="DssHourFormatColumn" msprop:Generator_UserColumnName="DssHourFormat" type="xs:string" minOccurs="0" />
+              <xs:element name="LlpQuantityJaba" msprop:Generator_ColumnVarNameInTable="columnLlpQuantityJaba" msprop:Generator_ColumnPropNameInRow="LlpQuantityJaba" msprop:Generator_ColumnPropNameInTable="LlpQuantityJabaColumn" msprop:Generator_UserColumnName="LlpQuantityJaba" type="xs:string" minOccurs="0" />
+              <xs:element name="LotProduction" msprop:Generator_ColumnVarNameInTable="columnLotProduction" msprop:Generator_ColumnPropNameInRow="LotProduction" msprop:Generator_ColumnPropNameInTable="LotProductionColumn" msprop:Generator_UserColumnName="LotProduction" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeDisinfectantName" msprop:Generator_ColumnVarNameInTable="columnTypeDisinfectantName" msprop:Generator_ColumnPropNameInRow="TypeDisinfectantName" msprop:Generator_ColumnPropNameInTable="TypeDisinfectantNameColumn" msprop:Generator_UserColumnName="TypeDisinfectantName" type="xs:string" minOccurs="0" />
+              <xs:element name="DspInitialConcentration" msprop:Generator_ColumnVarNameInTable="columnDspInitialConcentration" msprop:Generator_ColumnPropNameInRow="DspInitialConcentration" msprop:Generator_ColumnPropNameInTable="DspInitialConcentrationColumn" msprop:Generator_UserColumnName="DspInitialConcentration" type="xs:string" minOccurs="0" />
+              <xs:element name="DspRepowering" msprop:Generator_ColumnVarNameInTable="columnDspRepowering" msprop:Generator_ColumnPropNameInRow="DspRepowering" msprop:Generator_ColumnPropNameInTable="DspRepoweringColumn" msprop:Generator_UserColumnName="DspRepowering" type="xs:string" minOccurs="0" />
+              <xs:element name="DspFinalConcentration" msprop:Generator_ColumnVarNameInTable="columnDspFinalConcentration" msprop:Generator_ColumnPropNameInRow="DspFinalConcentration" msprop:Generator_ColumnPropNameInTable="DspFinalConcentrationColumn" msprop:Generator_UserColumnName="DspFinalConcentration" type="xs:string" minOccurs="0" />
+              <xs:element name="DspDiveTime" msprop:Generator_ColumnVarNameInTable="columnDspDiveTime" msprop:Generator_ColumnPropNameInRow="DspDiveTime" msprop:Generator_ColumnPropNameInTable="DspDiveTimeColumn" msprop:Generator_UserColumnName="DspDiveTime" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeWaterLevelName" msprop:Generator_ColumnVarNameInTable="columnTypeWaterLevelName" msprop:Generator_ColumnPropNameInRow="TypeWaterLevelName" msprop:Generator_ColumnPropNameInTable="TypeWaterLevelNameColumn" msprop:Generator_UserColumnName="TypeWaterLevelName" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeCorrelativeActionName" msprop:Generator_ColumnVarNameInTable="columnTypeCorrelativeActionName" msprop:Generator_ColumnPropNameInRow="TypeCorrelativeActionName" msprop:Generator_ColumnPropNameInTable="TypeCorrelativeActionNameColumn" msprop:Generator_UserColumnName="TypeCorrelativeActionName" type="xs:string" minOccurs="0" />
+              <xs:element name="DspObservation" msprop:Generator_ColumnVarNameInTable="columnDspObservation" msprop:Generator_ColumnPropNameInRow="DspObservation" msprop:Generator_ColumnPropNameInTable="DspObservationColumn" msprop:Generator_UserColumnName="DspObservation" type="xs:string" minOccurs="0" />
+              <xs:element name="DdsResponsible" msprop:Generator_ColumnVarNameInTable="columnDdsResponsible" msprop:Generator_ColumnPropNameInRow="DdsResponsible" msprop:Generator_ColumnPropNameInTable="DdsResponsibleColumn" msprop:Generator_UserColumnName="DdsResponsible" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

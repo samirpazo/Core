@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{53E62EF5-60C7-415D-8C1D-52B8ABC4C7EA}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.Utility.Service</RootNamespace>
+    <AssemblyName>SunExpert.Utility.Service</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TltCheckListDetailService.cs" />
+    <Compile Include="TltCheckListService.cs" />
+    <Compile Include="TltCheckListUserService.cs" />
+    <Compile Include="TltTaskConditionService.cs" />
+    <Compile Include="TltTaskProyectPermitService.cs" />
+    <Compile Include="TltTaskProyectService.cs" />
+    <Compile Include="TltTaskProyectTargetService.cs" />
+    <Compile Include="TltTaskService.cs" />
+    <Compile Include="TltTaskUsersService.cs" />
+    <Compile Include="UtilityService.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.DataContextInterface\SunExpert.Framework.DataContextInterface.csproj">
+      <Project>{eb47dfef-f3d2-45f4-aa67-81e02a8e6371}</Project>
+      <Name>SunExpert.Framework.DataContextInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataContext\SunExpert.Framework.DataContext.csproj">
+      <Project>{d6dc85d8-8863-4669-8bf9-2861c00cb5e3}</Project>
+      <Name>SunExpert.Framework.DataContext</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{e9f95ca0-c0e2-4471-a0e5-f96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepository\SunExpert.Framework.DataRepository.csproj">
+      <Project>{33f6c536-00b1-4e71-8275-060c22b54b47}</Project>
+      <Name>SunExpert.Framework.DataRepository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6bdf7c41-4cca-43f0-802a-e16caffe56b5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoW\SunExpert.Framework.DataUoW.csproj">
+      <Project>{367e16cd-85bb-49ff-91ad-42aab57a1916}</Project>
+      <Name>SunExpert.Framework.DataUoW</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9db54817-0ce7-4799-aa7f-1c6a321a6de5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Logger\SunExpert.Logger.csproj">
+      <Project>{dd5eac4f-dbf5-425d-a2f5-842e951c64a3}</Project>
+      <Name>SunExpert.Logger</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83ae44f1-9ecf-4d75-93fd-a6563ca82e36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Utility.Domain\SunExpert.Utility.Domain.csproj">
+      <Project>{c44515dc-762e-42d9-990c-ce2cba414fa0}</Project>
+      <Name>SunExpert.Utility.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Utility.RepositoryInterface\SunExpert.Utility.RepositoryInterface.csproj">
+      <Project>{56a02e99-fe53-4383-98a9-e7db83392359}</Project>
+      <Name>SunExpert.Utility.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Utility.Repository\SunExpert.Utility.Repository.csproj">
+      <Project>{533176c7-b446-4a17-a125-8a6d642cb2b7}</Project>
+      <Name>SunExpert.Utility.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Utility.ServiceInterface\SunExpert.Utility.ServiceInterface.csproj">
+      <Project>{d1b886e6-6451-414a-a6ea-d78e49b65d3d}</Project>
+      <Name>SunExpert.Utility.ServiceInterface</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

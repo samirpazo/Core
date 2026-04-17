@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Admonition" targetNamespace="http://tempuri.org/Admonition.xsd" xmlns:mstns="http://tempuri.org/Admonition.xsd" xmlns="http://tempuri.org/Admonition.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Admonition" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Admonition" msprop:Generator_UserDSName="Admonition">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ShippingInstruction">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="EspID" type="xs:string" minOccurs="0" />
+              <xs:element name="DocEntry" type="xs:string" minOccurs="0" />
+              <xs:element name="EspBusNameExporter" type="xs:string" minOccurs="0" />
+              <xs:element name="EspShippingDate" type="xs:string" minOccurs="0" />
+              <xs:element name="EspAddressClient" type="xs:string" minOccurs="0" />
+              <xs:element name="EspAddressExporter" type="xs:string" minOccurs="0" />
+              <xs:element name="EspTelfNumberExport" type="xs:string" minOccurs="0" />
+              <xs:element name="EspTelfNumberClient" type="xs:string" minOccurs="0" />
+              <xs:element name="DocNum" type="xs:string" minOccurs="0" />
+              <xs:element name="EspPortLoading" type="xs:string" minOccurs="0" />
+              <xs:element name="EspFinalDestination" type="xs:string" minOccurs="0" />
+              <xs:element name="EspContacExport" type="xs:string" minOccurs="0" />
+              <xs:element name="EspPortShipment" type="xs:string" minOccurs="0" />
+              <xs:element name="EspRucExport" type="xs:string" minOccurs="0" />
+              <xs:element name="EspPoClient" type="xs:string" minOccurs="0" />
+              <xs:element name="EspFreightCondition" type="xs:string" minOccurs="0" />
+              <xs:element name="EspPaymentMethod" type="xs:string" minOccurs="0" />
+              <xs:element name="EspBankingEntity" type="xs:string" minOccurs="0" />
+              <xs:element name="EspConsigneeVatTax" type="xs:string" minOccurs="0" />
+              <xs:element name="EspTelNumConsignee" type="xs:string" minOccurs="0" />
+              <xs:element name="EspContConsignee" type="xs:string" minOccurs="0" />
+              <xs:element name="EspEmailConsignee" type="xs:string" minOccurs="0" />
+              <xs:element name="EspEntryTerminal" type="xs:string" minOccurs="0" />
+              <xs:element name="EspUbigeoNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="EspProductUse" type="xs:string" minOccurs="0" />
+              <xs:element name="EspDrawBack" type="xs:string" minOccurs="0" />
+              <xs:element name="EspIssue" type="xs:string" minOccurs="0" />
+              <xs:element name="EspHourLoad" type="xs:string" minOccurs="0" />
+              <xs:element name="ConsigneeCompanyName" type="xs:string" minOccurs="0" />
+              <xs:element name="ConsigneeAddress" type="xs:string" minOccurs="0" />
+              <xs:element name="consigneeCountry" type="xs:string" minOccurs="0" />
+              <xs:element name="typeShipment" type="xs:string" minOccurs="0" />
+              <xs:element name="typeCurrency" type="xs:string" minOccurs="0" />
+              <xs:element name="DepartureDate" type="xs:string" minOccurs="0" />
+              <xs:element name="NumberBooking" type="xs:string" minOccurs="0" />
+              <xs:element name="ShippingLine" type="xs:string" minOccurs="0" />
+              <xs:element name="DepartureShip" type="xs:string" minOccurs="0" />
+              <xs:element name="FlightNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="netWeight" type="xs:string" minOccurs="0" />
+              <xs:element name="grossWeight" type="xs:string" minOccurs="0" />
+              <xs:element name="UploadDate" type="xs:string" minOccurs="0" />
+              <xs:element name="LoadingPlace" type="xs:string" minOccurs="0" />
+              <xs:element name="varietyName" type="xs:string" minOccurs="0" />
+              <xs:element name="customerName" type="xs:string" minOccurs="0" />
+              <xs:element name="PortDestiny" type="xs:string" minOccurs="0" />
+              <xs:element name="losgisticOperator" type="xs:string" minOccurs="0" />
+              <xs:element name="numberBoxes" type="xs:string" minOccurs="0" />
+              <xs:element name="CreditDays" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

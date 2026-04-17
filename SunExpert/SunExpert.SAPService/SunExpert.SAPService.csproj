@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Platforms>AnyCPU;x86</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.2" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="9.0.2" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Logistics.Domain\SunExpert.Logistics.Domain.csproj" />
+    <ProjectReference Include="..\SunExpert.Logistics.RepositoryInterface\SunExpert.Logistics.RepositoryInterface.csproj" />
+    <ProjectReference Include="..\SunExpert.Logistics.Repository\SunExpert.Logistics.Repository.csproj" />
+    <ProjectReference Include="..\SunExpert.Logistics.ServiceInterface\SunExpert.Logistics.ServiceInterface.csproj" />
+    <ProjectReference Include="..\SunExpert.Logistics.Service\SunExpert.Logistics.Service.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Interop.SAPbobsCOM">
+      <HintPath>Interop.SAPbobsCOM.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="libs\Interop.SAPbobsCOM.dll">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

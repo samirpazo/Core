@@ -1,0 +1,19 @@
+﻿namespace SunExpert.TechnicalAssistance.Domain
+{
+    public class TasTransportParameters
+    {
+        public int TspID { get; set; }
+        public byte TypeCultive { get; set; }
+        public byte TypeCoste { get; set; }
+        public byte TypeTransportParam { get; set; }
+        public byte? TypeValue { get; set; }
+        public string TspName { get; set; }
+        public string TspDescription { get; set; }
+        public int? TspValue { get; set; }
+        public byte TspSort { get; set; }
+        public bool TspCalculate { get; set; }
+        public bool TspCalculateAditional { get; set; }
+        public byte SecStatus { get; set; }
+        public int UsrCreateID { get; set; }
+    }
+}

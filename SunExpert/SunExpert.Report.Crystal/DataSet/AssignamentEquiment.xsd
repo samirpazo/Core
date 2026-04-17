@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1" msprop:Generator_UserDSName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="AssignamentEquipment" msprop:Generator_TableClassName="AssignamentEquipmentDataTable" msprop:Generator_TableVarName="tableAssignamentEquipment" msprop:Generator_TablePropName="AssignamentEquipment" msprop:Generator_RowDeletingName="AssignamentEquipmentRowDeleting" msprop:Generator_RowChangingName="AssignamentEquipmentRowChanging" msprop:Generator_RowEvHandlerName="AssignamentEquipmentRowChangeEventHandler" msprop:Generator_RowDeletedName="AssignamentEquipmentRowDeleted" msprop:Generator_UserTableName="AssignamentEquipment" msprop:Generator_RowChangedName="AssignamentEquipmentRowChanged" msprop:Generator_RowEvArgName="AssignamentEquipmentRowChangeEvent" msprop:Generator_RowClassName="AssignamentEquipmentRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PrsDocumentNumberCreate" msprop:Generator_ColumnVarNameInTable="columnPrsDocumentNumberCreate" msprop:Generator_ColumnPropNameInRow="PrsDocumentNumberCreate" msprop:Generator_ColumnPropNameInTable="PrsDocumentNumberCreateColumn" msprop:Generator_UserColumnName="PrsDocumentNumberCreate" type="xs:string" minOccurs="0" />
+              <xs:element name="PrsDocumentNumber" msprop:Generator_ColumnVarNameInTable="columnPrsDocumentNumber" msprop:Generator_ColumnPropNameInRow="PrsDocumentNumber" msprop:Generator_ColumnPropNameInTable="PrsDocumentNumberColumn" msprop:Generator_UserColumnName="PrsDocumentNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="NtpFullName" msprop:Generator_ColumnVarNameInTable="columnNtpFullName" msprop:Generator_ColumnPropNameInRow="NtpFullName" msprop:Generator_ColumnPropNameInTable="NtpFullNameColumn" msprop:Generator_UserColumnName="NtpFullName" type="xs:string" minOccurs="0" />
+              <xs:element name="NtpFullNameCreate" msprop:Generator_ColumnVarNameInTable="columnNtpFullNameCreate" msprop:Generator_ColumnPropNameInRow="NtpFullNameCreate" msprop:Generator_ColumnPropNameInTable="NtpFullNameCreateColumn" msprop:Generator_UserColumnName="NtpFullNameCreate" type="xs:string" minOccurs="0" />
+              <xs:element name="AsgBeginDate" msprop:Generator_ColumnVarNameInTable="columnAsgBeginDate" msprop:Generator_ColumnPropNameInRow="AsgBeginDate" msprop:Generator_ColumnPropNameInTable="AsgBeginDateColumn" msprop:Generator_UserColumnName="AsgBeginDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="AsgObservationReceived" msprop:Generator_ColumnVarNameInTable="columnAsgObservationReceived" msprop:Generator_ColumnPropNameInRow="AsgObservationReceived" msprop:Generator_ColumnPropNameInTable="AsgObservationReceivedColumn" msprop:Generator_UserColumnName="AsgObservationReceived" type="xs:string" minOccurs="0" />
+              <xs:element name="AsgObservationDelivered" msprop:Generator_ColumnVarNameInTable="columnAsgObservationDelivered" msprop:Generator_ColumnPropNameInRow="AsgObservationDelivered" msprop:Generator_ColumnPropNameInTable="AsgObservationDeliveredColumn" msprop:Generator_UserColumnName="AsgObservationDelivered" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

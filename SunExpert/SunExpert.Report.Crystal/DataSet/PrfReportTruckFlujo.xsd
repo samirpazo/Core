@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Admonition" targetNamespace="http://tempuri.org/Admonition.xsd" xmlns:mstns="http://tempuri.org/Admonition.xsd" xmlns="http://tempuri.org/Admonition.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Admonition" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Admonition" msprop:Generator_UserDSName="Admonition">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ReportTruckFlow" msprop:Generator_TableClassName="ReportTruckFlowDataTable" msprop:Generator_TableVarName="tableReportTruckFlow" msprop:Generator_RowChangedName="ReportTruckFlowRowChanged" msprop:Generator_TablePropName="ReportTruckFlow" msprop:Generator_RowDeletingName="ReportTruckFlowRowDeleting" msprop:Generator_RowChangingName="ReportTruckFlowRowChanging" msprop:Generator_RowEvHandlerName="ReportTruckFlowRowChangeEventHandler" msprop:Generator_RowDeletedName="ReportTruckFlowRowDeleted" msprop:Generator_RowClassName="ReportTruckFlowRow" msprop:Generator_UserTableName="ReportTruckFlow" msprop:Generator_RowEvArgName="ReportTruckFlowRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Num_Guia" msprop:Generator_ColumnVarNameInTable="columnNum_Guia" msprop:Generator_ColumnPropNameInRow="Num_Guia" msprop:Generator_ColumnPropNameInTable="Num_GuiaColumn" msprop:Generator_UserColumnName="Num_Guia" type="xs:int" minOccurs="0" />
+              <xs:element name="Hora_Inicio_Descarga" msprop:Generator_ColumnVarNameInTable="columnHora_Inicio_Descarga" msprop:Generator_ColumnPropNameInRow="Hora_Inicio_Descarga" msprop:Generator_ColumnPropNameInTable="Hora_Inicio_DescargaColumn" msprop:Generator_UserColumnName="Hora_Inicio_Descarga" type="xs:string" minOccurs="0" />
+              <xs:element name="Hora_Fin_Descarga" msprop:Generator_ColumnVarNameInTable="columnHora_Fin_Descarga" msprop:Generator_ColumnPropNameInRow="Hora_Fin_Descarga" msprop:Generator_ColumnPropNameInTable="Hora_Fin_DescargaColumn" msprop:Generator_UserColumnName="Hora_Fin_Descarga" type="xs:string" minOccurs="0" />
+              <xs:element name="Cantidad_Trabajadores" msprop:Generator_ColumnVarNameInTable="columnCantidad_Trabajadores" msprop:Generator_ColumnPropNameInRow="Cantidad_Trabajadores" msprop:Generator_ColumnPropNameInTable="Cantidad_TrabajadoresColumn" msprop:Generator_UserColumnName="Cantidad_Trabajadores" type="xs:byte" minOccurs="0" />
+              <xs:element name="Cantidad_Jabas" msprop:Generator_ColumnVarNameInTable="columnCantidad_Jabas" msprop:Generator_ColumnPropNameInRow="Cantidad_Jabas" msprop:Generator_ColumnPropNameInTable="Cantidad_JabasColumn" msprop:Generator_UserColumnName="Cantidad_Jabas" type="xs:string" minOccurs="0" />
+              <xs:element name="Cuadrilla" msprop:Generator_ColumnVarNameInTable="columnCuadrilla" msprop:Generator_ColumnPropNameInRow="Cuadrilla" msprop:Generator_ColumnPropNameInTable="CuadrillaColumn" msprop:Generator_UserColumnName="Cuadrilla" type="xs:string" minOccurs="0" />
+              <xs:element name="Placa" msprop:Generator_ColumnVarNameInTable="columnPlaca" msprop:Generator_ColumnPropNameInRow="Placa" msprop:Generator_ColumnPropNameInTable="PlacaColumn" msprop:Generator_UserColumnName="Placa" type="xs:string" minOccurs="0" />
+              <xs:element name="Puerta_Descarga" msprop:Generator_ColumnVarNameInTable="columnPuerta_Descarga" msprop:Generator_ColumnPropNameInRow="Puerta_Descarga" msprop:Generator_ColumnPropNameInTable="Puerta_DescargaColumn" msprop:Generator_UserColumnName="Puerta_Descarga" type="xs:string" minOccurs="0" />
+              <xs:element name="Kilos_Descargados" msprop:Generator_ColumnVarNameInTable="columnKilos_Descargados" msprop:Generator_ColumnPropNameInRow="Kilos_Descargados" msprop:Generator_ColumnPropNameInTable="Kilos_DescargadosColumn" msprop:Generator_UserColumnName="Kilos_Descargados" type="xs:string" minOccurs="0" />
+              <xs:element name="Kilos_Hombre" msprop:Generator_ColumnVarNameInTable="columnKilos_Hombre" msprop:Generator_ColumnPropNameInRow="Kilos_Hombre" msprop:Generator_ColumnPropNameInTable="Kilos_HombreColumn" msprop:Generator_UserColumnName="Kilos_Hombre" type="xs:int" minOccurs="0" />
+              <xs:element name="TypeTurn" msprop:Generator_ColumnVarNameInTable="columnTypeTurn" msprop:Generator_ColumnPropNameInRow="TypeTurn" msprop:Generator_ColumnPropNameInTable="TypeTurnColumn" msprop:Generator_UserColumnName="TypeTurn" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeTurnName" msprop:Generator_ColumnVarNameInTable="columnTypeTurnName" msprop:Generator_ColumnPropNameInRow="TypeTurnName" msprop:Generator_ColumnPropNameInTable="TypeTurnNameColumn" msprop:Generator_UserColumnName="TypeTurnName" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

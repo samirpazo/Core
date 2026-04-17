@@ -1,0 +1,6 @@
+@SunExpert.SAPService_HostAddress = http://localhost:5269
+
+GET {{SunExpert.SAPService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

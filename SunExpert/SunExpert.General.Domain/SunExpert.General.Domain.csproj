@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{907232C9-7FA8-4452-BEB2-306563EA046D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.General.Domain</RootNamespace>
+    <AssemblyName>SunExpert.General.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customize\ExcelExportRequest.cs" />
+    <Compile Include="Customize\GenCampaignDatesCE.cs" />
+    <Compile Include="Customize\GenSmsCE.cs" />
+    <Compile Include="Customize\GenEmailCE.cs" />
+    <Compile Include="Customize\GenObjectAliasCE.cs" />
+    <Compile Include="Customize\GenPaymentSlipsUpdate.cs" />
+    <Compile Include="Customize\GenPaymentSlipsCE.cs" />
+    <Compile Include="Customize\GenPersonListCE.cs" />
+    <Compile Include="Customize\GenPositionCriticCE.cs" />
+    <Compile Include="Customize\GenPositionPrintPackageCE.cs" />
+    <Compile Include="Customize\GenPositionProfileAllCE.cs" />
+    <Compile Include="Customize\GenPositionTrainingsCE.cs" />
+    <Compile Include="Customize\GenServiceResponsabilityCE.cs" />
+    <Compile Include="Customize\GenAreaCE.cs" />
+    <Compile Include="Customize\GenCampaignAreaCE.cs" />
+    <Compile Include="Customize\GenCampaignCE.cs" />
+    <Compile Include="Customize\GenCompanyCE.cs" />
+    <Compile Include="Customize\GenDefinitionCE.cs" />
+    <Compile Include="Customize\GenDefinitionDetailCE.cs" />
+    <Compile Include="Customize\GenGenericFieldsCE.cs" />
+    <Compile Include="Customize\GenGenericTypeCE.cs" />
+    <Compile Include="Customize\GenGenericTypeFilterCE.cs" />
+    <Compile Include="Customize\GenJuridicPersonCE.cs" />
+    <Compile Include="Customize\GenLaborRegimeCE.cs" />
+    <Compile Include="Customize\GenLevelApprovalCE.cs" />
+    <Compile Include="Customize\GenLevelApprovalPositionCE.cs" />
+    <Compile Include="Customize\GenNaturalPersonDriverCE.cs" />
+    <Compile Include="Customize\GenNaturalPersonCE.cs" />
+    <Compile Include="Customize\GenNumerationDocumentCE.cs" />
+    <Compile Include="Customize\GenParameterCE.cs" />
+    <Compile Include="Customize\GenPersonAddressCE.cs" />
+    <Compile Include="Customize\GenPersonCE.cs" />
+    <Compile Include="Customize\GenPersonEmailCE.cs" />
+    <Compile Include="Customize\GenPersonTelephoneCE.cs" />
+    <Compile Include="Customize\GenPersonVisitCE.cs" />
+    <Compile Include="Customize\GenPersonZonCE.cs" />
+    <Compile Include="Customize\GenPositionBackgroundCE.cs" />
+    <Compile Include="Customize\GenPositionCE.cs" />
+    <Compile Include="Customize\GenPositionFunctionCE.cs" />
+    <Compile Include="Customize\GenPositionFunctionRecordCE.cs" />
+    <Compile Include="Customize\GenPositionIndicatorCE.cs" />
+    <Compile Include="Customize\GenPositionIndicatorRecordCE.cs" />
+    <Compile Include="Customize\GenPositionObservationCE.cs" />
+    <Compile Include="Customize\GenPositionProfileCE.cs" />
+    <Compile Include="Customize\GenPositionProfileRecordCE.cs" />
+    <Compile Include="Customize\GenPositionReportCE.cs" />
+    <Compile Include="Customize\GenPositionReportRecordCE.cs" />
+    <Compile Include="Customize\GenPositionWorkingConditionCE.cs" />
+    <Compile Include="Customize\GenProfessionCE.cs" />
+    <Compile Include="Customize\GenPropertySettingsCE.cs" />
+    <Compile Include="Customize\GenPurchaseCE.cs" />
+    <Compile Include="Customize\GenSendMessageCE.cs" />
+    <Compile Include="Customize\GenSunarpCE.cs" />
+    <Compile Include="Customize\GenSunatCE.cs" />
+    <Compile Include="Customize\GenSystemCE.cs" />
+    <Compile Include="Customize\GenSystemComponentCE.cs" />
+    <Compile Include="Customize\GenWhatsAppTemplateSendCE.cs" />
+    <Compile Include="Customize\GenZoneCompanyCE.cs" />
+    <Compile Include="Entity\GenObjectAlias.cs" />
+    <Compile Include="Entity\GenPushNotificationsCollaborator.cs" />
+    <Compile Include="Entity\GenToken.cs" />
+    <Compile Include="Entity\PushNotification.cs" />
+    <Compile Include="Entity\GenScrud.cs" />
+    <Compile Include="Entity\GenParameterPermissionUser.cs" />
+    <Compile Include="Entity\GenPositionTrainings.cs" />
+    <Compile Include="Entity\GenServiceResponsability.cs" />
+    <Compile Include="Entity\GenArea.cs" />
+    <Compile Include="Entity\GenCampaign.cs" />
+    <Compile Include="Entity\GenCampaignArea.cs" />
+    <Compile Include="Entity\GenCompany.cs" />
+    <Compile Include="Entity\GenDefinition.cs" />
+    <Compile Include="Entity\GenDefinitionDetail.cs" />
+    <Compile Include="Entity\GenDefinitionGroup.cs" />
+    <Compile Include="Entity\GenDefinitionGroupDetail.cs" />
+    <Compile Include="Entity\GenJuridicPerson.cs" />
+    <Compile Include="Entity\GenLevelApproval.cs" />
+    <Compile Include="Entity\GenLevelApprovalPosition.cs" />
+    <Compile Include="Entity\GenNaturalPerson.cs" />
+    <Compile Include="Entity\GenNaturalPersonDriver.cs" />
+    <Compile Include="Entity\GenNaturalPersonFingerprint.cs" />
+    <Compile Include="Entity\GenNumeration.cs" />
+    <Compile Include="Entity\GenNumerationDocument.cs" />
+    <Compile Include="Entity\GenParameter.cs" />
+    <Compile Include="Entity\GenPerson.cs" />
+    <Compile Include="Entity\GenPersonAddress.cs" />
+    <Compile Include="Entity\GenPersonEmail.cs" />
+    <Compile Include="Entity\GenPersonSubZon.cs" />
+    <Compile Include="Entity\GenPersonTelephone.cs" />
+    <Compile Include="Entity\GenPersonVisit.cs" />
+    <Compile Include="Entity\GenPersonZon.cs" />
+    <Compile Include="Entity\GenPosition.cs" />
+    <Compile Include="Entity\GenPositionBackground.cs" />
+    <Compile Include="Entity\GenPositionFunction.cs" />
+    <Compile Include="Entity\GenPositionFunctionRecord.cs" />
+    <Compile Include="Entity\GenPositionIndicator.cs" />
+    <Compile Include="Entity\GenPositionIndicatorRecord.cs" />
+    <Compile Include="Entity\GenPositionObservation.cs" />
+    <Compile Include="Entity\GenPositionProfile.cs" />
+    <Compile Include="Entity\GenPositionProfileRecord.cs" />
+    <Compile Include="Entity\GenPositionReport.cs" />
+    <Compile Include="Entity\GenPositionReportRecord.cs" />
+    <Compile Include="Entity\GenPositionWorkingCondition.cs" />
+    <Compile Include="Entity\GenProfession.cs" />
+    <Compile Include="Entity\GenPropertySettings.cs" />
+    <Compile Include="Entity\GenPurchase.cs" />
+    <Compile Include="Entity\GenSystem.cs" />
+    <Compile Include="Entity\GenSystemComponent.cs" />
+    <Compile Include="Entity\GenWhatsApp.cs" />
+    <Compile Include="Entity\GenZoneCompany.cs" />
+    <Compile Include="Filter\GenScrudFilter.cs" />
+    <Compile Include="Filter\GenServiceResponsabilityFilter.cs" />
+    <Compile Include="Filter\GenAreaFilter.cs" />
+    <Compile Include="Filter\GenCampaignAreaFilter.cs" />
+    <Compile Include="Filter\GenParameterFilter.cs" />
+    <Compile Include="Filter\GenPersonVisitFilter.cs" />
+    <Compile Include="Filter\GenPositionObservationFilter.cs" />
+    <Compile Include="Filter\GenProfessionFilter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Helper.Domain\SunExpert.Helper.Domain.csproj">
+      <Project>{5E07F6BA-7021-47D8-A530-64CC564E28E0}</Project>
+      <Name>SunExpert.Helper.Domain</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

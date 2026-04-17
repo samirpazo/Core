@@ -1,0 +1,435 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4BDEB192-702F-4B73-9748-609EEC8195FA}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.TechnicalAssistance.Domain</RootNamespace>
+    <AssemblyName>SunExpert.TechnicalAssistance.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.9.0.2\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="NCalc, Version=1.3.8.0, Culture=neutral, PublicKeyToken=973cde3f1cafed03, processorArchitecture=MSIL">
+      <HintPath>..\packages\ncalc.1.3.8\lib\NCalc.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.1\System.ComponentModel.DataAnnotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.IO.Pipelines, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.9.0.2\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.1\System.Runtime.Serialization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.1\System.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.9.0.2\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=9.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.9.0.2\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customize\ApprovalTransactionListStatusCE.cs" />
+    <Compile Include="Customize\ConfigurationVehicle\TasVehicleCE.cs" />
+    <Compile Include="Customize\LgsReferralGuideCE.cs" />
+    <Compile Include="Customize\SimpleGeoWktCE.cs" />
+    <Compile Include="Customize\TasAdvanceProducerAttachmentCE.cs" />
+    <Compile Include="Customize\TasAdvanceProducerCE.cs" />
+    <Compile Include="Customize\TasAdvanceProducerDetailCE.cs" />
+    <Compile Include="Customize\TasAdvanceProducerFarmLotCE.cs" />
+    <Compile Include="Customize\TasConfigurationPriceTransport\TasConfigurationPriceTransportCE.cs" />
+    <Compile Include="Customize\TasDocumentSignatureCE.cs" />
+    <Compile Include="Customize\TasConfigurationPriceTransport\TasTransportPaymentRecordCE.cs" />
+    <Compile Include="Customize\TasDocumentSignatureListMobileCE.cs" />
+    <Compile Include="Customize\TasParamTypeMaterialCE.cs" />
+    <Compile Include="Customize\TasProducerContractCE.cs" />
+    <Compile Include="Customize\TasFarmLotPlantsCE.cs" />
+    <Compile Include="Customize\TasProducerFarmLotCE.cs" />
+    <Compile Include="Customize\TasReceptionTransferCE.cs" />
+    <Compile Include="Customize\TasReports\HarvestJavaQuantityCE.cs" />
+    <Compile Include="Customize\TasRequirementPermitCE.cs" />
+    <Compile Include="Customize\TasTechnicalVisitListEventCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportGetPriceCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasHarvestScheduleReceptionCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportPaymentRecord.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportPriceRateCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitPerformedActivitiesHistoricalReportCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitPhytosanitaryEvaluationHistoricalReportCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitRecomendationHistoricalReportCE.cs" />
+    <Compile Include="Customize\TasWeeklyProjectionLoteCampaignCE.cs" />
+    <Compile Include="DTO\FormulaEvaluator.cs" />
+    <Compile Include="Entity\TasAdvanceProducer.cs" />
+    <Compile Include="Entity\TasAdvanceProducerAttachment.cs" />
+    <Compile Include="Entity\TasAdvanceProducerDetail.cs" />
+    <Compile Include="Entity\TasAdvanceProducerFarmLot.cs" />
+    <Compile Include="Entity\TasAlertDefinition.cs" />
+    <Compile Include="Customize\TasAlertDefinitionCE.cs" />
+    <Compile Include="Entity\TasConfigurationPriceTransport\TasConfigurationPriceTransport.cs" />
+    <Compile Include="Entity\TasDocumentSignature.cs" />
+    <Compile Include="Entity\TasDocumentSIgnatureSaveElectronicSignature.cs" />
+    <Compile Include="Entity\TasDocumentSignatureSaveMobile.cs" />
+    <Compile Include="Entity\TasParamTypeMaterial.cs" />
+    <Compile Include="Entity\TasProducerContract.cs" />
+    <Compile Include="Entity\TasReceptionTransfer.cs" />
+    <Compile Include="Entity\TasTransportPayment\TasTransportPriceRate.cs" />
+    <Compile Include="Entity\TasVisitSync\TasTechnicalVisitSync.cs" />
+    <Compile Include="Entity\Visit\TasOpportunitiesForImprovement.cs" />
+    <Compile Include="Entity\Visit\TasSunshineAdvantages.cs" />
+    <Compile Include="Entity\Visit\TasNegotiationCompanies.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitsToProducersCE.cs" />
+    <Compile Include="Customize\TasWeeklyProjectionCE.cs" />
+    <Compile Include="Customize\TasFarmLotPhoneCE.cs" />
+    <Compile Include="Customize\TasPaymentSchedulingCE.cs" />
+    <Compile Include="Customize\PrfLayetteIncidenceCE.cs" />
+    <Compile Include="Customize\TasAgriculturalFarmCE.cs" />
+    <Compile Include="Customize\TasAgriculturalFarmResponsibleSupervisorCE.cs" />
+    <Compile Include="Customize\TasAgriculturalFarmsCE.cs" />
+    <Compile Include="Customize\TasApprovedProvidersCE.cs" />
+    <Compile Include="Customize\TasArticleTypeVisitaCE.cs" />
+    <Compile Include="Customize\TasAsignmentCultiveMaterialCE.cs" />
+    <Compile Include="Customize\TasAsignmentSuperviceForemanCE.cs" />
+    <Compile Include="Customize\TasAsignmentSuperviceForemanDetailCE.cs" />
+    <Compile Include="Customize\TasAssignementDriverVehicle\TasAssignementVehicleCE.cs" />
+    <Compile Include="Customize\TasAssignLicenseVehicle\TasAssignLicenseVehicleCE.cs" />
+    <Compile Include="Customize\TasAssistementDriverVehicleCE.cs" />
+    <Compile Include="Customize\TasCertificationProducerCE.cs" />
+    <Compile Include="Customize\TasCertificationProducerRequirementCE.cs" />
+    <Compile Include="Customize\TasCertificationRequirementCE.cs" />
+    <Compile Include="Customize\TasCertificationsCE.cs" />
+    <Compile Include="Customize\TasCertificationScheduleCE.cs" />
+    <Compile Include="Customize\TasConfigurationPriceExistsCE.cs" />
+    <Compile Include="Customize\TasConfigurationPriceGroupCE.cs" />
+    <Compile Include="Customize\TasConfigurationPriceGroupDetailCE.cs" />
+    <Compile Include="Customize\TasConfigurationPriseCE.cs" />
+    <Compile Include="Customize\TasConfigurationVehicleCE.cs" />
+    <Compile Include="Customize\TasCrewsAssistanceHarvester\TasCrewsAssistanceHarvester2CE.cs" />
+    <Compile Include="Customize\TasCrewsAssistanceHarvester\TasCrewsAssistanceHarvesterCE.cs" />
+    <Compile Include="Customize\TasCrewsAssistanceHarvester\TasCrewsAssistanceSupervisorCE.cs" />
+    <Compile Include="Customize\TasCrewsAssistanceHarvester\TasCrewsAssistenceFundAsignementCE.cs" />
+    <Compile Include="Customize\TasCrewsAssistanceHarvester\TasCrewsAssitanceForemanCE.cs" />
+    <Compile Include="Customize\TasCommitmentCarrierMaterialCE.cs" />
+    <Compile Include="Customize\TasFarmLotFilterCE.cs" />
+    <Compile Include="Customize\TasGenForemanCE.cs" />
+    <Compile Include="Customize\TasGenPersonAdressQueryCE.cs" />
+    <Compile Include="Customize\TasGenUbigeeCE.cs" />
+    <Compile Include="Customize\TasGroupConfigSaveCE.cs" />
+    <Compile Include="Customize\TasGroupZonCE.cs" />
+    <Compile Include="Customize\TasHarvestMaterialCE.cs" />
+    <Compile Include="Customize\TasHarvestScheduleCE.cs" />
+    <Compile Include="Customize\TasInputOutputMaterialDetailCE.cs" />
+    <Compile Include="Customize\TasListSupplieDetailCE.cs" />
+    <Compile Include="Customize\TasListSuppliesCE.cs" />
+    <Compile Include="Customize\TasInputOutputMaterialCE.cs" />
+    <Compile Include="Customize\TasListSuppliesNAllowXVisitCE.cs" />
+    <Compile Include="Customize\TasMarginPriceCE.cs" />
+    <Compile Include="Customize\TasMaterialCE.cs" />
+    <Compile Include="Customize\TasPaymentCategoryCE.cs" />
+    <Compile Include="Customize\TasPaymentCategoryDetailCE.cs" />
+    <Compile Include="Customize\TasPdfTechnicalSummaryCE.cs" />
+    <Compile Include="Customize\TasPlagueCE.cs" />
+    <Compile Include="Customize\TasPlagueCultiveCE.cs" />
+    <Compile Include="Customize\TasProducerBankCE.cs" />
+    <Compile Include="Customize\TasProducerCE.cs" />
+    <Compile Include="Customize\TasFarmLotCE.cs" />
+    <Compile Include="Customize\TasProgrammingStorage\TasProgrammingStorageMaquilaDetailCE.cs" />
+    <Compile Include="Customize\TasProgrammingStorage\TasProgrammingStorageMaquilaCE.cs" />
+    <Compile Include="Customize\TasProgrammingStorage\TasProgrammingStorageCE.cs" />
+    <Compile Include="Customize\TasProgrammingStorage\TasProgrammingStorageDetailCE.cs" />
+    <Compile Include="Customize\TasProgrammingStorage\TasReceptionStorageCE.cs" />
+    <Compile Include="Customize\TasAgriculturalFarmResponsibleCollectingCE.cs" />
+    <Compile Include="Customize\TasProgrammingStorage\TasReceptionStorageDetailCE.cs" />
+    <Compile Include="Customize\TasProjectionsCE.cs" />
+    <Compile Include="Customize\TasRawMaterialAnalysisCE.cs" />
+    <Compile Include="Customize\TasRawMaterialAnalysisDetailCE.cs" />
+    <Compile Include="Customize\TasReceptionFreshCE.cs" />
+    <Compile Include="Customize\TasReceptionSurveillance\TasReceptionSurveillanceTransportCE.cs" />
+    <Compile Include="Customize\TasReferralGuide\TasFruitReferralGuideCE.cs" />
+    <Compile Include="Customize\TasReferralGuide\TasMaterialReferralGuideCE.cs" />
+    <Compile Include="Customize\TasReferralGuide\TasMaterialReferralGuideDetailCE.cs" />
+    <Compile Include="Customize\TasSectorCE.cs" />
+    <Compile Include="Customize\TasSubSectorCE.cs" />
+    <Compile Include="Customize\TasReceptionSurveillance\TasReceptionSurveillanceCE.cs" />
+    <Compile Include="Customize\TasReceptionSurveillance\TasReceptionSurveillanceDriverCE.cs" />
+    <Compile Include="Customize\TasReceptionSurveillance\TasReceptionSurveillanceFundsCE.cs" />
+    <Compile Include="Customize\TasReceptionSurveillance\TasReceptionSurveillanceGangCE.cs" />
+    <Compile Include="Customize\TasSubZonCE.cs" />
+    <Compile Include="Customize\TasTechnicalVisitExcelCE.cs" />
+    <Compile Include="Customize\TasTransferTruckCE.cs" />
+    <Compile Include="Customize\TasTransportAreCE.cs" />
+    <Compile Include="Customize\TasTechnicalVisitCE.cs" />
+    <Compile Include="Customize\TasTransportCE.cs" />
+    <Compile Include="Customize\TasTransportCoste\TasTransportCosteCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportParametersCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportPaymentCalculateCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportPaymentCalculateDetailCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportPaymentCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportPaymentGetPriceCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportPriceCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportPriceParametersCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportZonKmCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportPriceVehicleCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportPriceZonCE.cs" />
+    <Compile Include="Customize\TasTruckTransportCostCE.cs" />
+    <Compile Include="Customize\TasTypeCertificationCE.cs" />
+    <Compile Include="Customize\TasTypeCertificationDetailCE.cs" />
+    <Compile Include="Customize\TasVarietyCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitActivityCulturalCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitInstallationEvaluationCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitPerformedActivitiesCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitPerformedApplicationCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitPhytosanitaryEvaluationCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitProductApplicationCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitRecomendationCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitRecomendationHeadCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitRecomendationObsCE.cs" />
+    <Compile Include="Customize\TasVisit\TasVisitStagePhenologicalCE.cs" />
+    <Compile Include="Customize\TasWarehouseCE.cs" />
+    <Compile Include="Customize\TasWarehouseEntranceCE.cs" />
+    <Compile Include="Customize\TasWarehouseEntranceDetailCE.cs" />
+    <Compile Include="Customize\TasTransportPayment\TasTransportPaymentBusinessLineCE.cs" />
+    <Compile Include="Customize\TasVisitArticleCE.cs" />
+    <Compile Include="Customize\TasZonCE.cs" />
+    <Compile Include="Entity\TasFarmLotPlants.cs" />
+    <Compile Include="Entity\TasWeeklyProjection.cs" />
+    <Compile Include="Entity\TasFarmLotPhone.cs" />
+    <Compile Include="Entity\TasProgrammingStorageMaquila_SaveDirect.cs" />
+    <Compile Include="Entity\TasProgrammingStorage\TasProgrammingStorageMaquilaDetail.cs" />
+    <Compile Include="Entity\TasProgrammingStorage\TasProgrammingStorageMaquila.cs" />
+    <Compile Include="Entity\TasProjections.cs" />
+    <Compile Include="Entity\TasRawMaterialAnalysis.cs" />
+    <Compile Include="Entity\TasRawMaterialAnalysisDetail.cs" />
+    <Compile Include="Entity\TasScheduledPaymentsData.cs" />
+    <Compile Include="Entity\TasScheduledPayments.cs" />
+    <Compile Include="Entity\TasPaymentScheduling.cs" />
+    <Compile Include="Entity\PrfLayetteIncidence.cs" />
+    <Compile Include="Entity\TasAgriculturalFarm.cs" />
+    <Compile Include="Entity\TasAgriculturalFarmResponsibleSupervisor.cs" />
+    <Compile Include="Entity\TasArticleTypeVisita.cs" />
+    <Compile Include="Entity\TasAsignmentArticleCultive.cs" />
+    <Compile Include="Entity\TasAsignmentCultiveMaterial.cs" />
+    <Compile Include="Entity\TasAsignmentSuperviceForeman.cs" />
+    <Compile Include="Entity\TasAsignmentSuperviceForemanDetail.cs" />
+    <Compile Include="Entity\TasAssignLicenseVehicle\TasAssignLicenseVehicle.cs" />
+    <Compile Include="Entity\TasAssistementDriverVehicle.cs" />
+    <Compile Include="Entity\TasCertificationProducer.cs" />
+    <Compile Include="Entity\TasCertificationProducerRequirement.cs" />
+    <Compile Include="Entity\TasCertifications.cs" />
+    <Compile Include="Entity\TasCertificationSchedule.cs" />
+    <Compile Include="Entity\TasCommitmentCarrierMaterial.cs" />
+    <Compile Include="Entity\TasConfigurationPriceGroup.cs" />
+    <Compile Include="Entity\TasConfigurationPriceGroupDetail.cs" />
+    <Compile Include="Entity\TasConfigurationPrise.cs" />
+    <Compile Include="Entity\TasConfigurationVehicle.cs" />
+    <Compile Include="Entity\TasCrewsAssistanceHarvester.cs" />
+    <Compile Include="Entity\TasGroupZon.cs" />
+    <Compile Include="Entity\TasHarvestScheduleForeman.cs" />
+    <Compile Include="Entity\TasGenUbigee.cs" />
+    <Compile Include="Entity\TasHarvestMaterial.cs" />
+    <Compile Include="Entity\TasHarvestSchedule.cs" />
+    <Compile Include="Entity\TasHarvestSchedulePerson.cs" />
+    <Compile Include="Entity\TasInputOutputMaterialDetail.cs" />
+    <Compile Include="Entity\TasListSupplieDetail.cs" />
+    <Compile Include="Entity\TasListSupplies.cs" />
+    <Compile Include="Entity\TasInputOutputMaterial.cs" />
+    <Compile Include="Entity\TasMarginPrice.cs" />
+    <Compile Include="Entity\TasMaterialM.cs" />
+    <Compile Include="Entity\TasProducerBank.cs" />
+    <Compile Include="Entity\TasProgrammingStorage\TasProgrammingStorage.cs" />
+    <Compile Include="Entity\TasProgrammingStorage\TasProgrammingStorageDetail.cs" />
+    <Compile Include="Entity\TasProgrammingStorage\TasReceptionStorage.cs" />
+    <Compile Include="Entity\TasProgrammingStorage\TasReceptionStorageDetail.cs" />
+    <Compile Include="Entity\TasReceptionSurveillance\TasReceptionSurveillance.cs" />
+    <Compile Include="Entity\TasReceptionSurveillance\TasReceptionSurveillanceGang.cs" />
+    <Compile Include="Entity\TasAgriculturalFarmResponsibleCollecting.cs" />
+    <Compile Include="Entity\TasReceptionSurveillance\TasReceptionSurveillanceTransport.cs" />
+    <Compile Include="Entity\TasSector.cs" />
+    <Compile Include="Entity\TasSubSector.cs" />
+    <Compile Include="Entity\TasOriginSupplies.cs" />
+    <Compile Include="Entity\TasPaymentCategory.cs" />
+    <Compile Include="Entity\TasPaymentCategoryDetail.cs" />
+    <Compile Include="Entity\TasPlague.cs" />
+    <Compile Include="Entity\TasPlagueCultive.cs" />
+    <Compile Include="Customize\TasQueryLoteCE.cs" />
+    <Compile Include="Entity\TasSubZon.cs" />
+    <Compile Include="Entity\TasTechnicalVisit.cs" />
+    <Compile Include="Entity\TasTransferTruck.cs" />
+    <Compile Include="Entity\TasTransport.cs" />
+    <Compile Include="Entity\TasHarvestScheduleMaterial.cs" />
+    <Compile Include="Entity\TasProducer.cs" />
+    <Compile Include="Entity\TasTransportCoste\TasTransportCoste.cs" />
+    <Compile Include="Entity\TasTransportPayment\TasTransportParameters.cs" />
+    <Compile Include="Entity\TasTransportPayment\TasTransportPayment.cs" />
+    <Compile Include="Entity\TasTransportPayment\TasTransportPaymentAditional.cs" />
+    <Compile Include="Entity\TasTransportPayment\TasTransportPaymentDetail.cs" />
+    <Compile Include="Entity\TasTransportPayment\TasTransportPaymentUp.cs" />
+    <Compile Include="Entity\TasTransportPayment\TasTransportPrice.cs" />
+    <Compile Include="Entity\TasTransportPayment\TasTransportPriceDetail.cs" />
+    <Compile Include="Entity\TasTransportPayment\TasTransportZonKm.cs" />
+    <Compile Include="Entity\TasTruckTransportCost.cs" />
+    <Compile Include="Entity\TasTypeCertificationDetail.cs" />
+    <Compile Include="Entity\TasVariety.cs" />
+    <Compile Include="Entity\TasWarehouse.cs" />
+    <Compile Include="Entity\TasWarehouseEntrance.cs" />
+    <Compile Include="Entity\TasWarehouseEntranceDetail.cs" />
+    <Compile Include="Entity\TasVisitArticle.cs" />
+    <Compile Include="Entity\TasZon.cs" />
+    <Compile Include="Entity\Visit\TasTypeCertification.cs" />
+    <Compile Include="Entity\Visit\TasVisitsToProducers.cs" />
+    <Compile Include="Entity\Visit\TasVisit.cs" />
+    <Compile Include="Entity\Visit\TasVisitActivityCultural.cs" />
+    <Compile Include="Entity\Visit\TasVisitInstallationEvaluation.cs" />
+    <Compile Include="Entity\Visit\TasVisitPerformedActivities.cs" />
+    <Compile Include="Entity\Visit\TasVisitPerformedApplication.cs" />
+    <Compile Include="Entity\Visit\TasVisitPhytosanitaryEvaluation.cs" />
+    <Compile Include="Entity\Visit\TasVisitProductApplication.cs" />
+    <Compile Include="Entity\Visit\TasVisitRecomendation.cs" />
+    <Compile Include="Entity\Visit\TasVisitRecomendationHead.cs" />
+    <Compile Include="Entity\Visit\TasVisitRecomendationObs.cs" />
+    <Compile Include="Entity\Visit\TasVisitStagePhenological.cs" />
+    <Compile Include="Filter\TasTransportGetPriceFilter.cs" />
+    <Compile Include="Filter\TasAdvanceProducerFilter.cs" />
+    <Compile Include="Filter\TasDocumentSignatureFilter.cs" />
+    <Compile Include="Filter\TasParamTypeMaterialFilter.cs" />
+    <Compile Include="Filter\TasProducerContractFilter.cs" />
+    <Compile Include="Filter\TasReceptionTransferFilter.cs" />
+    <Compile Include="Filter\TasReports\ChartReportFilter.cs" />
+    <Compile Include="Filter\TasTechnicalVisitListEventFilter.cs" />
+    <Compile Include="Filter\TasTransportPaymentRecordFilter.cs" />
+    <Compile Include="Filter\TasVisitsToProducersFilter.cs" />
+    <Compile Include="Filter\TasFarmLotPlantsFilter.cs" />
+    <Compile Include="Filter\TasWeeklyProjectionFilter.cs" />
+    <Compile Include="Filter\TasFarmLotPhoneFilter.cs" />
+    <Compile Include="Filter\TasPaymentSchedulingFilter.cs" />
+    <Compile Include="Filter\TasAssistementDriverVehicleFilter.cs" />
+    <Compile Include="Filter\TasCodSenasaFilter.cs" />
+    <Compile Include="Filter\TasCrewsAssistanceFilter.cs" />
+    <Compile Include="Filter\TasFarmLotFilter.cs" />
+    <Compile Include="Filter\TasProgrammingStorageMaquilaFilter.cs" />
+    <Compile Include="Filter\TasProgrammingStorageFilter.cs" />
+    <Compile Include="Filter\TasRawMaterialAnalysisDetailFilter.cs" />
+    <Compile Include="Filter\TasReceptionSurveillanceFilter.cs" />
+    <Compile Include="Filter\TasTransportPaymentFilter.cs" />
+    <Compile Include="Filter\TasTransportPriceFilter.cs" />
+    <Compile Include="Filter\TasVehicleFilter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Entity\TasFarmLot.cs" />
+    <Compile Include="Entity\TasProducerAgriculturalFarm.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Word">
+      <Guid>{00020905-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>8</VersionMajor>
+      <VersionMinor>7</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232c9-7fa8-4452-beb2-306563ea046d}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83ae44f1-9ecf-4d75-93fd-a6563ca82e36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

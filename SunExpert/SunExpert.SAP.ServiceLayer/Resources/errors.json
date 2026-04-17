@@ -1,0 +1,5 @@
+{
+    "301": "Tu sesion ha expirado. Por favor, vuelve a iniciar sesion.",
+    "-304": "El usuario esta bloqueado o la contrasena ha sido cambiada. Verifique su contrasena de SAP.",
+    "default": "Hubo un error al realizar la operacion. Intente nuevamente o contacte al area de sistemas."
+}

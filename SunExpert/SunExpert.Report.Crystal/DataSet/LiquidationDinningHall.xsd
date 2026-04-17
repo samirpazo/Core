@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="StaffRequirement" targetNamespace="http://tempuri.org/StaffRequeriment.xsd" xmlns:mstns="http://tempuri.org/StaffRequeriment.xsd" xmlns="http://tempuri.org/StaffRequeriment.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="StaffRequirement" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="_StaffRequirement" msprop:Generator_UserDSName="StaffRequirement">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="McsMealConsumption" msprop:Generator_TableClassName="StaffRequirementDataTable" msprop:Generator_TableVarName="tableStaffRequirement" msprop:Generator_RowChangedName="StaffRequirementRowChanged" msprop:Generator_TablePropName="StaffRequirement" msprop:Generator_RowDeletingName="StaffRequirementRowDeleting" msprop:Generator_RowChangingName="StaffRequirementRowChanging" msprop:Generator_RowEvHandlerName="StaffRequirementRowChangeEventHandler" msprop:Generator_RowDeletedName="StaffRequirementRowDeleted" msprop:Generator_RowClassName="StaffRequirementRow" msprop:Generator_UserTableName="StaffRequirement" msprop:Generator_RowEvArgName="StaffRequirementRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="McsID" msprop:Generator_ColumnVarNameInTable="columnSreID" msprop:Generator_ColumnPropNameInRow="SreID" msprop:Generator_ColumnPropNameInTable="SreIDColumn" msprop:Generator_UserColumnName="SreID" type="xs:string" minOccurs="0" />
+              <xs:element name="CceID" msprop:Generator_ColumnVarNameInTable="columnSreDocumentDate" msprop:Generator_ColumnPropNameInRow="SreDocumentDate" msprop:Generator_ColumnPropNameInTable="SreDocumentDateColumn" msprop:Generator_UserColumnName="SreDocumentDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="CenterCostText" msprop:Generator_ColumnVarNameInTable="columnSreRequiredQuantity" msprop:Generator_ColumnPropNameInRow="SreRequiredQuantity" msprop:Generator_ColumnPropNameInTable="SreRequiredQuantityColumn" msprop:Generator_UserColumnName="SreRequiredQuantity" type="xs:decimal" minOccurs="0" />
+              <xs:element name="BslID" msprop:Generator_ColumnVarNameInTable="columnAreName" msprop:Generator_ColumnPropNameInRow="AreName" msprop:Generator_ColumnPropNameInTable="AreNameColumn" msprop:Generator_UserColumnName="AreName" type="xs:string" minOccurs="0" />
+              <xs:element name="BusinessLineText" msprop:Generator_ColumnVarNameInTable="columnCceName" msprop:Generator_ColumnPropNameInRow="CceName" msprop:Generator_ColumnPropNameInTable="CceNameColumn" msprop:Generator_UserColumnName="CceName" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeCostText" msprop:Generator_ColumnVarNameInTable="columnTypeStaffRequirementText" msprop:Generator_ColumnPropNameInRow="TypeStaffRequirementText" msprop:Generator_ColumnPropNameInTable="TypeStaffRequirementTextColumn" msprop:Generator_UserColumnName="TypeStaffRequirementText" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityBreakFast" msprop:Generator_ColumnVarNameInTable="columnSreObservation" msprop:Generator_ColumnPropNameInRow="SreObservation" msprop:Generator_ColumnPropNameInTable="SreObservationColumn" msprop:Generator_UserColumnName="SreObservation" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityLunch" msprop:Generator_ColumnVarNameInTable="columnSreDocumentNumber" msprop:Generator_ColumnPropNameInRow="SreDocumentNumber" msprop:Generator_ColumnPropNameInTable="SreDocumentNumberColumn" msprop:Generator_UserColumnName="SreDocumentNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityDinner" msprop:Generator_ColumnVarNameInTable="columnTypeDocumentText" msprop:Generator_ColumnPropNameInRow="TypeDocumentText" msprop:Generator_ColumnPropNameInTable="TypeDocumentTextColumn" msprop:Generator_UserColumnName="TypeDocumentText" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityBreak" msprop:Generator_ColumnVarNameInTable="columnPstName" msprop:Generator_ColumnPropNameInRow="PstName" msprop:Generator_ColumnPropNameInTable="PstNameColumn" msprop:Generator_UserColumnName="PstName" type="xs:string" minOccurs="0" />
+              <xs:element name="McsQuantity" msprop:Generator_ColumnVarNameInTable="columnPstSuperiorName" msprop:Generator_ColumnPropNameInRow="PstSuperiorName" msprop:Generator_ColumnPropNameInTable="PstSuperiorNameColumn" msprop:Generator_UserColumnName="PstSuperiorName" type="xs:string" minOccurs="0" />
+              <xs:element name="PaymentLocal" msprop:Generator_ColumnVarNameInTable="columnSreContractBegin" msprop:Generator_ColumnPropNameInRow="SreContractBegin" msprop:Generator_ColumnPropNameInTable="SreContractBeginColumn" msprop:Generator_UserColumnName="SreContractBegin" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="McsDiscount" msprop:Generator_ColumnVarNameInTable="columnSreContractEnd" msprop:Generator_ColumnPropNameInRow="SreContractEnd" msprop:Generator_ColumnPropNameInTable="SreContractEndColumn" msprop:Generator_UserColumnName="SreContractEnd" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Total" msprop:Generator_ColumnVarNameInTable="columnSreStatusText" msprop:Generator_ColumnPropNameInRow="SreStatusText" msprop:Generator_ColumnPropNameInTable="SreStatusTextColumn" msprop:Generator_UserColumnName="SreStatusText" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeMealText" msprop:Generator_ColumnVarNameInTable="columnSreToSelectionDate" msprop:Generator_ColumnPropNameInRow="SreToSelectionDate" msprop:Generator_ColumnPropNameInTable="SreToSelectionDateColumn" msprop:Generator_UserColumnName="SreToSelectionDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="McsPrice" type="xs:string" minOccurs="0" />
+              <xs:element name="PaymentNoIGV" type="xs:string" minOccurs="0" />
+              <xs:element name="SAPOrderID" type="xs:string" minOccurs="0" />
+              <xs:element name="McsPriceLocal" type="xs:string" minOccurs="0" />
+              <xs:element name="DiscountTotal" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeWorkerText" type="xs:string" minOccurs="0" />
+              <xs:element name="Period" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ByMeal">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="McsID" type="xs:string" minOccurs="0" />
+              <xs:element name="CceID" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="CenterCostText" type="xs:decimal" minOccurs="0" />
+              <xs:element name="BslID" type="xs:string" minOccurs="0" />
+              <xs:element name="BusinessLineText" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeCostText" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityBreakFast" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityLunch" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityDinner" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityBreak" type="xs:string" minOccurs="0" />
+              <xs:element name="McsQuantity" type="xs:string" minOccurs="0" />
+              <xs:element name="PaymentLocal" type="xs:decimal" minOccurs="0" />
+              <xs:element name="McsDiscount" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Total" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TypeMealText" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="McsPrice" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PaymentNoIGV" type="xs:decimal" minOccurs="0" />
+              <xs:element name="SAPOrderID" type="xs:string" minOccurs="0" />
+              <xs:element name="McsPriceLocal" type="xs:decimal" minOccurs="0" />
+              <xs:element name="DiscountTotal" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TypeWorkerText" type="xs:string" minOccurs="0" />
+              <xs:element name="Period" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ByCenterCost">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="McsID" type="xs:string" minOccurs="0" />
+              <xs:element name="CceID" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="CenterCostText" type="xs:decimal" minOccurs="0" />
+              <xs:element name="BslID" type="xs:string" minOccurs="0" />
+              <xs:element name="BusinessLineText" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeCostText" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityBreakFast" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityLunch" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityDinner" type="xs:string" minOccurs="0" />
+              <xs:element name="QuantityBreak" type="xs:string" minOccurs="0" />
+              <xs:element name="McsQuantity" type="xs:string" minOccurs="0" />
+              <xs:element name="PaymentLocal" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="McsDiscount" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Total" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeMealText" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="McsPrice" type="xs:string" minOccurs="0" />
+              <xs:element name="PaymentNoIGV" type="xs:string" minOccurs="0" />
+              <xs:element name="SAPOrderID" type="xs:string" minOccurs="0" />
+              <xs:element name="McsPriceLocal" type="xs:string" minOccurs="0" />
+              <xs:element name="DiscountTotal" type="xs:string" minOccurs="0" />
+              <xs:element name="TypeWorkerText" type="xs:string" minOccurs="0" />
+              <xs:element name="Period" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

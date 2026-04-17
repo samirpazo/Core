@@ -1,0 +1,470 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{17589D86-A0C6-4C26-B224-DEEBD2C43523}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.FrozenProduction.Domain</RootNamespace>
+    <AssemblyName>SunExpert.FrozenProduction.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customize\FrzAcidityFrozenCE.cs" />
+    <Compile Include="Customize\FrzAssemblyBigBoxCE.cs" />
+    <Compile Include="Customize\FrzAssemblyBigBoxRepackingCE.cs" />
+    <Compile Include="Customize\FrzAssemblyStaticCE.cs" />
+    <Compile Include="Customize\FrzAssemblyStaticQrCE.cs" />
+    <Compile Include="Customize\FrzAssingBingToLineOutProcessCE.cs" />
+    <Compile Include="Customize\FrzBoardingChamberCE.cs" />
+    <Compile Include="Customize\FrzBrixFrozenCE.cs" />
+    <Compile Include="Customize\FrzCalifornianMadurationCE.cs" />
+    <Compile Include="Customize\FrzCalifornianCE.cs" />
+    <Compile Include="Customize\FrzChamberCustomerBrandCE.cs" />
+    <Compile Include="Customize\FrzChamberCustomerBrandDetailCE.cs" />
+    <Compile Include="Customize\FrzChamberDispatchPickingCE.cs" />
+    <Compile Include="Customize\FrzChamberDispatchTunnelsChamberCE.cs" />
+    <Compile Include="Customize\FrzChamberDispatchTunnelsColumnCE.cs" />
+    <Compile Include="Customize\FrzChamberDispatchTunnelsDetailsCE.cs" />
+    <Compile Include="Customize\FrzChamberDispatchTunnelsLaneCE.cs" />
+    <Compile Include="Customize\FrzchamberdispatchtunnelsLevelCE.cs" />
+    <Compile Include="Customize\FrzChamberDispatchTunnelsSideCE.cs" />
+    <Compile Include="Customize\FrzChamberIncomePalletCE.cs" />
+    <Compile Include="Customize\FrzCategoryStateFruitCE.cs" />
+    <Compile Include="Customize\FrzChamberIncomePalletDetailCE.cs" />
+    <Compile Include="Customize\FrzChamberMadurationCE.cs" />
+    <Compile Include="Customize\FrzChamberPalletDispatchCE.cs" />
+    <Compile Include="Customize\FrzChamberPalletLossesCE.cs" />
+    <Compile Include="Customize\FrzChamberPalletLossesDetailCE.cs" />
+    <Compile Include="Customize\FrzChamberPrePackingCE.cs" />
+    <Compile Include="Customize\FrzChamberPrePackingCustomersCE.cs" />
+    <Compile Include="Customize\FrzChamberPrePackingDetailCE.cs" />
+    <Compile Include="Customize\FrzChamberPrePackingDispatchCE.cs" />
+    <Compile Include="Customize\FrzChamberPrePackingDispatchDetailCE.cs" />
+    <Compile Include="Customize\FrzChamberReEntryCE.cs" />
+    <Compile Include="Customize\FrzColorByCultiveCE.cs" />
+    <Compile Include="Customize\FrzColorFrozenCE.cs" />
+    <Compile Include="Customize\FrzConditioningRoleCE.cs" />
+    <Compile Include="Customize\FrzConfigTunnelStatusCE.cs" />
+    <Compile Include="Customize\FrzConfigurationFrozenCE.cs" />
+    <Compile Include="Customize\FrzCoolingChamberCE.cs" />
+    <Compile Include="Customize\FrzCreateTableCE.cs" />
+    <Compile Include="Customize\FrzCtnAddDefectsProcessCE.cs" />
+    <Compile Include="Customize\FrzCtnDetailLinesProcessCE.cs" />
+    <Compile Include="Customize\FrzCtnLinesProcessCE.cs" />
+    <Compile Include="Customize\FrzCtnLinesProcessConfigHourCondRoleCE.cs" />
+    <Compile Include="Customize\FrzCtnLinesProcessCutCE.cs" />
+    <Compile Include="Customize\FrzCtnLinesProcessResponsibleDetailCE.cs" />
+    <Compile Include="Customize\FrzCtnLinesProcessStopCE.cs" />
+    <Compile Include="Customize\FrzCtnMangosHoursCE.cs" />
+    <Compile Include="Customize\FrzCtnMeasurementMinuteCE.cs" />
+    <Compile Include="Customize\FrzCtnPalletsDiscartLotCE.cs" />
+    <Compile Include="Customize\FrzCtnPalletsDiscartLotDetailCE.cs" />
+    <Compile Include="Customize\FrzCtnPermissionsPersonByGroupCE.cs" />
+    <Compile Include="Customize\FrzCtnPermissionsRankingCE.cs" />
+    <Compile Include="Customize\FrzCtnProcessContainersCarCE.cs" />
+    <Compile Include="Customize\FrzCtnProcessContainersCE.cs" />
+    <Compile Include="Customize\FrzCtnResponsibleStopCE.cs" />
+    <Compile Include="Customize\FrzCtnResponsibleStopDetailCE.cs" />
+    <Compile Include="Customize\FrzCtnSendKgLinesProcessCE.cs" />
+    <Compile Include="Customize\FrzDefectsProcessCE.cs" />
+    <Compile Include="Customize\FrzDistributionBoxesPalletsCE.cs" />
+    <Compile Include="Customize\FrzDollTableCE.cs" />
+    <Compile Include="Customize\FrzIncomePalletRepackingCE.cs" />
+    <Compile Include="Customize\FrzMaturationDateTimeCE.cs" />
+    <Compile Include="Customize\FrzObservationsPackingCE.cs" />
+    <Compile Include="Customize\FrzPackingArmedBoxCE.cs" />
+    <Compile Include="Customize\FrzIncomePalletChamberAreaCE.cs" />
+    <Compile Include="Customize\FrzIncomePalletObservedChamberCE.cs" />
+    <Compile Include="Customize\FrzPackingArmedBoxDetailCE.cs" />
+    <Compile Include="Customize\FrzPackingArmedPalletCE.cs" />
+    <Compile Include="Customize\FrzPackingArmedPalletDetailCE.cs" />
+    <Compile Include="Customize\FrzPackingArmedPalletQrCE.cs" />
+    <Compile Include="Customize\FrzPackingAssingBingToTableCE.cs" />
+    <Compile Include="Customize\FrzPackingAssistanceLineInProcessCE.cs" />
+    <Compile Include="Customize\FrzPackingAssistanceWorkStationCE.cs" />
+    <Compile Include="Customize\FrzPackingCreateBinsCE.cs" />
+    <Compile Include="Customize\FrzPackingGroupDetailCE.cs" />
+    <Compile Include="Customize\FrzPackingImportPalletCE.cs" />
+    <Compile Include="Customize\FrzPackingImportPalletHeaderCE.cs" />
+    <Compile Include="Customize\FrzPackingLineInPeriodsCE.cs" />
+    <Compile Include="Customize\FrzPackingLinesInProcessCE.cs" />
+    <Compile Include="Customize\FrzPackingLinesOutProcessCE.cs" />
+    <Compile Include="Customize\FrzPackingLinesProcessPauseCE.cs" />
+    <Compile Include="Customize\FrzChamberDispatchTunnelsCE.cs" />
+    <Compile Include="Customize\FrzPackingLinesProcessResponsibleCE.cs" />
+    <Compile Include="Customize\FrzPackingLossCE.cs" />
+    <Compile Include="Customize\FrzPackingResponsibleLinesCE.cs" />
+    <Compile Include="Customize\FrzPackingResponsibleLinesDetailCE.cs" />
+    <Compile Include="Customize\FrzPackingSealedBagsCE.cs" />
+    <Compile Include="Customize\FrzPackingSealersBagCE.cs" />
+    <Compile Include="Customize\FrzPackingSealersBagProccessCE.cs" />
+    <Compile Include="Customize\FrzPackingSealersBagProccessLCE.cs" />
+    <Compile Include="Customize\FrzPackingWorkStationCE.cs" />
+    <Compile Include="Customize\FrzPackingWorkStationProcessCE.cs" />
+    <Compile Include="Customize\FrzPackingWorkStationRolesDetailCE.cs" />
+    <Compile Include="Customize\FrzProcessSamplingCE.cs" />
+    <Compile Include="Customize\FrzLinesPackingOutCE.cs" />
+    <Compile Include="Customize\FrzLinesPackingViewsCE.cs" />
+    <Compile Include="Customize\FrzPackingGroupCE.cs" />
+    <Compile Include="Customize\FrzPackingGroupDetail.cs" />
+    <Compile Include="Customize\FrzPackingLinesCE.cs" />
+    <Compile Include="Customize\FrzPackingLinesGroupCE.cs" />
+    <Compile Include="Customize\FrzPackingLinesGroupDetailCE.cs" />
+    <Compile Include="Customize\FrzProcessSamplingDefectsCE.cs" />
+    <Compile Include="Customize\FrzProcessSamplingDetailCE.cs" />
+    <Compile Include="Customize\FrzProductionLineInitialCE.cs" />
+    <Compile Include="Customize\FrzReceptionFrozenCaliberUploadSapCE.cs" />
+    <Compile Include="Customize\FrzSelectionGreenCE.cs" />
+    <Compile Include="Customize\FrzSelectionGreenPalletCE.cs" />
+    <Compile Include="Customize\FrzSelectionGreenPalletSendCE.cs" />
+    <Compile Include="Customize\FrzSubGroupCE.cs" />
+    <Compile Include="Customize\FrzTypeCutPackingCE.cs" />
+    <Compile Include="Customize\FrzTypeExitCategoryCE.cs" />
+    <Compile Include="Customize\FrzCustomersMaturationCE.cs" />
+    <Compile Include="Customize\FrzDamageFlawCultiveCE.cs" />
+    <Compile Include="Customize\FrzDamageFrozenCE.cs" />
+    <Compile Include="Customize\FrzDamageJabaCE.cs" />
+    <Compile Include="Customize\FrzDiscardDefectCultiveCE.cs" />
+    <Compile Include="Customize\FrzDiscardReceptionProcessCE.cs" />
+    <Compile Include="Customize\FrzDisinfectedPalletCE.cs" />
+    <Compile Include="Customize\FrzDisinfectedPalletSelectionHeadReportCE.cs" />
+    <Compile Include="Customize\FrzDisinfectedSelectionCE.cs" />
+    <Compile Include="Customize\FrzDisinfectedSelectionHeadReportCE.cs" />
+    <Compile Include="Customize\FrzDollProccessCE.cs" />
+    <Compile Include="Customize\FrzDollProccessFilterPalletCE.cs" />
+    <Compile Include="Customize\FrzEnvironmentMadurationCE.cs" />
+    <Compile Include="Customize\FrzExportPalletAvailableKGCE.cs" />
+    <Compile Include="Customize\FrzExportPalletCE.cs" />
+    <Compile Include="Customize\FrzExportPalletCustomerCE.cs" />
+    <Compile Include="Customize\FrzExportPalletCustomerNumberOrderCE.cs" />
+    <Compile Include="Customize\FrzExportPalletDetailCE.cs" />
+    <Compile Include="Customize\FrzFirmnessFrozenCE.cs" />
+    <Compile Include="Customize\FrzfrozenSamplingCE.cs" />
+    <Compile Include="Customize\FrzFruitStateCE.cs" />
+    <Compile Include="Customize\FrzJoinLotTransferReceptionCE.cs" />
+    <Compile Include="Customize\FrzLotProdSelectionKGCE.cs" />
+    <Compile Include="Customize\FrzLotProdSelectionSupplyCE.cs" />
+    <Compile Include="Customize\FrzLotProductionSelectionPalletDefectCE.cs" />
+    <Compile Include="Customize\FrzLotProductionSelectionPalletFilterCE.cs" />
+    <Compile Include="Customize\FrzLotProductionSelectionPalletSendDetailPrintQRCE.cs" />
+    <Compile Include="Customize\FrzLotProductionSelectionPalletSendPrintQrCE.cs" />
+    <Compile Include="Customize\FrzLotReceptionCalibratedCE.cs" />
+    <Compile Include="Customize\FrzLotUnderObservationCE.cs" />
+    <Compile Include="Customize\FrzMadurationKG_L.cs" />
+    <Compile Include="Customize\FrzMaturationAmbientCE.cs" />
+    <Compile Include="Customize\FrzMaturationAmbientPalletCE.cs" />
+    <Compile Include="Customize\FrzMaturationCalifornianPalletCE.cs" />
+    <Compile Include="Customize\FrzMaturationChamberPalletCE.cs" />
+    <Compile Include="Customize\FrzMaturationFloorPalletCE.cs" />
+    <Compile Include="Customize\FrzMaturationPalletChangeGroupCE.cs" />
+    <Compile Include="Customize\FrzMaturationPalletChangeHourCE.cs" />
+    <Compile Include="Customize\FrzMaturationStateCE.cs" />
+    <Compile Include="Customize\FrzMaturationStateParamCE.cs" />
+    <Compile Include="Customize\FrzMaturationTunnelPalletReEntryCE.cs" />
+    <Compile Include="Customize\FrzMaturationWeighPalletCE.cs" />
+    <Compile Include="Customize\FrzMatureBalancePalletCE.cs" />
+    <Compile Include="Customize\FrzMaturityFrozenCE.cs" />
+    <Compile Include="Customize\FrzPalletProcessCE.cs" />
+    <Compile Include="Customize\FrzPalletFindLocationCE.cs" />
+    <Compile Include="Customize\FrzPalletProcessFilterCE.cs" />
+    <Compile Include="Customize\FrzPhFrozenCE.cs" />
+    <Compile Include="Customize\FrzPrePackingCE.cs" />
+    <Compile Include="Customize\FrzPriceCE.cs" />
+    <Compile Include="Customize\FrzPriceLoadFilter.cs" />
+    <Compile Include="Customize\FrzProcessPalletCE.cs" />
+    <Compile Include="Customize\FrzProcessRegistrationCE.cs" />
+    <Compile Include="Customize\FrzProcessRegistrationDetailCE.cs" />
+    <Compile Include="Customize\FrzProductionCategoryCE.cs" />
+    <Compile Include="Customize\FrzProductionLineCE.cs" />
+    <Compile Include="Customize\FrzProductionGroupCE.cs" />
+    <Compile Include="Customize\FrzProductionGroupDetailCE.cs" />
+    <Compile Include="Customize\FrzReceptionFreshPriceCESAP.cs" />
+    <Compile Include="Customize\FrzReceptionFrozenPriceSapCE.cs" />
+    <Compile Include="Customize\FrzReceptionFrozenSapCE.cs" />
+    <Compile Include="Customize\FrzReceptionFrozenUploadSapCE.cs" />
+    <Compile Include="Customize\FrzSamplingLocationCE.cs" />
+    <Compile Include="Customize\FrzSamplingLocationSelectionCE.cs" />
+    <Compile Include="Customize\FrzSelectionLotCE.cs" />
+    <Compile Include="Customize\FrzSizeFrozenCE.cs" />
+    <Compile Include="Customize\FrzTasteFrozenCE.cs" />
+    <Compile Include="Customize\FrzLotProductionSelectionPalletCE.cs" />
+    <Compile Include="Customize\FrzLotProductionSelectionPalletSendCE.cs" />
+    <Compile Include="Customize\FrzTechnicalspecificationsByCultiveCE.cs" />
+    <Compile Include="Customize\FrzTemperatureHoursEthyleneCE.cs" />
+    <Compile Include="Customize\FrzTonsInDayCE.cs" />
+    <Compile Include="Customize\FrzTreatmentCE.cs" />
+    <Compile Include="Customize\FrzTunnelMadurationCE.cs" />
+    <Compile Include="Customize\FrzMaturationTunnelPalletCE.cs" />
+    <Compile Include="Customize\FrzTypeStateFinalCE.cs" />
+    <Compile Include="Customize\FrzWashSelectionCE.cs" />
+    <Compile Include="Customize\FrzWashSelectionHeadReportCE.cs" />
+    <Compile Include="Customize\FrzDollTableVP_ListCE.cs" />
+    <Compile Include="Customize\GoogleSheetImportResultCE.cs" />
+    <Compile Include="Customize\LotProductionSelectPalletDetails_PrintQRCE.cs" />
+    <Compile Include="Customize\PalletsInTunnelCE.cs" />
+    <Compile Include="Customize\FrzLotProdCalibratedSupplyCE.cs" />
+    <Compile Include="Customize\ReportMaduration\FrzReportKardexMadurationCE.cs" />
+    <Compile Include="Customize\StockMaduration\FrzStockMadurationCE.cs" />
+    <Compile Include="Customize\FrzTechnicalSpecificationCE.cs" />
+    <Compile Include="Entity\FrzAcidityFrozen.cs" />
+    <Compile Include="Entity\FrzAssemblyBigBox.cs" />
+    <Compile Include="Entity\FrzAssemblyBigBoxDetail.cs" />
+    <Compile Include="Entity\FrzAssemblyStatic.cs" />
+    <Compile Include="Entity\FrzAssingBingToLineOutProcess.cs" />
+    <Compile Include="Entity\FrzChamberCustomerBrand.cs" />
+    <Compile Include="Entity\FrzChamberCustomerBrandDetail.cs" />
+    <Compile Include="Entity\FrzChamberDispatchTunnelsChamber.cs" />
+    <Compile Include="Entity\FrzChamberDispatchTunnelsDetails.cs" />
+    <Compile Include="Entity\FrzchamberdispatchtunnelsLevel.cs" />
+    <Compile Include="Entity\FrzChamberIncomePallet.cs" />
+    <Compile Include="Entity\FrzChamberIncomePalletDetail.cs" />
+    <Compile Include="Entity\FrzChamberPicking.cs" />
+    <Compile Include="Entity\FrzChamberPickingDetail.cs" />
+    <Compile Include="Entity\FrzChamberPrePacking.cs" />
+    <Compile Include="Entity\FrzChamberPrePackingCustomers.cs" />
+    <Compile Include="Entity\FrzChamberPrePackingDetail.cs" />
+    <Compile Include="Entity\FrzChamberPrePackingDispatch.cs" />
+    <Compile Include="Entity\FrzChamberPrePackingDispatchDetail.cs" />
+    <Compile Include="Entity\FrzChamberReEntry.cs" />
+    <Compile Include="Entity\FrzColorByCultive.cs" />
+    <Compile Include="Entity\FrzConditioningRole.cs" />
+    <Compile Include="Entity\FrzConfigTunnelStatus.cs" />
+    <Compile Include="Entity\FrzConfigurationFrozen.cs" />
+    <Compile Include="Entity\FrzCreateTable.cs" />
+    <Compile Include="Entity\FrzCtnAddDefectsProcess.cs" />
+    <Compile Include="Entity\FrzCtnDetailLinesProcess.cs" />
+    <Compile Include="Entity\FrzCtnLinesProcessConfigHourCondRole.cs" />
+    <Compile Include="Entity\FrzCtnLinesProcessCut.cs" />
+    <Compile Include="Entity\FrzCtnLinesProcess.cs" />
+    <Compile Include="Entity\FrzCtnLinesProcessResponsibleDetail.cs" />
+    <Compile Include="Entity\FrzCtnLinesProcessStop.cs" />
+    <Compile Include="Entity\FrzCtnMangosHours.cs" />
+    <Compile Include="Entity\FrzCtnMeasurementMinute.cs" />
+    <Compile Include="Entity\FrzCtnPalletsDiscartLot.cs" />
+    <Compile Include="Entity\FrzCtnPermissionsPersonByGroup.cs" />
+    <Compile Include="Entity\FrzCtnPermissionsPersonByGroupSaveMobile.cs" />
+    <Compile Include="Entity\FrzCtnProcessContainers.cs" />
+    <Compile Include="Entity\FrzCtnProcessEntryContainers.cs" />
+    <Compile Include="Entity\FrzCtnResponsibleStop.cs" />
+    <Compile Include="Entity\FrzCtnResponsibleStopDetail.cs" />
+    <Compile Include="Entity\FrzCtnSendKgLinesProcess.cs" />
+    <Compile Include="Entity\FrzCustomersMaturation.cs" />
+    <Compile Include="Entity\FrzDamageFlawCultive.cs" />
+    <Compile Include="Entity\FrzBoardingChamber.cs" />
+    <Compile Include="Entity\FrzBrixFrozen.cs" />
+    <Compile Include="Entity\FrzCalifornian.cs" />
+    <Compile Include="Entity\FrzCategoryStateFruit.cs" />
+    <Compile Include="Entity\FrzColorFrozen.cs" />
+    <Compile Include="Entity\FrzCoolingChamber.cs" />
+    <Compile Include="Entity\FrzDamageFrozen.cs" />
+    <Compile Include="Entity\FrzDamageJaba.cs" />
+    <Compile Include="Entity\FrzDefectsProcess.cs" />
+    <Compile Include="Entity\FrzDiscardDefectCultive.cs" />
+    <Compile Include="Entity\FrzDiscardReceptionProcess.cs" />
+    <Compile Include="Entity\FrzDisinfectedPallet.cs" />
+    <Compile Include="Entity\FrzDisinfectedSelection.cs" />
+    <Compile Include="Entity\FrzDollProccess.cs" />
+    <Compile Include="Entity\FrzDollProccessDetail.cs" />
+    <Compile Include="Entity\FrzDollTable.cs" />
+    <Compile Include="Entity\FrzExportPallet.cs" />
+    <Compile Include="Entity\FrzExportPalletDetail.cs" />
+    <Compile Include="Entity\FrzFirmnessFrozen.cs" />
+    <Compile Include="Entity\FrzfrozenSampling.cs" />
+    <Compile Include="Entity\FrzFruitState.cs" />
+    <Compile Include="Entity\FrzIncomePalletRepacking.cs" />
+    <Compile Include="Entity\FrzMaturationDateTime.cs" />
+    <Compile Include="Entity\FrzObservationsPacking.cs" />
+    <Compile Include="Entity\FrzPackingArmedBox.cs" />
+    <Compile Include="Entity\FrzPackingArmedBoxDetail.cs" />
+    <Compile Include="Entity\FrzIncomePalletChamberArea.cs" />
+    <Compile Include="Entity\FrzIncomePalletObservedChamber.cs" />
+    <Compile Include="Entity\FrzPackingArmedPallet.cs" />
+    <Compile Include="Entity\FrzPackingArmedPalletDetail.cs" />
+    <Compile Include="Entity\FrzPackingAssingBingToTable.cs" />
+    <Compile Include="Entity\FrzPackingAssistanceLineInProcess.cs" />
+    <Compile Include="Entity\FrzPackingAssistanceLineOutProcess.cs" />
+    <Compile Include="Entity\FrzPackingAssistanceWorkStation.cs" />
+    <Compile Include="Entity\FrzPackingCreateBins.cs" />
+    <Compile Include="Entity\FrzPackingImportPallet.cs" />
+    <Compile Include="Entity\FrzPackingImportPalletDetail.cs" />
+    <Compile Include="Entity\FrzPackingLineInPeriods.cs" />
+    <Compile Include="Entity\FrzPackingLinesInProcess.cs" />
+    <Compile Include="Entity\FrzPackingLinesOutProcess.cs" />
+    <Compile Include="Entity\FrzChamberDispatchTunnels.cs" />
+    <Compile Include="Entity\FrzPackingLinesProcessPause.cs" />
+    <Compile Include="Entity\FrzPackingLinesProcessResponsible.cs" />
+    <Compile Include="Entity\FrzPackingLoss.cs" />
+    <Compile Include="Entity\FrzPackingResponsibleLines.cs" />
+    <Compile Include="Entity\FrzPackingResponsibleLinesDetail.cs" />
+    <Compile Include="Entity\FrzPackingSealedBags.cs" />
+    <Compile Include="Entity\FrzPackingSealersBag.cs" />
+    <Compile Include="Entity\FrzPackingSealersBagProccess.cs" />
+    <Compile Include="Entity\FrzPackingWorkStation.cs" />
+    <Compile Include="Entity\FrzPackingWorkStationProcess.cs" />
+    <Compile Include="Entity\FrzPackingWorkStationRoles.cs" />
+    <Compile Include="Entity\FrzPackingWorkStationRolesDetail.cs" />
+    <Compile Include="Entity\FrzPrePackingTypesCultive.cs" />
+    <Compile Include="Entity\FrzPrePackingTypesCut.cs" />
+    <Compile Include="Entity\FrzPrePackingTypesPacking.cs" />
+    <Compile Include="Entity\FrzProcessSampling.cs" />
+    <Compile Include="Entity\FrzLinesPackingOut.cs" />
+    <Compile Include="Entity\FrzLinesPackingViews.cs" />
+    <Compile Include="Entity\FrzPackingGroup.cs" />
+    <Compile Include="Entity\FrzPackingLines.cs" />
+    <Compile Include="Entity\FrzPackingLinesGroup.cs" />
+    <Compile Include="Entity\FrzProcessSamplingDefects.cs" />
+    <Compile Include="Entity\FrzProcessSamplingDetail.cs" />
+    <Compile Include="Entity\FrzReceptionFrozenCaliberUploadSap.cs" />
+    <Compile Include="Entity\FrzSelectionGreen.cs" />
+    <Compile Include="Entity\FrzSelectionGreenPallet.cs" />
+    <Compile Include="Entity\FrzSelectionGreenPalletSend.cs" />
+    <Compile Include="Entity\FrzSubGroup.cs" />
+    <Compile Include="Entity\FrzTypeCutPacking.cs" />
+    <Compile Include="Entity\FrzTypeExitCategory.cs" />
+    <Compile Include="Entity\FrzKardexMaturationCE.cs" />
+    <Compile Include="Entity\FrzLotProductionSelectionPalletDefect.cs" />
+    <Compile Include="Entity\FrzLotProductionSelectionPalletTransfer.cs" />
+    <Compile Include="Entity\FrzMaturationAmbient.cs" />
+    <Compile Include="Entity\FrzMaturationCalifornianEntryPallet.cs" />
+    <Compile Include="Entity\FrzMaturationChamberEntryPallet.cs" />
+    <Compile Include="Entity\FrzMaturationEnvironmentEntryPallet.cs" />
+    <Compile Include="Entity\FrzMaturationState.cs" />
+    <Compile Include="Entity\FrzMaturationStateParam.cs" />
+    <Compile Include="Entity\FrzMaturationTunnelEntryPallet.cs" />
+    <Compile Include="Entity\FrzMaturationTunnelPalletReEntry.cs" />
+    <Compile Include="Entity\FrzMatureBalancePallet.cs" />
+    <Compile Include="Entity\FrzMaturityFrozen.cs" />
+    <Compile Include="Entity\FrzPalletProcess.cs" />
+    <Compile Include="Entity\FrzPhFrozen.cs" />
+    <Compile Include="Entity\FrzPrePacking.cs" />
+    <Compile Include="Entity\FrzProcessRegistration.cs" />
+    <Compile Include="Entity\FrzProcessRegistrationDetail.cs" />
+    <Compile Include="Entity\FrzProductionCategory.cs" />
+    <Compile Include="Entity\FrzProductionLine.cs" />
+    <Compile Include="Entity\FrzProductionGroup.cs" />
+    <Compile Include="Entity\FrzProductionGroupDetail.cs" />
+    <Compile Include="Entity\FrzReceptionFrozenUploadSap.cs" />
+    <Compile Include="Entity\FrzSamplingLocation.cs" />
+    <Compile Include="Entity\FrzSamplingLocationSelection.cs" />
+    <Compile Include="Entity\FrzSizeFrozen.cs" />
+    <Compile Include="Entity\FrzTasteFrozen.cs" />
+    <Compile Include="Customize\FrzZoomSelectionCE.cs" />
+    <Compile Include="Entity\FrzLotProductionSelectionPallet.cs" />
+    <Compile Include="Entity\FrzLotProductionSelectionPalletSend.cs" />
+    <Compile Include="Entity\FrzTechnicalspecificationsByCultive.cs" />
+    <Compile Include="Entity\FrzTemperatureHoursEthylene.cs" />
+    <Compile Include="Entity\FrzTreatment.cs" />
+    <Compile Include="Entity\FrzTunnelMaduration.cs" />
+    <Compile Include="Entity\FrzTypeStateFinal.cs" />
+    <Compile Include="Entity\FrzWashSelection.cs" />
+    <Compile Include="Entity\FrzWeightBagStatic.cs" />
+    <Compile Include="Entity\FrzZoomSelection.cs" />
+    <Compile Include="Filter\FrzCoolingChamberFilter.cs" />
+    <Compile Include="Filter\FrzCategoryStateFruitFilter.cs" />
+    <Compile Include="Filter\FrzCreateTableFilter.cs" />
+    <Compile Include="Filter\FrzDollTableFilter.cs" />
+    <Compile Include="Filter\FrzExportPalletFilter.cs" />
+    <Compile Include="Filter\FrzDollTableVP_ListFilter.cs" />
+    <Compile Include="Filter\FrzFruitStateFilter.cs" />
+    <Compile Include="Filter\FrzKardexMaturationFilter.cs" />
+    <Compile Include="Filter\FrzLotProductionSelectionPalletSendFilter.cs" />
+    <Compile Include="Filter\FrzLotProductionSelectionPalletSend_SFilter.cs" />
+    <Compile Include="Filter\FrzMaturationAmbientFilter.cs" />
+    <Compile Include="Filter\FrzMaturationPalletVerifyEntryFilter.cs" />
+    <Compile Include="Filter\FrzMaturationTunnelPalletFilter.cs" />
+    <Compile Include="Filter\FrzMatureBalancePalletFilter.cs" />
+    <Compile Include="Filter\FrzPackingImportPalletFilter.cs" />
+    <Compile Include="Filter\FrzReceptionFrozenFilter.cs" />
+    <Compile Include="Filter\FrzSelectionLotFilter.cs" />
+    <Compile Include="Filter\FrzTunnelMaturationFilter.cs" />
+    <Compile Include="Filter\FrzLotProdSelectionFilter.cs" />
+    <Compile Include="Customize\FrzPackingWorkStationRolesCE.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Sunexpert.FreshProduction.Domain\SunExpert.FreshProduction.Domain.csproj">
+      <Project>{DD1C8FEB-3671-4AA2-8217-B364C5691B5D}</Project>
+      <Name>SunExpert.FreshProduction.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FreshProduction.Service\SunExpert.FreshProduction.Service.csproj">
+      <Project>{e08e79b0-c610-4c1e-96f8-63ef73bf7116}</Project>
+      <Name>SunExpert.FreshProduction.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232C9-7FA8-4452-BEB2-306563EA046D}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9db54817-0ce7-4799-aa7f-1c6a321a6de5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

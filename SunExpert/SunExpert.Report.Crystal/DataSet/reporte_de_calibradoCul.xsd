@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Salida" targetNamespace="http://tempuri.org/Salida.xsd" xmlns:mstns="http://tempuri.org/Salida.xsd" xmlns="http://tempuri.org/Salida.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Salida" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Salida" msprop:Generator_UserDSName="Salida">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="reporte_de_calibradoCul" msprop:Generator_TableClassName="reporte_de_calibradoCulDataTable" msprop:Generator_TableVarName="tablereporte_de_calibradoCul" msprop:Generator_RowChangedName="reporte_de_calibradoCulRowChanged" msprop:Generator_TablePropName="reporte_de_calibradoCul" msprop:Generator_RowDeletingName="reporte_de_calibradoCulRowDeleting" msprop:Generator_RowChangingName="reporte_de_calibradoCulRowChanging" msprop:Generator_RowEvHandlerName="reporte_de_calibradoCulRowChangeEventHandler" msprop:Generator_RowDeletedName="reporte_de_calibradoCulRowDeleted" msprop:Generator_RowClassName="reporte_de_calibradoCulRow" msprop:Generator_UserTableName="reporte_de_calibradoCul" msprop:Generator_RowEvArgName="reporte_de_calibradoCulRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Variedad" msprop:Generator_ColumnVarNameInTable="columnVariedad" msprop:Generator_ColumnPropNameInRow="Variedad" msprop:Generator_ColumnPropNameInTable="VariedadColumn" msprop:Generator_UserColumnName="Variedad" type="xs:string" minOccurs="0" />
+              <xs:element name="Jab_abas" msprop:Generator_ColumnVarNameInTable="columnJab_abas" msprop:Generator_ColumnPropNameInRow="Jab_abas" msprop:Generator_ColumnPropNameInTable="Jab_abasColumn" msprop:Generator_UserColumnName="Jab_abas" type="xs:string" minOccurs="0" />
+              <xs:element name="Kg_abas" msprop:Generator_ColumnVarNameInTable="columnKg_abas" msprop:Generator_ColumnPropNameInRow="Kg_abas" msprop:Generator_ColumnPropNameInTable="Kg_abasColumn" msprop:Generator_UserColumnName="Kg_abas" type="xs:string" minOccurs="0" />
+              <xs:element name="Cant_descarte" msprop:Generator_ColumnVarNameInTable="columnCant_descarte" msprop:Generator_ColumnPropNameInRow="Cant_descarte" msprop:Generator_ColumnPropNameInTable="Cant_descarteColumn" msprop:Generator_UserColumnName="Cant_descarte" type="xs:string" minOccurs="0" />
+              <xs:element name="Por_descarte" msprop:Generator_ColumnVarNameInTable="columnPor_descarte" msprop:Generator_ColumnPropNameInRow="Por_descarte" msprop:Generator_ColumnPropNameInTable="Por_descarteColumn" msprop:Generator_UserColumnName="Por_descarte" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

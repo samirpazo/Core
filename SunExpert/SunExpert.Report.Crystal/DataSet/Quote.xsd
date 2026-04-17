@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1" msprop:Generator_UserDSName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Quote" msprop:Generator_TableClassName="AcademicTrainingDataTable" msprop:Generator_TableVarName="tableAcademicTraining" msprop:Generator_RowChangedName="AcademicTrainingRowChanged" msprop:Generator_TablePropName="AcademicTraining" msprop:Generator_RowDeletingName="AcademicTrainingRowDeleting" msprop:Generator_RowChangingName="AcademicTrainingRowChanging" msprop:Generator_RowEvHandlerName="AcademicTrainingRowChangeEventHandler" msprop:Generator_RowDeletedName="AcademicTrainingRowDeleted" msprop:Generator_RowClassName="AcademicTrainingRow" msprop:Generator_UserTableName="AcademicTraining" msprop:Generator_RowEvArgName="AcademicTrainingRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SupName" msprop:Generator_ColumnVarNameInTable="columnTypeProfileText" msprop:Generator_ColumnPropNameInRow="TypeProfileText" msprop:Generator_ColumnPropNameInTable="TypeProfileTextColumn" msprop:Generator_UserColumnName="TypeProfileText" type="xs:string" minOccurs="0" />
+              <xs:element name="QuoDocumentNumber" msprop:Generator_ColumnVarNameInTable="columnPprDescription" msprop:Generator_ColumnPropNameInRow="PprDescription" msprop:Generator_ColumnPropNameInTable="PprDescriptionColumn" msprop:Generator_UserColumnName="PprDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="QuoDate" type="xs:string" minOccurs="0" />
+              <xs:element name="QuoContactName" type="xs:string" minOccurs="0" />
+              <xs:element name="QuoContactEmail" type="xs:string" minOccurs="0" />
+              <xs:element name="QuoContactTelephone" type="xs:string" minOccurs="0" />
+              <xs:element name="UserName" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="QuoteDetail" msprop:Generator_TableClassName="ComplementaryKnowledgeDataTable" msprop:Generator_TableVarName="tableComplementaryKnowledge" msprop:Generator_RowChangedName="ComplementaryKnowledgeRowChanged" msprop:Generator_TablePropName="ComplementaryKnowledge" msprop:Generator_RowDeletingName="ComplementaryKnowledgeRowDeleting" msprop:Generator_RowChangingName="ComplementaryKnowledgeRowChanging" msprop:Generator_RowEvHandlerName="ComplementaryKnowledgeRowChangeEventHandler" msprop:Generator_RowDeletedName="ComplementaryKnowledgeRowDeleted" msprop:Generator_RowClassName="ComplementaryKnowledgeRow" msprop:Generator_UserTableName="ComplementaryKnowledge" msprop:Generator_RowEvArgName="ComplementaryKnowledgeRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ArtCode" msprop:Generator_ColumnVarNameInTable="columnTypeProfileText" msprop:Generator_ColumnPropNameInRow="TypeProfileText" msprop:Generator_ColumnPropNameInTable="TypeProfileTextColumn" msprop:Generator_UserColumnName="TypeProfileText" type="xs:string" minOccurs="0" />
+              <xs:element name="DerDescription" msprop:Generator_ColumnVarNameInTable="columnPprDescription" msprop:Generator_ColumnPropNameInRow="PprDescription" msprop:Generator_ColumnPropNameInTable="PprDescriptionColumn" msprop:Generator_UserColumnName="PprDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="DerQuantity" msprop:Generator_ColumnVarNameInTable="columnone" msprop:Generator_ColumnPropNameInRow="one" msprop:Generator_ColumnPropNameInTable="oneColumn" msprop:Generator_UserColumnName="one" type="xs:string" minOccurs="0" />
+              <xs:element name="UnitMeasurement" msprop:Generator_ColumnVarNameInTable="columntwo" msprop:Generator_ColumnPropNameInRow="two" msprop:Generator_ColumnPropNameInTable="twoColumn" msprop:Generator_UserColumnName="two" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

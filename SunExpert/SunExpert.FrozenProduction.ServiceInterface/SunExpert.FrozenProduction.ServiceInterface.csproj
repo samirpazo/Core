@@ -1,0 +1,220 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CA4B3BD8-F844-49B7-A82E-05EEF7CAE301}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.FrozenProduction.ServiceInterface</RootNamespace>
+    <AssemblyName>SunExpert.FrozenProduction.ServiceInterface</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="SunExpert.FrozenProduction.Domain, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\SunExpert.FrozenProduction.Domain\obj\Debug\SunExpert.FrozenProduction.Domain.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FrzLotUnderObservationService.cs" />
+    <Compile Include="IFrzAssemblyBigBoxService.cs" />
+    <Compile Include="IFrzAssemblyStaticService.cs" />
+    <Compile Include="IFrzAssingBingToLineService.cs" />
+    <Compile Include="IFrzChamberCustomerBrandDetailService.cs" />
+    <Compile Include="IFrzChamberCustomerBrandService.cs" />
+    <Compile Include="IFrzChamberDispatchPickingService.cs" />
+    <Compile Include="IFrzChamberDispatchTunnelsChamberService.cs" />
+    <Compile Include="IFrzchamberdispatchtunnelsLevelService.cs" />
+    <Compile Include="IFrzChamberIncomePalletService.cs" />
+    <Compile Include="IFrzChamberPalletDispatchService.cs" />
+    <Compile Include="IFrzChamberPalletLossesDtlService.cs" />
+    <Compile Include="IFrzChamberPalletLossesService.cs" />
+    <Compile Include="IFrzChamberPickingService.cs" />
+    <Compile Include="IFrzChamberPrePackingDispatchService.cs" />
+    <Compile Include="IFrzChamberPrePackingService.cs" />
+    <Compile Include="IFrzChamberReEntryService.cs" />
+    <Compile Include="IFrzConditioningRoleService.cs" />
+    <Compile Include="IFrzConfigurationFrozenService.cs" />
+    <Compile Include="IFrzCtnAddDefectsProcessService.cs" />
+    <Compile Include="IFrzCtnDetailLinesProcessService.cs" />
+    <Compile Include="IFrzCtnLinesProcessCutService.cs" />
+    <Compile Include="IFrzCtnLinesProcessResponsibleService.cs" />
+    <Compile Include="IFrzCtnLinesProcessService.cs" />
+    <Compile Include="IFrzCtnLinesProcessStopService.cs" />
+    <Compile Include="IFrzCtnMangosHoursService.cs" />
+    <Compile Include="IFrzCtnMeasurementMinuteService.cs" />
+    <Compile Include="IFrzCtnPalletsDiscartLotService.cs" />
+    <Compile Include="IFrzCtnPermissionsPersonByGroupService.cs" />
+    <Compile Include="IFrzCtnProcessContainersService.cs" />
+    <Compile Include="IFrzCtnResponsibleStopDetailService.cs" />
+    <Compile Include="IFrzCtnResponsibleStopService.cs" />
+    <Compile Include="IFrzCtnSendKgLinesProcessService.cs" />
+    <Compile Include="IFrzDefectsProcessService.cs" />
+    <Compile Include="IFrzDistributionBoxesPalletsService.cs" />
+    <Compile Include="IFrzDollTableService.cs" />
+    <Compile Include="IFrzIncomePalletChamberAreaService.cs" />
+    <Compile Include="IFrzIncomePalletObservedChamberService.cs" />
+    <Compile Include="IFrzIncomePalletRepackingService.cs" />
+    <Compile Include="IFrzLotProductionSelectionPalletListService.cs" />
+    <Compile Include="IFrzObservationsPackingService.cs" />
+    <Compile Include="IFrzPackingArmedBoxService.cs" />
+    <Compile Include="IFrzPackingArmedPalletService.cs" />
+    <Compile Include="IFrzPackingAssingBingToTableService.cs" />
+    <Compile Include="IFrzPackingAssistanceLineInProcessService.cs" />
+    <Compile Include="IFrzPackingAssistanceLineOutProcessService.cs" />
+    <Compile Include="IFrzPackingAssistanceWorkStationService.cs" />
+    <Compile Include="IFrzPackingCreateBinsService.cs" />
+    <Compile Include="IFrzPackingImportPalletService.cs" />
+    <Compile Include="IFrzPackingLineInPeriodsService.cs" />
+    <Compile Include="IFrzPackingLinesInProcessControllerService.cs" />
+    <Compile Include="IFrzPackingLinesOutProcessService.cs" />
+    <Compile Include="IFrzPackingLinesProcessPauseService.cs" />
+    <Compile Include="IFrzChamberDispatchTunnelsServicio.cs" />
+    <Compile Include="IFrzPackingLinesProcessResponsibleService.cs" />
+    <Compile Include="IFrzPackingLossService.cs" />
+    <Compile Include="IFrzPackingResponsibleLinesService.cs" />
+    <Compile Include="IFrzPackingSealedBagsService.cs" />
+    <Compile Include="IFrzPackingSealersBagService.cs" />
+    <Compile Include="IFrzPackingWorkStationProcessService.cs" />
+    <Compile Include="IFrzPackingWorkStationRolesService.cs" />
+    <Compile Include="IFrzPackingWorkStationService.cs" />
+    <Compile Include="IFrzProcessSamplingService.cs" />
+    <Compile Include="IFrzLinesPackingOutService.cs" />
+    <Compile Include="IFrzLinesPackingViewsService.cs" />
+    <Compile Include="IFrzPackingGroupService.cs" />
+    <Compile Include="IFrzPackingLinesGroupService.cs" />
+    <Compile Include="IFrzPackingLinesService.cs" />
+    <Compile Include="IFrzSelectionGreenPalletService.cs" />
+    <Compile Include="IFrzSelectionGreenService.cs" />
+    <Compile Include="IFrzSubGroupService.cs" />
+    <Compile Include="IFrzTypeCutPackingService.cs" />
+    <Compile Include="IFrzTypeExitCategoryService.cs" />
+    <Compile Include="IFrzDollProccessService.cs" />
+    <Compile Include="IFrzAcidityFrozenService.cs" />
+    <Compile Include="IFrzBoardingChamberService.cs" />
+    <Compile Include="IFrzCalifornianService.cs" />
+    <Compile Include="IFrzCategoryStateFruitService.cs" />
+    <Compile Include="IFrzChangeMaturationService.cs" />
+    <Compile Include="IFrzColorByCultiveService.cs" />
+    <Compile Include="IFrzConfigTunnelStatusService.cs" />
+    <Compile Include="IFrzCreateTableService.cs" />
+    <Compile Include="IFrzCustomersMaturationService.cs" />
+    <Compile Include="IFrzDamageFlawCultiveService.cs" />
+    <Compile Include="IFrzDamageJabaService.cs" />
+    <Compile Include="IFrzDashboardMaturationService.cs" />
+    <Compile Include="IFrzDiscardDefectCultiveService.cs" />
+    <Compile Include="IFrzDiscardReceptionProcessService.cs" />
+    <Compile Include="IFrzDisinfectedSelectionService.cs" />
+    <Compile Include="IFrzExportPalletCustomerService.cs" />
+    <Compile Include="IFrzBrixFrozenService.cs" />
+    <Compile Include="IFrzColorFrozenService.cs" />
+    <Compile Include="IFrzCoolingChamberService.cs" />
+    <Compile Include="IFrzDamageFrozenService.cs" />
+    <Compile Include="IFrzDisinfectedPalletService.cs" />
+    <Compile Include="IFrzExportPalletDetailService.cs" />
+    <Compile Include="IFrzExportPalletService.cs" />
+    <Compile Include="IFrzFruitStateService.cs" />
+    <Compile Include="IFrzLotProductionSelectionPalletDefectService.cs" />
+    <Compile Include="IFrzLotProductionSelectionPalletSendService.cs" />
+    <Compile Include="IFrzLotProductionSelectionPalletService.cs" />
+    <Compile Include="IFrzfrozenSamplingService.cs" />
+    <Compile Include="IFrzMaturationAmbientService.cs" />
+    <Compile Include="IFrzMaturationFloorPalletService.cs" />
+    <Compile Include="IFrzMaturationStateService.cs" />
+    <Compile Include="IFrzMaturationTunnelPalletReEntryService.cs" />
+    <Compile Include="IFrzMaturationTunnelPalletService.cs" />
+    <Compile Include="IFrzMatureBalancePalletService.cs" />
+    <Compile Include="IFrzPalletProcessService.cs" />
+    <Compile Include="IFrzPrePackingService.cs" />
+    <Compile Include="IFrzProcessRegistrationDetailService.cs" />
+    <Compile Include="IFrzProcessRegistrationService.cs" />
+    <Compile Include="IFrzProductioLineService.cs" />
+    <Compile Include="IFrzProductionCategoryService.cs" />
+    <Compile Include="IFrzProductionGroupDetailService.cs" />
+    <Compile Include="IFrzProductionGroupService.cs" />
+    <Compile Include="IFrzReceptionFrozenService.cs" />
+    <Compile Include="IFrzSamplingLocationSelectionService.cs" />
+    <Compile Include="IFrzSamplingLocationService.cs" />
+    <Compile Include="IFrzSelectionLotService.cs" />
+    <Compile Include="IFrzStockMadurationService.cs" />
+    <Compile Include="IFrzTechnicalspecificationsByCultiveService.cs" />
+    <Compile Include="IFrzTechnicalSpecificationService.cs" />
+    <Compile Include="IFrzTemperatureHoursEthyleneService.cs" />
+    <Compile Include="IFrzTreatmentService.cs" />
+    <Compile Include="IFrzTunnelMadurationService.cs" />
+    <Compile Include="IFrzTypeStateFinalService.cs" />
+    <Compile Include="IFrzWashSelectionService.cs" />
+    <Compile Include="IFrzZoomSelectionService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReportMaduration\IFrzReportKardexMadurationService.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232C9-7FA8-4452-BEB2-306563EA046D}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9db54817-0ce7-4799-aa7f-1c6a321a6de5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Security.Domain\SunExpert.Security.Domain.csproj">
+      <Project>{83AE44F1-9ECF-4D75-93FD-A6563CA82E36}</Project>
+      <Name>SunExpert.Security.Domain</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,216 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2BDB08F1-51A5-4FAE-BE2C-C0B74B0C0DAD}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.General.Repository</RootNamespace>
+    <AssemblyName>SunExpert.General.Repository</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CodeFirstStoreFunctions">
+      <HintPath>..\References\CodeFirstStoreFunctions.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework">
+      <HintPath>..\References\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Configuration\GenObjectAliasConfiguration.cs" />
+    <Compile Include="Configuration\GenPushNotificationsCollaboratorConfiguration.cs" />
+    <Compile Include="Configuration\GenScrudConfiguration.cs" />
+    <Compile Include="Configuration\GenParameterPermissionUserConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionTrainingsConfiguration.cs" />
+    <Compile Include="Configuration\GenServiceResponsabilityConfiguration.cs" />
+    <Compile Include="Configuration\GenAreaConfiguration.cs" />
+    <Compile Include="Configuration\GenCampaignAreaConfiguration.cs" />
+    <Compile Include="Configuration\GenCampaignConfiguration.cs" />
+    <Compile Include="Configuration\GenCompanyConfiguration.cs" />
+    <Compile Include="Configuration\GenDefinitionConfiguration.cs" />
+    <Compile Include="Configuration\GenDefinitionDetailConfiguration.cs" />
+    <Compile Include="Configuration\GenDefinitionGroupConfiguration.cs" />
+    <Compile Include="Configuration\GenDefinitionGroupDetailConfiguration.cs" />
+    <Compile Include="Configuration\GenJuridicPersonConfiguration.cs" />
+    <Compile Include="Configuration\GenLevelApprovalConfiguration.cs" />
+    <Compile Include="Configuration\GenLevelApprovalPositionConfiguration.cs" />
+    <Compile Include="Configuration\GenNaturalPersonDriverConfiguration.cs" />
+    <Compile Include="Configuration\GenNaturalPersonConfiguration.cs" />
+    <Compile Include="Configuration\GenNumerationConfiguration.cs" />
+    <Compile Include="Configuration\GenNumerationDocumentConfiguration.cs" />
+    <Compile Include="Configuration\GenParameterConfiguration.cs" />
+    <Compile Include="Configuration\GenPersonAddressConfiguration.cs" />
+    <Compile Include="Configuration\GenPersonConfiguration.cs" />
+    <Compile Include="Configuration\GenPersonEmailConfiguration.cs" />
+    <Compile Include="Configuration\GenPersonTelephoneConfiguration.cs" />
+    <Compile Include="Configuration\GenPersonVisitConfiguration.cs" />
+    <Compile Include="Configuration\GenPersonZonConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionBackgroundConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionFunctionConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionFunctionRecordConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionIndicatorConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionIndicatorRecordConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionObservationConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionProfileConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionProfileRecordConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionReportConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionReportRecordConfiguration.cs" />
+    <Compile Include="Configuration\GenPositionWorkingConditionConfiguration.cs" />
+    <Compile Include="Configuration\GenProfessionConfiguration.cs" />
+    <Compile Include="Configuration\GenPropertySettingsConfiguration.cs" />
+    <Compile Include="Configuration\GenPurchaseConfiguration.cs" />
+    <Compile Include="Configuration\GenSystemComponentConfiguration.cs" />
+    <Compile Include="Configuration\GenSystemConfiguration.cs" />
+    <Compile Include="Configuration\GenWhatsAppConfiguration.cs" />
+    <Compile Include="Configuration\GenZoneCompanyConfiguration.cs" />
+    <Compile Include="Context\GenObjectAliasContext.cs" />
+    <Compile Include="Context\GenPushNotificationsCollaboratorsContext.cs" />
+    <Compile Include="Context\PushNotificationContext.cs" />
+    <Compile Include="Context\GenPaymentSlipsContext.cs" />
+    <Compile Include="Context\GenScrudContext.cs" />
+    <Compile Include="Context\GenParameterPermissionUserContext.cs" />
+    <Compile Include="Context\GenPositionTrainingsContext.cs" />
+    <Compile Include="Context\GenServiceResponsabilityContext.cs" />
+    <Compile Include="Context\GenAreaContext.cs" />
+    <Compile Include="Context\GenCampaignAreaContext.cs" />
+    <Compile Include="Context\GenCampaignContext.cs" />
+    <Compile Include="Context\GenCompanyContext.cs" />
+    <Compile Include="Context\GenDefinitionContext.cs" />
+    <Compile Include="Context\GenDefinitionGroupContext.cs" />
+    <Compile Include="Context\GeneralContext.cs" />
+    <Compile Include="Context\GeneralContextFactory.cs" />
+    <Compile Include="Context\GenGenericFieldsContext.cs" />
+    <Compile Include="Context\GenGenericTypeContext.cs" />
+    <Compile Include="Context\GenLevelApprovalContext.cs" />
+    <Compile Include="Context\GenNumerationContext.cs" />
+    <Compile Include="Context\GenParameterContext.cs" />
+    <Compile Include="Context\GenPersonContext.cs" />
+    <Compile Include="Context\GenPersonVisitContext.cs" />
+    <Compile Include="Context\GenPersonZonContext.cs" />
+    <Compile Include="Context\GenPositionContext.cs" />
+    <Compile Include="Context\GenProfessionContext.cs" />
+    <Compile Include="Context\GenPropertySettingsContext.cs" />
+    <Compile Include="Context\GenPurchaseContext.cs" />
+    <Compile Include="Context\GenSendMessageContext.cs" />
+    <Compile Include="Context\GenSystemComponentContext.cs" />
+    <Compile Include="Context\GenSystemContext.cs" />
+    <Compile Include="Context\GenZoneCompanyContext.cs" />
+    <Compile Include="Repository\GenObjectAliasRepository.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Repository\GeneralRepository.cs" />
+    <Compile Include="Repository\GeneralRepositoryFactory.cs" />
+    <Compile Include="UoW\GeneralUoW.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.ConnectionSecurity\SunExpert.Framework.ConnectionSecurity.csproj">
+      <Project>{DF938FF8-6014-4FD0-A448-3EFF1A746D83}</Project>
+      <Name>SunExpert.Framework.ConnectionSecurity</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataContextInterface\SunExpert.Framework.DataContextInterface.csproj">
+      <Project>{EB47DFEF-F3D2-45F4-AA67-81E02A8E6371}</Project>
+      <Name>SunExpert.Framework.DataContextInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataContext\SunExpert.Framework.DataContext.csproj">
+      <Project>{d6dc85d8-8863-4669-8bf9-2861c00cb5e3}</Project>
+      <Name>SunExpert.Framework.DataContext</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepository\SunExpert.Framework.DataRepository.csproj">
+      <Project>{33f6c536-00b1-4e71-8275-060c22b54b47}</Project>
+      <Name>SunExpert.Framework.DataRepository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6bdf7c41-4cca-43f0-802a-e16caffe56b5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoW\SunExpert.Framework.DataUoW.csproj">
+      <Project>{367e16cd-85bb-49ff-91ad-42aab57a1916}</Project>
+      <Name>SunExpert.Framework.DataUoW</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Enum\SunExpert.Framework.Enum.csproj">
+      <Project>{9BF82477-556B-4704-B6E8-A6FA57D9C788}</Project>
+      <Name>SunExpert.Framework.Enum</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.Sql\SunExpert.Framework.Sql.csproj">
+      <Project>{8DA27DFE-230C-44C6-8D6F-947614CBCE06}</Project>
+      <Name>SunExpert.Framework.Sql</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232c9-7fa8-4452-beb2-306563ea046d}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.RepositoryInterface\SunExpert.General.RepositoryInterface.csproj">
+      <Project>{22712FD4-92F5-4342-9B90-62886FD7DB35}</Project>
+      <Name>SunExpert.General.RepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9db54817-0ce7-4799-aa7f-1c6a321a6de5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

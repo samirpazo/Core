@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4605C126-9BA1-44B2-A4AC-627FBC699821}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.FrozenProduction.RepositoryInterface</RootNamespace>
+    <AssemblyName>SunExpert.FrozenProduction.RepositoryInterface</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Repository\FrzChamberDispatchTunnelsChamberRepository.cs" />
+    <Compile Include="Repository\FrzChamberPinckingRepository.cs" />
+    <Compile Include="Repository\FrzFruitStateRepository.cs" />
+    <Compile Include="Repository\FrzPackingGroupRepository.cs" />
+    <Compile Include="Repository\IFrozenProductionRepository.cs" />
+    <Compile Include="Repository\IFrzPackingImportPalletRepository.cs" />
+    <Compile Include="UoW\IFrozenProductionUoW.cs" />
+    <Compile Include="Repository\IFrzAcidityFrozenRepository.cs" />
+    <Compile Include="Repository\IFrzAssemblyBigBoxRepository.cs" />
+    <Compile Include="Repository\IFrzAssemblyStaticRepository.cs" />
+    <Compile Include="Repository\IFrzAssingBingToLineRepository.cs" />
+    <Compile Include="Repository\IFrzBoardingChamberRepository.cs" />
+    <Compile Include="Repository\IFrzBrixFrozenRepository.cs" />
+    <Compile Include="Repository\IFrzCalifornianRepository.cs" />
+    <Compile Include="Repository\IFrzCategoryStateFruitRepository.cs" />
+    <Compile Include="Repository\IFrzChamberCustomerBrandDetailRepository.cs" />
+    <Compile Include="Repository\IFrzChamberCustomerBrandRepository.cs" />
+    <Compile Include="Repository\IFrzChamberDispatchPickingRepository.cs" />
+    <Compile Include="Repository\IFrzchamberdispatchtunnelsLevelRepository.cs" />
+    <Compile Include="Repository\IFrzChamberDispatchTunnelsRepository.cs" />
+    <Compile Include="Repository\IFrzChamberIncomePalletRepository.cs" />
+    <Compile Include="Repository\IFrzChamberPalletDispatchRepository.cs" />
+    <Compile Include="Repository\IFrzChamberPalletLossesDtlRepository.cs" />
+    <Compile Include="Repository\IFrzChamberPalletLossesRepository.cs" />
+    <Compile Include="Repository\IFrzChamberPrePackingDispatchRepository.cs" />
+    <Compile Include="Repository\IFrzChamberPrePackingRepository.cs" />
+    <Compile Include="Repository\IFrzChamberReEntryRepository.cs" />
+    <Compile Include="Repository\IFrzChangeMadurationRepository.cs" />
+    <Compile Include="Repository\IFrzColorByCultiveRepository.cs" />
+    <Compile Include="Repository\IFrzColorFrozenRepository.cs" />
+    <Compile Include="Repository\IFrzConditioningRoleRepository.cs" />
+    <Compile Include="Repository\IFrzConfigTunnelStatusRepository.cs" />
+    <Compile Include="Repository\IFrzConfigurationFrozenRepository.cs" />
+    <Compile Include="Repository\IFrzCoolingChamberRepository.cs" />
+    <Compile Include="Repository\IFrzCreateTableRepository.cs" />
+    <Compile Include="Repository\IFrzCtnDetailLinesProcessRepository.cs" />
+    <Compile Include="Repository\IFrzCtnLinesProcessCutRepository.cs" />
+    <Compile Include="Repository\IFrzCtnLinesProcessResponsibleDetailRepository.cs" />
+    <Compile Include="Repository\IFrzCtnLinesProcessRespository.cs" />
+    <Compile Include="Repository\IFrzCtnLinesProcessStopRepository.cs" />
+    <Compile Include="Repository\IFrzCtnMangosHoursRepository.cs" />
+    <Compile Include="Repository\IFrzCtnMeasurementMinuteRepository.cs" />
+    <Compile Include="Repository\IFrzCtnPalletsDiscartLotRepository.cs" />
+    <Compile Include="Repository\IFrzCtnPermissionsPersonByGroupRepository.cs" />
+    <Compile Include="Repository\IFrzCtnProcessContainersRepository.cs" />
+    <Compile Include="Repository\IFrzCtnResponsibleStopDetailRepository.cs" />
+    <Compile Include="Repository\IFrzCtnResponsibleStopRepository.cs" />
+    <Compile Include="Repository\IFrzCtnSendKgLinesProcessRepository.cs" />
+    <Compile Include="Repository\IFrzCustomersMaturationRepository.cs" />
+    <Compile Include="Repository\IFrzDamageFlawCultiveRepository.cs" />
+    <Compile Include="Repository\IFrzDamageFrozenRepository.cs" />
+    <Compile Include="Repository\IFrzDamageJabaRepository.cs" />
+    <Compile Include="Repository\IFrzDashboardMaturationRepository.cs" />
+    <Compile Include="Repository\IFrzDefectsProcessRepository.cs" />
+    <Compile Include="Repository\IFrzDiscardDefectCultiveRepository.cs" />
+    <Compile Include="Repository\IFrzDisinfectedPalletRepository.cs" />
+    <Compile Include="Repository\IFrzDisinfectedSelectionRepository.cs" />
+    <Compile Include="Repository\IFrzDistributionBoxesPalletsRepository.cs" />
+    <Compile Include="Repository\IFrzDollProccessRepository.cs" />
+    <Compile Include="Repository\IFrzDollTableRepository.cs" />
+    <Compile Include="Repository\IFrzExportPalletCustomerRepository.cs" />
+    <Compile Include="Repository\IFrzExportPalletDetailRepository.cs" />
+    <Compile Include="Repository\IFrzExportPalletRepository.cs" />
+    <Compile Include="Repository\IFrzfrozenSamplingRepository.cs" />
+    <Compile Include="Repository\IFrzIncomePalletChamberAreaRepository.cs" />
+    <Compile Include="Repository\IFrzIncomePalletObservedChamberRepository.cs" />
+    <Compile Include="Repository\IFrzIncomePalletRepackingRepository.cs" />
+    <Compile Include="Repository\IFrzLinesPackingOutRepository.cs" />
+    <Compile Include="Repository\IFrzLinesPackingViewsRepository.cs" />
+    <Compile Include="Repository\IFrzLotProductionSelectionPalletDefectRepository.cs" />
+    <Compile Include="Repository\IFrzLotProductionSelectionPalletRepository.cs" />
+    <Compile Include="Repository\IFrzLotProductionSelectionPalletSendRepository.cs" />
+    <Compile Include="Repository\IFrzLotUnderObservationRepository.cs" />
+    <Compile Include="Repository\IFrzMaturationAmbientRepository.cs" />
+    <Compile Include="Repository\IFrzMaturationFloorPalletRepository.cs" />
+    <Compile Include="Repository\IFrzMaturationStateRepository.cs" />
+    <Compile Include="Repository\IFrzMaturationTunnelPalletReEntryRepository.cs" />
+    <Compile Include="Repository\IFrzMaturationTunnelPalletRepository.cs" />
+    <Compile Include="Repository\IFrzMatureBalancePalletRepository.cs" />
+    <Compile Include="Repository\IFrzMaturityFrozenRepository.cs" />
+    <Compile Include="Repository\IFrzObservationsPackingRepository.cs" />
+    <Compile Include="Repository\IFrzPackingArmedBoxRepository.cs" />
+    <Compile Include="Repository\IFrzPackingArmedPalletRepository.cs" />
+    <Compile Include="Repository\IFrzPackingAssingBingToTableRepository.cs" />
+    <Compile Include="Repository\IFrzPackingCreateBinsRepository.cs" />
+    <Compile Include="Repository\IFrzPackingGroupRepository.cs" />
+    <Compile Include="Repository\IFrzPackingLineInPeriodsRepository.cs" />
+    <Compile Include="Repository\IFrzPackingLinesGroupRepository.cs" />
+    <Compile Include="Repository\IFrzPackingLinesInProcessRepository.cs" />
+    <Compile Include="Repository\IFrzPackingLinesOutProcessRepository.cs" />
+    <Compile Include="Repository\IFrzPackingLinesProcessPauseRepository.cs" />
+    <Compile Include="Repository\IFrzPackingLinesProcessResponsibleRepository.cs" />
+    <Compile Include="Repository\IFrzPackingLinesRepository.cs" />
+    <Compile Include="Repository\IFrzPackingResponsibleLinesRepository.cs" />
+    <Compile Include="Repository\IFrzPackingSealedBagsRepository.cs" />
+    <Compile Include="Repository\IFrzPackingSealersBagRepository.cs" />
+    <Compile Include="Repository\IFrzPackingWorkStationProcessRepository.cs" />
+    <Compile Include="Repository\IFrzPackingWorkStationRepository.cs" />
+    <Compile Include="Repository\IFrzPackingWorkStationRolesRepository.cs" />
+    <Compile Include="Repository\IFrzPalletProcessRepostory.cs" />
+    <Compile Include="Repository\IFrzPrePackingRepository.cs" />
+    <Compile Include="Repository\IFrzProcessRegistrationDetailRepository.cs" />
+    <Compile Include="Repository\IFrzProcessRegistrationRepository.cs" />
+    <Compile Include="Repository\IFrzProcessSamplingRepository.cs" />
+    <Compile Include="Repository\IFrzProductionCategoryRepository.cs" />
+    <Compile Include="Repository\IFrzProductionGroupDetailRepository.cs" />
+    <Compile Include="Repository\IFrzProductionGroupRepository.cs" />
+    <Compile Include="Repository\IFrzProductionLineRepository.cs" />
+    <Compile Include="Repository\IFrzReceptionFrozenRepository.cs" />
+    <Compile Include="Repository\IFrzSamplingLocationRepository.cs" />
+    <Compile Include="Repository\IFrzSamplingLocationSelectionRepository.cs" />
+    <Compile Include="Repository\IFrzSelectionGreenPalletRepository.cs" />
+    <Compile Include="Repository\IFrzSelectionGreenRepository.cs" />
+    <Compile Include="Repository\IFrzSelectionLotRepositorycs.cs" />
+    <Compile Include="Repository\IFrzSubGroupRepository.cs" />
+    <Compile Include="Repository\IFrzTechnicalspecificationsByCultive.cs" />
+    <Compile Include="Repository\IFrzTechnicalSpecificatioRepository.cs" />
+    <Compile Include="Repository\IFrzTemperatureHoursEthyleneRepository.cs" />
+    <Compile Include="Repository\IFrzTreatmentRepository.cs" />
+    <Compile Include="Repository\IFrzTunnelMadurationRepository.cs" />
+    <Compile Include="Repository\IFrzTypeCutPackingRepository.cs" />
+    <Compile Include="Repository\IFrzTypeExitCategoryRepository.cs" />
+    <Compile Include="Repository\IFrzTypeStateFinalRepository.cs" />
+    <Compile Include="Repository\IFrzWashSelectionRepository.cs" />
+    <Compile Include="Repository\IFzsZoomSelectionRepository.cs" />
+    <Compile Include="Repository\ReportMaduration\IFrzReportKardexMadurationRepository.cs" />
+    <Compile Include="Repository\StokMaduration\IFrzStockMadurationRepository.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Sunexpert.FreshProduction.Domain\SunExpert.FreshProduction.Domain.csproj">
+      <Project>{DD1C8FEB-3671-4AA2-8217-B364C5691B5D}</Project>
+      <Name>SunExpert.FreshProduction.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.FrozenProduction.Domain\SunExpert.FrozenProduction.Domain.csproj">
+      <Project>{17589D86-A0C6-4C26-B224-DEEBD2C43523}</Project>
+      <Name>SunExpert.FrozenProduction.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.General.Domain\SunExpert.General.Domain.csproj">
+      <Project>{907232C9-7FA8-4452-BEB2-306563EA046D}</Project>
+      <Name>SunExpert.General.Domain</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9DB54817-0CE7-4799-AA7F-1C6A321A6DE5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

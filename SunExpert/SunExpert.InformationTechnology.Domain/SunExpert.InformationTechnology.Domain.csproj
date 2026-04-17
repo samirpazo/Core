@@ -1,0 +1,199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7EEA6680-061B-49A5-BE66-06052947CEA0}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SunExpert.InformationTechnology.Domain</RootNamespace>
+    <AssemblyName>SunExpert.InformationTechnology.Domain</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Customize\GenAreaCE.cs" />
+    <Compile Include="Customize\IteEquipmentAssignmentCE.cs" />
+    <Compile Include="Customize\TicAccessoryAssignmentHistoryCE.cs" />
+    <Compile Include="Customize\TicDashboardStatistics.cs" />
+    <Compile Include="Customize\TicDashboardTableStatisticsCE.cs" />
+    <Compile Include="Customize\TicEquipmentAssignamentNewDetailCE.cs" />
+    <Compile Include="Customize\TicEquipmentAssignamentNewCE.cs" />
+    <Compile Include="Customize\TicEquipmentAccessoryCE.cs" />
+    <Compile Include="Customize\TicEquipmentExcelCE.cs" />
+    <Compile Include="Customize\TicEquipmentMaintenanceByIdCE.cs" />
+    <Compile Include="Customize\TicEquipmentMaintenanceCE.cs" />
+    <Compile Include="Customize\TicEquipmentMaintenanceDetailReportCE.cs" />
+    <Compile Include="Customize\TicEquipmentMaintenanceDetailReprograListCE.cs" />
+    <Compile Include="Customize\TicEquipmentMaintenanceDetailReprogramCE.cs" />
+    <Compile Include="Customize\TicEquipmentMaintenanceGroupDetailCE.cs" />
+    <Compile Include="Customize\TicEquipmentMaintenanceListCE.cs" />
+    <Compile Include="Customize\TicEquipmentMaintenanceReportByIdCE.cs" />
+    <Compile Include="Customize\TicEquipmentMaintenanceReprogramByIdCE.cs" />
+    <Compile Include="Customize\TicEquipmentMaintenanceTasksCE.cs" />
+    <Compile Include="Customize\TicEquipmentRentalCE.cs" />
+    <Compile Include="Customize\TicRequirementsRequestCE.cs" />
+    <Compile Include="Customize\TicLicenceAvailableCE.cs" />
+    <Compile Include="Customize\TicLicenseHistoryCE.cs" />
+    <Compile Include="Customize\TicSprintCE.cs" />
+    <Compile Include="Customize\TicSprintcolumns.cs" />
+    <Compile Include="Customize\TicTaskBacklogCE.cs" />
+    <Compile Include="Customize\TicTaskProjectCE.cs" />
+    <Compile Include="Customize\TicUnsubscribeCE.cs" />
+    <Compile Include="Customize\TicEquipmentHistoryCE.cs" />
+    <Compile Include="Customize\TicEquipmentLicenseCE.cs" />
+    <Compile Include="Customize\TicEquipmentDetailDevolutionCE.cs" />
+    <Compile Include="Customize\TicEquipmentCharacteristicCE.cs" />
+    <Compile Include="Customize\TicEquipmentCE.cs" />
+    <Compile Include="Customize\TicBrandComponentCE.cs" />
+    <Compile Include="Customize\TicComponentCE.cs" />
+    <Compile Include="Customize\TicConditionCE.cs" />
+    <Compile Include="Customize\TicFileFolderCE.cs" />
+    <Compile Include="Customize\TicFileFolderDetailCE.cs" />
+    <Compile Include="Customize\TicLicenseCE.cs" />
+    <Compile Include="Customize\TicPhysicalItemCE.cs" />
+    <Compile Include="Customize\TicPhysicalItemDetailCE.cs" />
+    <Compile Include="Customize\TicProjectCE.cs" />
+    <Compile Include="Customize\TicStatusTrelloCE.cs" />
+    <Compile Include="Customize\TicTaskCE.cs" />
+    <Compile Include="Customize\TicTaskConditionCE.cs" />
+    <Compile Include="Customize\TicTaskProyectCE.cs" />
+    <Compile Include="Customize\TicTaskProyectPermitCE.cs" />
+    <Compile Include="Customize\TicTaskUnloadExcelCE.cs" />
+    <Compile Include="Customize\TicTaskUsersCE.cs" />
+    <Compile Include="Customize\TicTitleProyectCE.cs" />
+    <Compile Include="Customize\TicWorkerCE.cs" />
+    <Compile Include="Entity\IteEquipmentAssignment.cs" />
+    <Compile Include="Entity\TicAccessoryAssignmentHistory.cs" />
+    <Compile Include="Entity\TicDevolutionAccessory.cs" />
+    <Compile Include="Entity\TicEquipmentMaintenance.cs" />
+    <Compile Include="Entity\TicEquipmentMaintenanceChangeStatus.cs" />
+    <Compile Include="Entity\TicEquipmentMaintenanceDetail.cs" />
+    <Compile Include="Entity\TicEquipmentMaintenanceDetailReprogram.cs" />
+    <Compile Include="Entity\TicEquipmentMaintenanceGroup.cs" />
+    <Compile Include="Entity\TicEquipmentMaintenanceReport.cs" />
+    <Compile Include="Entity\TicEquipmentMaintenanceReportRAM.cs" />
+    <Compile Include="Entity\TicEquipmentMaintenanceReportStorage.cs" />
+    <Compile Include="Entity\TicEquipmentRental.cs" />
+    <Compile Include="Entity\TicSprintTask.cs" />
+    <Compile Include="Entity\TicEquipmentAssignamentNewDetail.cs" />
+    <Compile Include="Entity\TicEquipmentAssignamentNew.cs" />
+    <Compile Include="Entity\TicEquipmentAccessory.cs" />
+    <Compile Include="Entity\TicRequirementsRequest.cs" />
+    <Compile Include="Entity\TicLicenseHistory.cs" />
+    <Compile Include="Entity\TicSprint.cs" />
+    <Compile Include="Entity\TicTaskFile.cs" />
+    <Compile Include="Entity\TicUnsubscribe.cs" />
+    <Compile Include="Entity\TicEquipmentLicense.cs" />
+    <Compile Include="Entity\TicEquipmentCharacteristic.cs" />
+    <Compile Include="Entity\TicEquipment.cs" />
+    <Compile Include="Entity\TicBrandComponent.cs" />
+    <Compile Include="Entity\TicComponent.cs" />
+    <Compile Include="Entity\TicFileFolder.cs" />
+    <Compile Include="Entity\TicFileFolderDetail.cs" />
+    <Compile Include="Entity\TicFileFolderDetailPermissions.cs" />
+    <Compile Include="Entity\TicLicense.cs" />
+    <Compile Include="Entity\TicPhysicalItem.cs" />
+    <Compile Include="Entity\TicPhysicalItemDetail.cs" />
+    <Compile Include="Entity\TicDevolution.cs" />
+    <Compile Include="Entity\TicTaskUsers.cs" />
+    <Compile Include="Entity\TicTask.cs" />
+    <Compile Include="Entity\TicTaskCondition.cs" />
+    <Compile Include="Entity\TicTaskProyect.cs" />
+    <Compile Include="Entity\TicTaskProyectPermit.cs" />
+    <Compile Include="Entity\TictaskProyectTarget.cs" />
+    <Compile Include="Filter\TicEquipmentAssignamentDetailFilter.cs" />
+    <Compile Include="Filter\TicEquipmentAssignamentFilter.cs" />
+    <Compile Include="Filter\TicEquipmentAssignamentNewFilter.cs" />
+    <Compile Include="Filter\TicEquipmentAccessoryFilter.cs" />
+    <Compile Include="Filter\TicEquipmentMaintenanceFilter.cs" />
+    <Compile Include="Filter\TicEquipmentMaintenanceListFilter.cs" />
+    <Compile Include="Filter\TicEquipmentMaintenanceTasksFilter.cs" />
+    <Compile Include="Filter\TicRequirementsRequestFilter.cs" />
+    <Compile Include="Filter\TicSprintFilter.cs" />
+    <Compile Include="Filter\TicTaskBacklogFilter.cs" />
+    <Compile Include="Filter\TicTaskSendEmailFilter.cs" />
+    <Compile Include="Filter\TicUnsubscribeFilter.cs" />
+    <Compile Include="Filter\TicEquipmentLicenseFilter.cs" />
+    <Compile Include="Filter\TicEquipmentListFilter.cs" />
+    <Compile Include="Filter\TicEquipmentFilter.cs" />
+    <Compile Include="Filter\TicEquipmentCharacteristicFilter.cs" />
+    <Compile Include="Filter\GenAreaFilter.cs" />
+    <Compile Include="Filter\TicBrandComponentFilter.cs" />
+    <Compile Include="Filter\TicComponentFilter.cs" />
+    <Compile Include="Filter\TicCondition.cs" />
+    <Compile Include="Filter\TicFileFolderDetailFilter.cs" />
+    <Compile Include="Filter\TicFileFolderDetailPermissionsFilter.cs" />
+    <Compile Include="Filter\TicLicenseFilter.cs" />
+    <Compile Include="Filter\TicTaskConditionFilter.cs" />
+    <Compile Include="Filter\TicTaskFilter.cs" />
+    <Compile Include="Filter\TicTaskProyectFilter.cs" />
+    <Compile Include="Filter\TicTaskProyectPermitFilter.cs" />
+    <Compile Include="Filter\TicTaskUsersFilter.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\SunExpert.Framework.DataRepositoryInterface\SunExpert.Framework.DataRepositoryInterface.csproj">
+      <Project>{E9F95CA0-C0E2-4471-A0E5-F96208536310}</Project>
+      <Name>SunExpert.Framework.DataRepositoryInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Framework.DataUoWInterface\SunExpert.Framework.DataUoWInterface.csproj">
+      <Project>{6BDF7C41-4CCA-43F0-802A-E16CAFFE56B5}</Project>
+      <Name>SunExpert.Framework.DataUoWInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SunExpert.Helper.Plugin\SunExpert.Helper.Plugin.csproj">
+      <Project>{9DB54817-0CE7-4799-AA7F-1C6A321A6DE5}</Project>
+      <Name>SunExpert.Helper.Plugin</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
